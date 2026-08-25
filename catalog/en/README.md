@@ -61,4 +61,4 @@ Spanish (`es`) is the source tree. [`en/`](en/README.md) is the derived English 
 
 ## Visual identity
 
-The catalog icon is the official IGN logo, downloaded from https://www.ign.gob.ar/sites/default/files/logo2012blanco.png and linked as `rel: icon` on the root STAC catalog.
+The catalog icon is IGN’s official high-contrast logo, downloaded from https://riesgo.ign.gob.ar/img/ign_red.png and linked as `rel: icon` on the root STAC catalog.

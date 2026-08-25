@@ -61,4 +61,4 @@ El español (`es`) es el árbol fuente. [`en/`](en/README.md) es la traducción 
 
 ## Identidad visual
 
-El icono del catálogo es el logotipo oficial del IGN, descargado desde https://www.ign.gob.ar/sites/default/files/logo2012blanco.png y enlazado como `rel: icon` en el STAC raíz.
+El icono del catálogo es el logotipo oficial de alto contraste del IGN, descargado desde https://riesgo.ign.gob.ar/img/ign_red.png y enlazado como `rel: icon` en el STAC raíz.
