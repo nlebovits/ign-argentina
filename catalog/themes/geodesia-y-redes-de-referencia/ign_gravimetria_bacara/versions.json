@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.892329Z",
+      "breaking": false,
+      "assets": {
+        "ign_gravimetria_bacara.parquet": {
+          "sha256": "d461dd848573b2c74e65d0bd32f10cffca72396d8d50246f3957349f893f107e",
+          "size_bytes": 8898,
+          "href": "ign_gravimetria_bacara/ign_gravimetria_bacara.parquet",
+          "source_mtime": 1787665755.5934007,
+          "mtime": 1787665755.5934007,
+          "feature_count": 69,
+          "schema_fingerprint": "3e35d923939b67d0"
+        }
+      },
+      "changes": [
+        "ign_gravimetria_bacara.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:24.493038Z",
+      "breaking": false,
+      "assets": {
+        "ign_gravimetria_bacara.parquet": {
+          "sha256": "d461dd848573b2c74e65d0bd32f10cffca72396d8d50246f3957349f893f107e",
+          "size_bytes": 8898,
+          "href": "ign_gravimetria_bacara/ign_gravimetria_bacara.parquet",
+          "source_mtime": 1787665755.5934007,
+          "mtime": 1787665755.5934007,
+          "feature_count": 69,
+          "schema_fingerprint": "3e35d923939b67d0"
+        },
+        "ign_gravimetria_bacara.pmtiles": {
+          "sha256": "a4f85c071090864e4e8436c431112285597b039ac13c7d2ebc272650e86e1b81",
+          "size_bytes": 4206,
+          "href": "ign_gravimetria_bacara/ign_gravimetria_bacara.pmtiles",
+          "mtime": 1787672604.1709292
+        },
+        "ign_gravimetria_bacara.thumb.jpg": {
+          "sha256": "b4b7257304c73dbfc5b781105b06672f897a61534fc6778e1f2bc2e0cc0aed1d",
+          "size_bytes": 9686,
+          "href": "ign_gravimetria_bacara/ign_gravimetria_bacara.thumb.jpg",
+          "mtime": 1787672604.4679255
+        }
+      },
+      "changes": [
+        "ign_gravimetria_bacara.pmtiles",
+        "ign_gravimetria_bacara.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_gravimetria_bacara.pmtiles, ign_gravimetria_bacara.thumb.jpg"
+    }
+  ]
+}

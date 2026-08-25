@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.406692Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_equipamiento_ah030.parquet": {
+          "sha256": "aedc3ff479db0eb22bb76dc0bbd41925b8b275523113cf4ecf41b0426cfc0227",
+          "size_bytes": 15543,
+          "href": "ign_puntos_de_equipamiento_ah030/ign_puntos_de_equipamiento_ah030.parquet",
+          "source_mtime": 1787665782.195141,
+          "mtime": 1787665782.195141,
+          "feature_count": 136,
+          "schema_fingerprint": "b0921d79b73c0622"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_equipamiento_ah030.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:55:01.595838Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_equipamiento_ah030.parquet": {
+          "sha256": "aedc3ff479db0eb22bb76dc0bbd41925b8b275523113cf4ecf41b0426cfc0227",
+          "size_bytes": 15543,
+          "href": "ign_puntos_de_equipamiento_ah030/ign_puntos_de_equipamiento_ah030.parquet",
+          "source_mtime": 1787665782.195141,
+          "mtime": 1787665782.195141,
+          "feature_count": 136,
+          "schema_fingerprint": "b0921d79b73c0622"
+        },
+        "ign_puntos_de_equipamiento_ah030.pmtiles": {
+          "sha256": "2dc21bc2c2d348a9591e098fadd93a1d78e27d40f25ec405f2816708f53709a0",
+          "size_bytes": 13962,
+          "href": "ign_puntos_de_equipamiento_ah030/ign_puntos_de_equipamiento_ah030.pmtiles",
+          "mtime": 1787673301.428833
+        },
+        "ign_puntos_de_equipamiento_ah030.thumb.jpg": {
+          "sha256": "56c6a9c1a2ff1e9a69d6bc6c04c9f709b6e45e8a40f4363c3182fbc993055342",
+          "size_bytes": 7596,
+          "href": "ign_puntos_de_equipamiento_ah030/ign_puntos_de_equipamiento_ah030.thumb.jpg",
+          "mtime": 1787673301.5738313
+        }
+      },
+      "changes": [
+        "ign_puntos_de_equipamiento_ah030.pmtiles",
+        "ign_puntos_de_equipamiento_ah030.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_equipamiento_ah030.pmtiles, ign_puntos_de_equipamiento_ah030.thumb.jpg"
+    }
+  ]
+}

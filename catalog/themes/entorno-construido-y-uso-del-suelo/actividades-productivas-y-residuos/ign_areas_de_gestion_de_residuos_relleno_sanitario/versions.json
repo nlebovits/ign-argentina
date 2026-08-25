@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.640638Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_gestion_de_residuos_relleno_sanitario.parquet": {
+          "sha256": "366ab2fd0bd47183109d320fa304cfca7e6bf551708807ea069e6e4437e59c90",
+          "size_bytes": 13829,
+          "href": "ign_areas_de_gestion_de_residuos_relleno_sanitario/ign_areas_de_gestion_de_residuos_relleno_sanitario.parquet",
+          "source_mtime": 1787665788.6220784,
+          "mtime": 1787665788.6220784,
+          "feature_count": 46,
+          "schema_fingerprint": "a8e02bdf063e384d"
+        }
+      },
+      "changes": [
+        "ign_areas_de_gestion_de_residuos_relleno_sanitario.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:46:19.435656Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_gestion_de_residuos_relleno_sanitario.parquet": {
+          "sha256": "366ab2fd0bd47183109d320fa304cfca7e6bf551708807ea069e6e4437e59c90",
+          "size_bytes": 13829,
+          "href": "ign_areas_de_gestion_de_residuos_relleno_sanitario/ign_areas_de_gestion_de_residuos_relleno_sanitario.parquet",
+          "source_mtime": 1787665788.6220784,
+          "mtime": 1787665788.6220784,
+          "feature_count": 46,
+          "schema_fingerprint": "a8e02bdf063e384d"
+        },
+        "ign_areas_de_gestion_de_residuos_relleno_sanitario.pmtiles": {
+          "sha256": "0722ed6268e5eea8fd24bd123e0730d15726d03dc855a085d913ce09da52f0fb",
+          "size_bytes": 28568,
+          "href": "ign_areas_de_gestion_de_residuos_relleno_sanitario/ign_areas_de_gestion_de_residuos_relleno_sanitario.pmtiles",
+          "mtime": 1787672779.279836
+        },
+        "ign_areas_de_gestion_de_residuos_relleno_sanitario.thumb.jpg": {
+          "sha256": "23151fd3abd883ea48a5539031bc2abefa8aa1c0b338be87a1b9d75d0010b87d",
+          "size_bytes": 6719,
+          "href": "ign_areas_de_gestion_de_residuos_relleno_sanitario/ign_areas_de_gestion_de_residuos_relleno_sanitario.thumb.jpg",
+          "mtime": 1787672779.4178343
+        }
+      },
+      "changes": [
+        "ign_areas_de_gestion_de_residuos_relleno_sanitario.pmtiles",
+        "ign_areas_de_gestion_de_residuos_relleno_sanitario.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_gestion_de_residuos_relleno_sanitario.pmtiles, ign_areas_de_gestion_de_residuos_relleno_sanitario.thumb.jpg"
+    }
+  ]
+}

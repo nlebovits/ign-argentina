@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.620255Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_comunicacion_at080.parquet": {
+          "sha256": "1c47e40436c642f52a4c3aa2dcdd692e5ce0b4c5fabe78a2d4ce768f67ae0c8a",
+          "size_bytes": 44446,
+          "href": "ign_puntos_de_comunicacion_at080/ign_puntos_de_comunicacion_at080.parquet",
+          "source_mtime": 1787665840.4855716,
+          "mtime": 1787665840.4855716,
+          "feature_count": 754,
+          "schema_fingerprint": "177d6582f35021ff"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_comunicacion_at080.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:06.857346Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_comunicacion_at080.parquet": {
+          "sha256": "1c47e40436c642f52a4c3aa2dcdd692e5ce0b4c5fabe78a2d4ce768f67ae0c8a",
+          "size_bytes": 44446,
+          "href": "ign_puntos_de_comunicacion_at080/ign_puntos_de_comunicacion_at080.parquet",
+          "source_mtime": 1787665840.4855716,
+          "mtime": 1787665840.4855716,
+          "feature_count": 754,
+          "schema_fingerprint": "177d6582f35021ff"
+        },
+        "ign_puntos_de_comunicacion_at080.pmtiles": {
+          "sha256": "d788fedaa1cbe3464bcea5fe7ef2082c5e96cffab8e519a94fc4682d6be7d9c1",
+          "size_bytes": 32624,
+          "href": "ign_puntos_de_comunicacion_at080/ign_puntos_de_comunicacion_at080.pmtiles",
+          "mtime": 1787672586.6821418
+        },
+        "ign_puntos_de_comunicacion_at080.thumb.jpg": {
+          "sha256": "514999ab744757462b9cfe9b585148f32f2e2125da0237ddfbe9cb801427a80a",
+          "size_bytes": 10353,
+          "href": "ign_puntos_de_comunicacion_at080/ign_puntos_de_comunicacion_at080.thumb.jpg",
+          "mtime": 1787672586.8371398
+        }
+      },
+      "changes": [
+        "ign_puntos_de_comunicacion_at080.pmtiles",
+        "ign_puntos_de_comunicacion_at080.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_comunicacion_at080.pmtiles, ign_puntos_de_comunicacion_at080.thumb.jpg"
+    }
+  ]
+}

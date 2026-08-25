@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.824964Z",
+      "breaking": false,
+      "assets": {
+        "ign_vegetacion_arborea_ec015.parquet": {
+          "sha256": "fde61beb6960c1c4e7adbbb6d2ec3b5eeda594247dca9f1e9ad855cdbae7637c",
+          "size_bytes": 13829753,
+          "href": "ign_vegetacion_arborea_ec015/ign_vegetacion_arborea_ec015.parquet",
+          "source_mtime": 1787665133.9653933,
+          "mtime": 1787665133.9653933,
+          "feature_count": 6419,
+          "schema_fingerprint": "5b20ad120201a4b5"
+        }
+      },
+      "changes": [
+        "ign_vegetacion_arborea_ec015.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:45.727651Z",
+      "breaking": false,
+      "assets": {
+        "ign_vegetacion_arborea_ec015.parquet": {
+          "sha256": "fde61beb6960c1c4e7adbbb6d2ec3b5eeda594247dca9f1e9ad855cdbae7637c",
+          "size_bytes": 13829753,
+          "href": "ign_vegetacion_arborea_ec015/ign_vegetacion_arborea_ec015.parquet",
+          "source_mtime": 1787665133.9653933,
+          "mtime": 1787665133.9653933,
+          "feature_count": 6419,
+          "schema_fingerprint": "5b20ad120201a4b5"
+        },
+        "ign_vegetacion_arborea_ec015.pmtiles": {
+          "sha256": "b57e978b02014c5c677aa2a3a639cde74e17fbfb3f3f699ed8f6b4e82799ade0",
+          "size_bytes": 6011285,
+          "href": "ign_vegetacion_arborea_ec015/ign_vegetacion_arborea_ec015.pmtiles",
+          "mtime": 1787672623.0907001
+        },
+        "ign_vegetacion_arborea_ec015.thumb.jpg": {
+          "sha256": "3594b9315a1d152b3e7f71da496058a6e8b98951b4527b25d14841e47d45b182",
+          "size_bytes": 14434,
+          "href": "ign_vegetacion_arborea_ec015/ign_vegetacion_arborea_ec015.thumb.jpg",
+          "mtime": 1787672625.3176732
+        }
+      },
+      "changes": [
+        "ign_vegetacion_arborea_ec015.pmtiles",
+        "ign_vegetacion_arborea_ec015.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_vegetacion_arborea_ec015.pmtiles, ign_vegetacion_arborea_ec015.thumb.jpg"
+    }
+  ]
+}

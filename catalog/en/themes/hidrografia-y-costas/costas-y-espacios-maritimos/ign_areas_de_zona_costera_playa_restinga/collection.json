@@ -1,0 +1,229 @@
+{
+  "type": "Collection",
+  "id": "ign_areas_de_zona_costera_playa_restinga",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Areas of Zone Coastal Beach Rocky Shore” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Coasts and maritime areas"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/costas-y-espacios-maritimos/ign_areas_de_zona_costera_playa_restinga/ign_areas_de_zona_costera_playa_restinga.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_areas_de_zona_costera_playa_restinga"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../../themes/hidrografia-y-costas/costas-y-espacios-maritimos/ign_areas_de_zona_costera_playa_restinga/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "MultiPolygon",
+  "geoparquet:feature_count": 153,
+  "table:row_count": 153,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "fna",
+      "type": "string",
+      "description": "Full feature name as published by the WFS."
+    },
+    {
+      "name": "gna",
+      "type": "string",
+      "description": "Generic feature name as published by the WFS."
+    },
+    {
+      "name": "nam",
+      "type": "string",
+      "description": "Specific or qualifying component of the feature name as published by the WFS."
+    },
+    {
+      "name": "smc",
+      "type": "int64",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Areas of Zone Coastal Beach Rocky Shore",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -72.09777069,
+          -53.33096695,
+          -58.1329192,
+          -34.98385795
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_areas_de_zona_costera_playa_restinga": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/costas-y-espacios-maritimos/ign_areas_de_zona_costera_playa_restinga/ign_areas_de_zona_costera_playa_restinga.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 76283,
+      "file:checksum": "12209158011f97430991ff19308cabfc79618cd759fb1bf5077a763187b9e91bfce3",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_areas_de_zona_costera_playa_restinga-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/costas-y-espacios-maritimos/ign_areas_de_zona_costera_playa_restinga/ign_areas_de_zona_costera_playa_restinga.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_areas_de_zona_costera_playa_restinga (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 50394,
+      "file:checksum": "12206352a427d3582f89ab2cfbef47b682c791a6d3541c9c808501bf22c84fbc56ea"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/costas-y-espacios-maritimos/ign_areas_de_zona_costera_playa_restinga/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "polygon_ign",
+      "file:size": 517,
+      "file:checksum": "122027c8a96137fad667fc5249f4360f6e9052b27012354876532863c71b7d96f43e"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/costas-y-espacios-maritimos/ign_areas_de_zona_costera_playa_restinga/ign_areas_de_zona_costera_playa_restinga.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 22516,
+      "file:checksum": "12208f22ac24906ac4d033c51f20e65775249aca735904e84dc07a1700a5d17ebdae"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.377109Z",
+      "breaking": false,
+      "assets": {
+        "ign_pasos_de_fronteras_internacionales.parquet": {
+          "sha256": "bec95e456e41296c5d2d8a3af2335b06ad3131e9f5238f7d4051f55370383e95",
+          "size_bytes": 25587,
+          "href": "ign_pasos_de_fronteras_internacionales/ign_pasos_de_fronteras_internacionales.parquet",
+          "source_mtime": 1787665596.1379528,
+          "mtime": 1787665596.1379528,
+          "feature_count": 158,
+          "schema_fingerprint": "4a2bad6699fd4fe9"
+        }
+      },
+      "changes": [
+        "ign_pasos_de_fronteras_internacionales.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:47:13.244919Z",
+      "breaking": false,
+      "assets": {
+        "ign_pasos_de_fronteras_internacionales.parquet": {
+          "sha256": "bec95e456e41296c5d2d8a3af2335b06ad3131e9f5238f7d4051f55370383e95",
+          "size_bytes": 25587,
+          "href": "ign_pasos_de_fronteras_internacionales/ign_pasos_de_fronteras_internacionales.parquet",
+          "source_mtime": 1787665596.1379528,
+          "mtime": 1787665596.1379528,
+          "feature_count": 158,
+          "schema_fingerprint": "4a2bad6699fd4fe9"
+        },
+        "ign_pasos_de_fronteras_internacionales.pmtiles": {
+          "sha256": "4f71e6bdcf86a284fa1c8371f932b11e3686093475bfa80959d0ddc232382186",
+          "size_bytes": 28113,
+          "href": "ign_pasos_de_fronteras_internacionales/ign_pasos_de_fronteras_internacionales.pmtiles",
+          "mtime": 1787672832.8422062
+        },
+        "ign_pasos_de_fronteras_internacionales.thumb.jpg": {
+          "sha256": "7b0fc9f71631c8816610998637893b67ed20bff68a89e5462c10dfa63a27111f",
+          "size_bytes": 10290,
+          "href": "ign_pasos_de_fronteras_internacionales/ign_pasos_de_fronteras_internacionales.thumb.jpg",
+          "mtime": 1787672833.2162018
+        }
+      },
+      "changes": [
+        "ign_pasos_de_fronteras_internacionales.pmtiles",
+        "ign_pasos_de_fronteras_internacionales.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_pasos_de_fronteras_internacionales.pmtiles, ign_pasos_de_fronteras_internacionales.thumb.jpg"
+    }
+  ]
+}

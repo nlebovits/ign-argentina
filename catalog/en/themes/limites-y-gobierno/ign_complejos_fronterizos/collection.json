@@ -1,0 +1,259 @@
+{
+  "type": "Collection",
+  "id": "ign_complejos_fronterizos",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Complejos Border” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Boundaries and government"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/limites-y-gobierno/ign_complejos_fronterizos/ign_complejos_fronterizos.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_complejos_fronterizos"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/limites-y-gobierno/ign_complejos_fronterizos/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 144,
+  "table:row_count": 144,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "cod_cf",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "nom_cf",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "cod_pfi",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "nom_pfi",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "region",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "nom_adf",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "num_adf",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "prov",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "depto",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "muni",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "lat_cf",
+      "type": "double",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "lon_cf",
+      "type": "double",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "cruce_pfi",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "pvecino",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Complejos Border",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -72.88476,
+          -54.86991,
+          -53.64128,
+          -22.05192836
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_complejos_fronterizos": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/limites-y-gobierno/ign_complejos_fronterizos/ign_complejos_fronterizos.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 23358,
+      "file:checksum": "1220471fc4d32823914b65749f42cb1eb88d590783aa011dfbe6098dcbeea41f5a3e",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_complejos_fronterizos-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/limites-y-gobierno/ign_complejos_fronterizos/ign_complejos_fronterizos.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_complejos_fronterizos (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 27470,
+      "file:checksum": "122003f24958fc80ae0aa26ed5c57b04891fcba6b51ec3c5124e62dfb699c09b70f6"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/limites-y-gobierno/ign_complejos_fronterizos/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "point_ign",
+      "file:size": 482,
+      "file:checksum": "12201bee51906b587935b587d024500cfba98424b0c089dbe0d8b118c9775fb4a858"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/limites-y-gobierno/ign_complejos_fronterizos/ign_complejos_fronterizos.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 35857,
+      "file:checksum": "1220147c37a97e9c46dde3fe6ca3848510a2753f9b0482edf109a28422eb04d4eb2b"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

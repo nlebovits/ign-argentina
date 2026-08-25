@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T14:06:27.984113Z",
+      "breaking": false,
+      "assets": {
+        "ign_edafologia_afloramiento_rocoso.parquet": {
+          "sha256": "929795d62145ed5f09059e672deb04656ecd6693744c6877e73b815c7a2eccbf",
+          "size_bytes": 7910473,
+          "href": "ign_edafologia_afloramiento_rocoso/ign_edafologia_afloramiento_rocoso.parquet",
+          "source_mtime": 1787665082.3978806,
+          "mtime": 1787665082.3978806,
+          "feature_count": 2450,
+          "schema_fingerprint": "3bea8beec39459da"
+        }
+      },
+      "changes": [
+        "ign_edafologia_afloramiento_rocoso.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:45:08.144168Z",
+      "breaking": false,
+      "assets": {
+        "ign_edafologia_afloramiento_rocoso.parquet": {
+          "sha256": "929795d62145ed5f09059e672deb04656ecd6693744c6877e73b815c7a2eccbf",
+          "size_bytes": 7910473,
+          "href": "ign_edafologia_afloramiento_rocoso/ign_edafologia_afloramiento_rocoso.parquet",
+          "source_mtime": 1787665082.3978806,
+          "mtime": 1787665082.3978806,
+          "feature_count": 2450,
+          "schema_fingerprint": "3bea8beec39459da"
+        },
+        "ign_edafologia_afloramiento_rocoso.pmtiles": {
+          "sha256": "aed7ba3a5e28847b0f72876e3717f6251d213806682630aed528c07645c62810",
+          "size_bytes": 2928224,
+          "href": "ign_edafologia_afloramiento_rocoso/ign_edafologia_afloramiento_rocoso.pmtiles",
+          "mtime": 1787672706.7746956
+        },
+        "ign_edafologia_afloramiento_rocoso.thumb.jpg": {
+          "sha256": "043bfe091bcf1a6852ff6f727e47ae63779dd9ae0034b3eda1cb0a734ffb9a05",
+          "size_bytes": 12962,
+          "href": "ign_edafologia_afloramiento_rocoso/ign_edafologia_afloramiento_rocoso.thumb.jpg",
+          "mtime": 1787672707.928682
+        }
+      },
+      "changes": [
+        "ign_edafologia_afloramiento_rocoso.pmtiles",
+        "ign_edafologia_afloramiento_rocoso.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_edafologia_afloramiento_rocoso.pmtiles, ign_edafologia_afloramiento_rocoso.thumb.jpg"
+    }
+  ]
+}

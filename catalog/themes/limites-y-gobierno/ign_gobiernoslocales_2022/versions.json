@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.882401Z",
+      "breaking": false,
+      "assets": {
+        "ign_gobiernoslocales_2022.parquet": {
+          "sha256": "40da29a4e5e3f5097c2aec8e26cf422f5ab4c11b8d55125062de9ea603f8d716",
+          "size_bytes": 178429,
+          "href": "ign_gobiernoslocales_2022/ign_gobiernoslocales_2022.parquet",
+          "source_mtime": 1787665389.6829498,
+          "mtime": 1787665389.6829498,
+          "feature_count": 2313,
+          "schema_fingerprint": "e1b613b55e335dfa"
+        }
+      },
+      "changes": [
+        "ign_gobiernoslocales_2022.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:46:39.401301Z",
+      "breaking": false,
+      "assets": {
+        "ign_gobiernoslocales_2022.parquet": {
+          "sha256": "40da29a4e5e3f5097c2aec8e26cf422f5ab4c11b8d55125062de9ea603f8d716",
+          "size_bytes": 178429,
+          "href": "ign_gobiernoslocales_2022/ign_gobiernoslocales_2022.parquet",
+          "source_mtime": 1787665389.6829498,
+          "mtime": 1787665389.6829498,
+          "feature_count": 2313,
+          "schema_fingerprint": "e1b613b55e335dfa"
+        },
+        "ign_gobiernoslocales_2022.pmtiles": {
+          "sha256": "23ef61fe14013f59c3413d9c9d00b25002a26a1f0a4b38bf161b32cd5cabba68",
+          "size_bytes": 128408,
+          "href": "ign_gobiernoslocales_2022/ign_gobiernoslocales_2022.pmtiles",
+          "mtime": 1787672799.0756028
+        },
+        "ign_gobiernoslocales_2022.thumb.jpg": {
+          "sha256": "d2fb67f8a8b17d4d6d6331ac154d87a51a5f948ab76ff84792cd53c44ea54c15",
+          "size_bytes": 17840,
+          "href": "ign_gobiernoslocales_2022/ign_gobiernoslocales_2022.thumb.jpg",
+          "mtime": 1787672799.3745992
+        }
+      },
+      "changes": [
+        "ign_gobiernoslocales_2022.pmtiles",
+        "ign_gobiernoslocales_2022.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_gobiernoslocales_2022.pmtiles, ign_gobiernoslocales_2022.thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.669165Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_transporte_ferroviario_an070.parquet": {
+          "sha256": "02e0cead87ecbfd6f186eb1f76b7df485de16cc5606535b157e3704b6f42c881",
+          "size_bytes": 191743,
+          "href": "ign_puntos_de_transporte_ferroviario_an070/ign_puntos_de_transporte_ferroviario_an070.parquet",
+          "source_mtime": 1787665339.6134315,
+          "mtime": 1787665339.6134315,
+          "feature_count": 2672,
+          "schema_fingerprint": "7a7b59f4c92c7b03"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_transporte_ferroviario_an070.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:44:28.028021Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_transporte_ferroviario_an070.parquet": {
+          "sha256": "02e0cead87ecbfd6f186eb1f76b7df485de16cc5606535b157e3704b6f42c881",
+          "size_bytes": 191743,
+          "href": "ign_puntos_de_transporte_ferroviario_an070/ign_puntos_de_transporte_ferroviario_an070.parquet",
+          "source_mtime": 1787665339.6134315,
+          "mtime": 1787665339.6134315,
+          "feature_count": 2672,
+          "schema_fingerprint": "7a7b59f4c92c7b03"
+        },
+        "ign_puntos_de_transporte_ferroviario_an070.pmtiles": {
+          "sha256": "9632dc165a97b12cb66f4c24144394d4f8fe531cb0ef87aa441c0f2733436da3",
+          "size_bytes": 126984,
+          "href": "ign_puntos_de_transporte_ferroviario_an070/ign_puntos_de_transporte_ferroviario_an070.pmtiles",
+          "mtime": 1787672667.7221627
+        },
+        "ign_puntos_de_transporte_ferroviario_an070.thumb.jpg": {
+          "sha256": "9f426cdca0084249a91e0c0ef97ec0e19e3833614297b479147c2460524df555",
+          "size_bytes": 15705,
+          "href": "ign_puntos_de_transporte_ferroviario_an070/ign_puntos_de_transporte_ferroviario_an070.thumb.jpg",
+          "mtime": 1787672668.0011594
+        }
+      },
+      "changes": [
+        "ign_puntos_de_transporte_ferroviario_an070.pmtiles",
+        "ign_puntos_de_transporte_ferroviario_an070.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_transporte_ferroviario_an070.pmtiles, ign_puntos_de_transporte_ferroviario_an070.thumb.jpg"
+    }
+  ]
+}

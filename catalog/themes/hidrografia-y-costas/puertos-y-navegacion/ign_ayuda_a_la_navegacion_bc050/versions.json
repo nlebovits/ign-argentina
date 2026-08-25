@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.720006Z",
+      "breaking": false,
+      "assets": {
+        "ign_ayuda_a_la_navegacion_bc050.parquet": {
+          "sha256": "61f7921f690a5a99fd450785ed57d24152f2c8e5fc4b956aeed2c3e82d95aad4",
+          "size_bytes": 10607,
+          "href": "ign_ayuda_a_la_navegacion_bc050/ign_ayuda_a_la_navegacion_bc050.parquet",
+          "source_mtime": 1787665363.795199,
+          "mtime": 1787665363.795199,
+          "feature_count": 72,
+          "schema_fingerprint": "88a22550a3f685d1"
+        }
+      },
+      "changes": [
+        "ign_ayuda_a_la_navegacion_bc050.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:46:37.790676Z",
+      "breaking": false,
+      "assets": {
+        "ign_ayuda_a_la_navegacion_bc050.parquet": {
+          "sha256": "61f7921f690a5a99fd450785ed57d24152f2c8e5fc4b956aeed2c3e82d95aad4",
+          "size_bytes": 10607,
+          "href": "ign_ayuda_a_la_navegacion_bc050/ign_ayuda_a_la_navegacion_bc050.parquet",
+          "source_mtime": 1787665363.795199,
+          "mtime": 1787665363.795199,
+          "feature_count": 72,
+          "schema_fingerprint": "88a22550a3f685d1"
+        },
+        "ign_ayuda_a_la_navegacion_bc050.pmtiles": {
+          "sha256": "feff244ed26d05fb1cbc6033bc773820de55aed3f912f734aacd9604413ce56d",
+          "size_bytes": 4152,
+          "href": "ign_ayuda_a_la_navegacion_bc050/ign_ayuda_a_la_navegacion_bc050.pmtiles",
+          "mtime": 1787672797.351623
+        },
+        "ign_ayuda_a_la_navegacion_bc050.thumb.jpg": {
+          "sha256": "df24dd089600ba20cce13c652a7cd4695fea496efdda7383e1f6c1c81968fd87",
+          "size_bytes": 6584,
+          "href": "ign_ayuda_a_la_navegacion_bc050/ign_ayuda_a_la_navegacion_bc050.thumb.jpg",
+          "mtime": 1787672797.767618
+        }
+      },
+      "changes": [
+        "ign_ayuda_a_la_navegacion_bc050.pmtiles",
+        "ign_ayuda_a_la_navegacion_bc050.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_ayuda_a_la_navegacion_bc050.pmtiles, ign_ayuda_a_la_navegacion_bc050.thumb.jpg"
+    }
+  ]
+}

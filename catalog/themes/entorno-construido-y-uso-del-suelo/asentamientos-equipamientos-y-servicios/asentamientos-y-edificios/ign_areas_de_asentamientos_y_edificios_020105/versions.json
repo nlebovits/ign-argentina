@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.534928Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_asentamientos_y_edificios_020105.parquet": {
+          "sha256": "f2e89c7f4aba55400fa0f2779dc3404ae4364c605663ca99560762097edddc0d",
+          "size_bytes": 10599329,
+          "href": "ign_areas_de_asentamientos_y_edificios_020105/ign_areas_de_asentamientos_y_edificios_020105.parquet",
+          "source_mtime": 1787665687.1330678,
+          "mtime": 1787665687.1330678,
+          "feature_count": 3350,
+          "schema_fingerprint": "61c48f563f145a8b"
+        }
+      },
+      "changes": [
+        "ign_areas_de_asentamientos_y_edificios_020105.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:22.039218Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_asentamientos_y_edificios_020105.parquet": {
+          "sha256": "f2e89c7f4aba55400fa0f2779dc3404ae4364c605663ca99560762097edddc0d",
+          "size_bytes": 10599329,
+          "href": "ign_areas_de_asentamientos_y_edificios_020105/ign_areas_de_asentamientos_y_edificios_020105.parquet",
+          "source_mtime": 1787665687.1330678,
+          "mtime": 1787665687.1330678,
+          "feature_count": 3350,
+          "schema_fingerprint": "61c48f563f145a8b"
+        },
+        "ign_areas_de_asentamientos_y_edificios_020105.pmtiles": {
+          "sha256": "0d7c7d1960900c7ab4b6bfc8a3337ad6386dedd1db6b306bb2582c2d9082da1b",
+          "size_bytes": 3064275,
+          "href": "ign_areas_de_asentamientos_y_edificios_020105/ign_areas_de_asentamientos_y_edificios_020105.pmtiles",
+          "mtime": 1787672600.7269711
+        },
+        "ign_areas_de_asentamientos_y_edificios_020105.thumb.jpg": {
+          "sha256": "33c59ba29dcd45ae3850dded79daa03aa466e5bf42aec35fc4905af7012cb0c0",
+          "size_bytes": 10316,
+          "href": "ign_areas_de_asentamientos_y_edificios_020105/ign_areas_de_asentamientos_y_edificios_020105.thumb.jpg",
+          "mtime": 1787672601.8469574
+        }
+      },
+      "changes": [
+        "ign_areas_de_asentamientos_y_edificios_020105.pmtiles",
+        "ign_areas_de_asentamientos_y_edificios_020105.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_asentamientos_y_edificios_020105.pmtiles, ign_areas_de_asentamientos_y_edificios_020105.thumb.jpg"
+    }
+  ]
+}

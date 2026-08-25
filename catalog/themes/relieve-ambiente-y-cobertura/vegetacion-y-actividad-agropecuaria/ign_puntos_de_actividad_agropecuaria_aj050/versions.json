@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.404732Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_actividad_agropecuaria_aj050.parquet": {
+          "sha256": "8e8e588bbef96ba0ee8005d9f17a9a69351bd8b59d4d0ce0198be0b3b9ed3160",
+          "size_bytes": 203441,
+          "href": "ign_puntos_de_actividad_agropecuaria_aj050/ign_puntos_de_actividad_agropecuaria_aj050.parquet",
+          "source_mtime": 1787665560.5342984,
+          "mtime": 1787665560.5342984,
+          "feature_count": 4050,
+          "schema_fingerprint": "b7eb241d55dd7145"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_actividad_agropecuaria_aj050.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:27.644623Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_actividad_agropecuaria_aj050.parquet": {
+          "sha256": "8e8e588bbef96ba0ee8005d9f17a9a69351bd8b59d4d0ce0198be0b3b9ed3160",
+          "size_bytes": 203441,
+          "href": "ign_puntos_de_actividad_agropecuaria_aj050/ign_puntos_de_actividad_agropecuaria_aj050.parquet",
+          "source_mtime": 1787665560.5342984,
+          "mtime": 1787665560.5342984,
+          "feature_count": 4050,
+          "schema_fingerprint": "b7eb241d55dd7145"
+        },
+        "ign_puntos_de_actividad_agropecuaria_aj050.pmtiles": {
+          "sha256": "c1e987180800361dc56bc2a6831ca00ae1ddcc2a8e3d11f8d3232a485930c621",
+          "size_bytes": 69396,
+          "href": "ign_puntos_de_actividad_agropecuaria_aj050/ign_puntos_de_actividad_agropecuaria_aj050.pmtiles",
+          "mtime": 1787672607.241892
+        },
+        "ign_puntos_de_actividad_agropecuaria_aj050.thumb.jpg": {
+          "sha256": "d3bb76e7994a3d080181342a014296b340867f9ffac1962fec46993abbbabc23",
+          "size_bytes": 12957,
+          "href": "ign_puntos_de_actividad_agropecuaria_aj050/ign_puntos_de_actividad_agropecuaria_aj050.thumb.jpg",
+          "mtime": 1787672607.6148875
+        }
+      },
+      "changes": [
+        "ign_puntos_de_actividad_agropecuaria_aj050.pmtiles",
+        "ign_puntos_de_actividad_agropecuaria_aj050.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_actividad_agropecuaria_aj050.pmtiles, ign_puntos_de_actividad_agropecuaria_aj050.thumb.jpg"
+    }
+  ]
+}

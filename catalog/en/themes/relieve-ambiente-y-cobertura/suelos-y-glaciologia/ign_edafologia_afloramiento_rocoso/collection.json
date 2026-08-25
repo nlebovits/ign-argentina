@@ -1,0 +1,219 @@
+{
+  "type": "Collection",
+  "id": "ign_edafologia_afloramiento_rocoso",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Soils Outcrop Rock” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Soils and glaciology"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/suelos-y-glaciologia/ign_edafologia_afloramiento_rocoso/ign_edafologia_afloramiento_rocoso.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_edafologia_afloramiento_rocoso"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../../themes/relieve-ambiente-y-cobertura/suelos-y-glaciologia/ign_edafologia_afloramiento_rocoso/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Polygon",
+  "geoparquet:feature_count": 2450,
+  "table:row_count": 2450,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "fna",
+      "type": "string",
+      "description": "Full feature name as published by the WFS."
+    },
+    {
+      "name": "gna",
+      "type": "string",
+      "description": "Generic feature name as published by the WFS."
+    },
+    {
+      "name": "nam",
+      "type": "string",
+      "description": "Specific or qualifying component of the feature name as published by the WFS."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Soils Outcrop Rock",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -73.47212982,
+          -55.03527451,
+          -57.33187103,
+          -21.78188376
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_edafologia_afloramiento_rocoso": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/suelos-y-glaciologia/ign_edafologia_afloramiento_rocoso/ign_edafologia_afloramiento_rocoso.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 7910473,
+      "file:checksum": "1220929795d62145ed5f09059e672deb04656ecd6693744c6877e73b815c7a2eccbf",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_edafologia_afloramiento_rocoso-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/suelos-y-glaciologia/ign_edafologia_afloramiento_rocoso/ign_edafologia_afloramiento_rocoso.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_edafologia_afloramiento_rocoso (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 2928224,
+      "file:checksum": "1220aed7ba3a5e28847b0f72876e3717f6251d213806682630aed528c07645c62810"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/suelos-y-glaciologia/ign_edafologia_afloramiento_rocoso/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "polygon_ign",
+      "file:size": 505,
+      "file:checksum": "122072df97df206f9698a07f7273b11ad3a8df2a42a92c0f20def14537a127e7c318"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/suelos-y-glaciologia/ign_edafologia_afloramiento_rocoso/ign_edafologia_afloramiento_rocoso.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 61407,
+      "file:checksum": "1220f229a54bf442244bd3f6d11889b87d5dda76c5832490fb33c2ff12e1998b0143"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

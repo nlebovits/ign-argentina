@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.879988Z",
+      "breaking": false,
+      "assets": {
+        "ign_vial_nacional.parquet": {
+          "sha256": "763796583a6085472c2475dd6e3b3bdf14ebf24c04f8898bb073487240dbdde5",
+          "size_bytes": 2920949,
+          "href": "ign_vial_nacional/ign_vial_nacional.parquet",
+          "source_mtime": 1787665775.0872104,
+          "mtime": 1787665775.0872104,
+          "feature_count": 2738,
+          "schema_fingerprint": "8b68f474112b7d6f"
+        }
+      },
+      "changes": [
+        "ign_vial_nacional.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:45:10.113111Z",
+      "breaking": false,
+      "assets": {
+        "ign_vial_nacional.parquet": {
+          "sha256": "763796583a6085472c2475dd6e3b3bdf14ebf24c04f8898bb073487240dbdde5",
+          "size_bytes": 2920949,
+          "href": "ign_vial_nacional/ign_vial_nacional.parquet",
+          "source_mtime": 1787665775.0872104,
+          "mtime": 1787665775.0872104,
+          "feature_count": 2738,
+          "schema_fingerprint": "8b68f474112b7d6f"
+        },
+        "ign_vial_nacional.pmtiles": {
+          "sha256": "f1ec1753dfbf28e47743de30854b361282a6a4e8625a44f602472238893f1bb7",
+          "size_bytes": 1401117,
+          "href": "ign_vial_nacional/ign_vial_nacional.pmtiles",
+          "mtime": 1787672709.5366628
+        },
+        "ign_vial_nacional.thumb.jpg": {
+          "sha256": "d32bd738ae6d0a1401ca6602fd901d185408cdcce5ae66dbdd96fa96032b175a",
+          "size_bytes": 16493,
+          "href": "ign_vial_nacional/ign_vial_nacional.thumb.jpg",
+          "mtime": 1787672710.030657
+        }
+      },
+      "changes": [
+        "ign_vial_nacional.pmtiles",
+        "ign_vial_nacional.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_vial_nacional.pmtiles, ign_vial_nacional.thumb.jpg"
+    }
+  ]
+}

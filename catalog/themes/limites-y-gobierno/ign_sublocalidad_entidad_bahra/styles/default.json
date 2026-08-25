@@ -1,0 +1,25 @@
+{
+  "version": 8,
+  "name": "point_ign",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../ign_sublocalidad_entidad_bahra.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 6
+    }
+  },
+  "layers": [
+    {
+      "id": "circle-0",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "ign_sublocalidad_entidad_bahra",
+      "paint": {
+        "circle-color": "#ff9e17",
+        "circle-radius": 3.5,
+        "circle-opacity": 1.0
+      }
+    }
+  ]
+}

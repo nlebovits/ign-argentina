@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.982558Z",
+      "breaking": false,
+      "assets": {
+        "ign_infraestructura_de_transporte_030801.parquet": {
+          "sha256": "a50be5af4aa06ab45afa08595a46124ea4b998c6ff65e87f186156346b1f9ea5",
+          "size_bytes": 16509,
+          "href": "ign_infraestructura_de_transporte_030801/ign_infraestructura_de_transporte_030801.parquet",
+          "source_mtime": 1787665346.0253696,
+          "mtime": 1787665346.0253696,
+          "feature_count": 161,
+          "schema_fingerprint": "343d1d0ae8026f75"
+        }
+      },
+      "changes": [
+        "ign_infraestructura_de_transporte_030801.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:23.118436Z",
+      "breaking": false,
+      "assets": {
+        "ign_infraestructura_de_transporte_030801.parquet": {
+          "sha256": "a50be5af4aa06ab45afa08595a46124ea4b998c6ff65e87f186156346b1f9ea5",
+          "size_bytes": 16509,
+          "href": "ign_infraestructura_de_transporte_030801/ign_infraestructura_de_transporte_030801.parquet",
+          "source_mtime": 1787665346.0253696,
+          "mtime": 1787665346.0253696,
+          "feature_count": 161,
+          "schema_fingerprint": "343d1d0ae8026f75"
+        },
+        "ign_infraestructura_de_transporte_030801.pmtiles": {
+          "sha256": "9b2d51ac04b810d100e876189a7c88694f4da9d2b088ad5471e74fdb7d1ae95b",
+          "size_bytes": 16219,
+          "href": "ign_infraestructura_de_transporte_030801/ign_infraestructura_de_transporte_030801.pmtiles",
+          "mtime": 1787672602.5179493
+        },
+        "ign_infraestructura_de_transporte_030801.thumb.jpg": {
+          "sha256": "98d1c2478dd0066ba285b5d20479103d75ea1e2b487e2c166ac8e6f9b396e223",
+          "size_bytes": 15360,
+          "href": "ign_infraestructura_de_transporte_030801/ign_infraestructura_de_transporte_030801.thumb.jpg",
+          "mtime": 1787672603.0939424
+        }
+      },
+      "changes": [
+        "ign_infraestructura_de_transporte_030801.pmtiles",
+        "ign_infraestructura_de_transporte_030801.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_infraestructura_de_transporte_030801.pmtiles, ign_infraestructura_de_transporte_030801.thumb.jpg"
+    }
+  ]
+}

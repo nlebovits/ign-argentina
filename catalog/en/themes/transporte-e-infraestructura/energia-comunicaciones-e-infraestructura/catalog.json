@@ -1,0 +1,120 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "id": "energia-comunicaciones-e-infraestructura",
+  "title": "Energy, communications, and infrastructure",
+  "description": "Subcatalog of energy, communications, and infrastructure within “Transport and infrastructure”.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transport and infrastructure"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/transporte-e-infraestructura/energia-comunicaciones-e-infraestructura/catalog.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_energia_at030/collection.json",
+      "type": "application/json",
+      "title": "Lines of Energy AT030"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_estructura_asociada_ducto_subterraneo/collection.json",
+      "type": "application/json",
+      "title": "Lines of Structure Associated Duct Underground"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_comunicacion_at010/collection.json",
+      "type": "application/json",
+      "title": "Points of Communication AT010"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_comunicacion_at080/collection.json",
+      "type": "application/json",
+      "title": "Points of Communication AT080"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_energia_ad010/collection.json",
+      "type": "application/json",
+      "title": "Points of Energy AD010"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_energia_ad030/collection.json",
+      "type": "application/json",
+      "title": "Points of Energy AD030"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

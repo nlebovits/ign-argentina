@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.395102Z",
+      "breaking": false,
+      "assets": {
+        "ign_plataforma_continental.parquet": {
+          "sha256": "e932a9a9e19468d98bdbc20c1ee0478012d67d998ef05c30babc4ec7f9a337d6",
+          "size_bytes": 1201090,
+          "href": "ign_plataforma_continental/ign_plataforma_continental.parquet",
+          "source_mtime": 1787665681.7011209,
+          "mtime": 1787665681.7011209,
+          "feature_count": 1,
+          "schema_fingerprint": "79e4c7bd80d97a29"
+        }
+      },
+      "changes": [
+        "ign_plataforma_continental.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:26.689591Z",
+      "breaking": false,
+      "assets": {
+        "ign_plataforma_continental.parquet": {
+          "sha256": "e932a9a9e19468d98bdbc20c1ee0478012d67d998ef05c30babc4ec7f9a337d6",
+          "size_bytes": 1201090,
+          "href": "ign_plataforma_continental/ign_plataforma_continental.parquet",
+          "source_mtime": 1787665681.7011209,
+          "mtime": 1787665681.7011209,
+          "feature_count": 1,
+          "schema_fingerprint": "79e4c7bd80d97a29"
+        },
+        "ign_plataforma_continental.pmtiles": {
+          "sha256": "7318ad5068bdb363e52d627ed42a0483bc8c5022e78890091c4a754165b8df80",
+          "size_bytes": 239007,
+          "href": "ign_plataforma_continental/ign_plataforma_continental.pmtiles",
+          "mtime": 1787672605.8529088
+        },
+        "ign_plataforma_continental.thumb.jpg": {
+          "sha256": "e17e51980e1e543bf3c978cd9f281351f8640c9e76beb57c0421097a05bc6ec1",
+          "size_bytes": 16092,
+          "href": "ign_plataforma_continental/ign_plataforma_continental.thumb.jpg",
+          "mtime": 1787672606.6318994
+        }
+      },
+      "changes": [
+        "ign_plataforma_continental.pmtiles",
+        "ign_plataforma_continental.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_plataforma_continental.pmtiles, ign_plataforma_continental.thumb.jpg"
+    }
+  ]
+}

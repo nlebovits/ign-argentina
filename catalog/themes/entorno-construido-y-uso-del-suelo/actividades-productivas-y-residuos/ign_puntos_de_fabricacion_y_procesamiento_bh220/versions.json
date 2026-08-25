@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.525311Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_fabricacion_y_procesamiento_bh220.parquet": {
+          "sha256": "998fd4674ab582a748aa50e984e701aa7d229eee15c233fbcd86550d25b6def1",
+          "size_bytes": 20864,
+          "href": "ign_puntos_de_fabricacion_y_procesamiento_bh220/ign_puntos_de_fabricacion_y_procesamiento_bh220.parquet",
+          "source_mtime": 1787665658.8013437,
+          "mtime": 1787665658.8013437,
+          "feature_count": 205,
+          "schema_fingerprint": "75c60f3db811e14d"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_fabricacion_y_procesamiento_bh220.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:51:27.505802Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_fabricacion_y_procesamiento_bh220.parquet": {
+          "sha256": "998fd4674ab582a748aa50e984e701aa7d229eee15c233fbcd86550d25b6def1",
+          "size_bytes": 20864,
+          "href": "ign_puntos_de_fabricacion_y_procesamiento_bh220/ign_puntos_de_fabricacion_y_procesamiento_bh220.parquet",
+          "source_mtime": 1787665658.8013437,
+          "mtime": 1787665658.8013437,
+          "feature_count": 205,
+          "schema_fingerprint": "75c60f3db811e14d"
+        },
+        "ign_puntos_de_fabricacion_y_procesamiento_bh220.pmtiles": {
+          "sha256": "379deceb0541efbb4356cf3ebf6678418831c9dff7e14c9e335c427fca190c67",
+          "size_bytes": 13356,
+          "href": "ign_puntos_de_fabricacion_y_procesamiento_bh220/ign_puntos_de_fabricacion_y_procesamiento_bh220.pmtiles",
+          "mtime": 1787673087.2192645
+        },
+        "ign_puntos_de_fabricacion_y_procesamiento_bh220.thumb.jpg": {
+          "sha256": "049db845fe28acf6d469195dbda3c0f8fc329636e13e2d775c87bd7f55bb326a",
+          "size_bytes": 10883,
+          "href": "ign_puntos_de_fabricacion_y_procesamiento_bh220/ign_puntos_de_fabricacion_y_procesamiento_bh220.thumb.jpg",
+          "mtime": 1787673087.4772615
+        }
+      },
+      "changes": [
+        "ign_puntos_de_fabricacion_y_procesamiento_bh220.pmtiles",
+        "ign_puntos_de_fabricacion_y_procesamiento_bh220.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_fabricacion_y_procesamiento_bh220.pmtiles, ign_puntos_de_fabricacion_y_procesamiento_bh220.thumb.jpg"
+    }
+  ]
+}

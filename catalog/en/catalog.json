@@ -1,0 +1,132 @@
+{
+  "type": "Catalog",
+  "id": "ign-argentina",
+  "stac_version": "1.1.0",
+  "description": "A cloud-native, thematically organized mirror of the WFS service of Argentina’s Instituto Geográfico Nacional.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "WFS Instituto Geográfico Nacional"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "child",
+      "href": "./themes/limites-y-gobierno/catalog.json",
+      "type": "application/json",
+      "title": "Boundaries and government"
+    },
+    {
+      "rel": "child",
+      "href": "./themes/hidrografia-y-costas/catalog.json",
+      "type": "application/json",
+      "title": "Hydrography and coasts"
+    },
+    {
+      "rel": "child",
+      "href": "./themes/relieve-ambiente-y-cobertura/catalog.json",
+      "type": "application/json",
+      "title": "Terrain, environment, and land cover"
+    },
+    {
+      "rel": "child",
+      "href": "./themes/entorno-construido-y-uso-del-suelo/catalog.json",
+      "type": "application/json",
+      "title": "Built environment and land use"
+    },
+    {
+      "rel": "child",
+      "href": "./themes/transporte-e-infraestructura/catalog.json",
+      "type": "application/json",
+      "title": "Transport and infrastructure"
+    },
+    {
+      "rel": "child",
+      "href": "./themes/geodesia-y-redes-de-referencia/catalog.json",
+      "type": "application/json",
+      "title": "Geodesy and reference networks"
+    },
+    {
+      "rel": "child",
+      "href": "./themes/aviacion-y-defensa/catalog.json",
+      "type": "application/json",
+      "title": "Aviation and defence"
+    },
+    {
+      "rel": "child",
+      "href": "./themes/cartografia-y-productos-de-referencia/catalog.json",
+      "type": "application/json",
+      "title": "Cartography and reference products"
+    },
+    {
+      "rel": "alternate",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    },
+    {
+      "rel": "icon",
+      "href": "../ign-logo.png",
+      "type": "image/png",
+      "title": "Instituto Geográfico Nacional of Argentina logo"
+    }
+  ],
+  "title": "Instituto Geográfico Nacional of Argentina WFS mirror",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

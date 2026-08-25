@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T14:06:27.963955Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_transporte_aereo_gb005.parquet": {
+          "sha256": "7b36794c7859fad6fc25a219df4678b0a71cde063d3d8d2eb7e1bb8d20319b6e",
+          "size_bytes": 11159,
+          "href": "ign_puntos_de_transporte_aereo_gb005/ign_puntos_de_transporte_aereo_gb005.parquet",
+          "source_mtime": 1787665038.7152913,
+          "mtime": 1787665038.7152913,
+          "feature_count": 60,
+          "schema_fingerprint": "ecc2a6dc36ebe743"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_transporte_aereo_gb005.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:47:47.357945Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_transporte_aereo_gb005.parquet": {
+          "sha256": "7b36794c7859fad6fc25a219df4678b0a71cde063d3d8d2eb7e1bb8d20319b6e",
+          "size_bytes": 11159,
+          "href": "ign_puntos_de_transporte_aereo_gb005/ign_puntos_de_transporte_aereo_gb005.parquet",
+          "source_mtime": 1787665038.7152913,
+          "mtime": 1787665038.7152913,
+          "feature_count": 60,
+          "schema_fingerprint": "ecc2a6dc36ebe743"
+        },
+        "ign_puntos_de_transporte_aereo_gb005.pmtiles": {
+          "sha256": "94f7d2f2f451cfd0e6784988df922dabb8cca719570987a256715835d983da65",
+          "size_bytes": 5484,
+          "href": "ign_puntos_de_transporte_aereo_gb005/ign_puntos_de_transporte_aereo_gb005.pmtiles",
+          "mtime": 1787672867.0488062
+        },
+        "ign_puntos_de_transporte_aereo_gb005.thumb.jpg": {
+          "sha256": "445caf8dbe41ff544a32181946a2339120a64d58a366ed473d82fb10db7a9791",
+          "size_bytes": 9149,
+          "href": "ign_puntos_de_transporte_aereo_gb005/ign_puntos_de_transporte_aereo_gb005.thumb.jpg",
+          "mtime": 1787672867.327803
+        }
+      },
+      "changes": [
+        "ign_puntos_de_transporte_aereo_gb005.pmtiles",
+        "ign_puntos_de_transporte_aereo_gb005.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_transporte_aereo_gb005.pmtiles, ign_puntos_de_transporte_aereo_gb005.thumb.jpg"
+    }
+  ]
+}

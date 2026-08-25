@@ -1,0 +1,138 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "id": "transporte-aereo-y-enlaces",
+  "title": "Air transport and links",
+  "description": "Subcatalog of air transport and links within “Transport and infrastructure”.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Transport and infrastructure"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/transporte-e-infraestructura/transporte-aereo-y-enlaces/catalog.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_cruces_y_enlaces_aq040/collection.json",
+      "type": "application/json",
+      "title": "Lines of Crossings and Links AQ040"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_transporte_aereo_gb055/collection.json",
+      "type": "application/json",
+      "title": "Lines of Transport Air GB055"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_cruces_y_enlaces_aq040/collection.json",
+      "type": "application/json",
+      "title": "Points of Crossings and Links AQ040"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_cruces_y_enlaces_aq065/collection.json",
+      "type": "application/json",
+      "title": "Points of Crossings and Links AQ065"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_cruces_y_enlaces_aq130/collection.json",
+      "type": "application/json",
+      "title": "Points of Crossings and Links AQ130"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_cruces_y_enlaces_bh070/collection.json",
+      "type": "application/json",
+      "title": "Points of Crossings and Links BH070"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_transporte_aereo_gb001/collection.json",
+      "type": "application/json",
+      "title": "Points of Transport Air GB001"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_transporte_aereo_gb005/collection.json",
+      "type": "application/json",
+      "title": "Points of Transport Air GB005"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_transporte_aereo_gb035/collection.json",
+      "type": "application/json",
+      "title": "Points of Transport Air GB035"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

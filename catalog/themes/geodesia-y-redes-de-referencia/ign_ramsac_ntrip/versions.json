@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.690497Z",
+      "breaking": false,
+      "assets": {
+        "ign_ramsac_ntrip.parquet": {
+          "sha256": "f40e4313c0fecc69d7a3761ba0f6fe794ddecc4bebbabad903bbc596bfb16ea0",
+          "size_bytes": 11713,
+          "href": "ign_ramsac_ntrip/ign_ramsac_ntrip.parquet",
+          "source_mtime": 1787665724.5327036,
+          "mtime": 1787665724.5327036,
+          "feature_count": 135,
+          "schema_fingerprint": "5a6da2b51e827da2"
+        }
+      },
+      "changes": [
+        "ign_ramsac_ntrip.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:54:44.482517Z",
+      "breaking": false,
+      "assets": {
+        "ign_ramsac_ntrip.parquet": {
+          "sha256": "f40e4313c0fecc69d7a3761ba0f6fe794ddecc4bebbabad903bbc596bfb16ea0",
+          "size_bytes": 11713,
+          "href": "ign_ramsac_ntrip/ign_ramsac_ntrip.parquet",
+          "source_mtime": 1787665724.5327036,
+          "mtime": 1787665724.5327036,
+          "feature_count": 135,
+          "schema_fingerprint": "5a6da2b51e827da2"
+        },
+        "ign_ramsac_ntrip.pmtiles": {
+          "sha256": "0f54b6bb9b45cd2e487397f8e488b058a08ea6bf77968e8c276a8c7bcacaf01f",
+          "size_bytes": 3436,
+          "href": "ign_ramsac_ntrip/ign_ramsac_ntrip.pmtiles",
+          "mtime": 1787673284.2160273
+        },
+        "ign_ramsac_ntrip.thumb.jpg": {
+          "sha256": "a0360842779ebc7bab59e541ba9049265409798330d5ff624c48894360b06011",
+          "size_bytes": 11792,
+          "href": "ign_ramsac_ntrip/ign_ramsac_ntrip.thumb.jpg",
+          "mtime": 1787673284.4580245
+        }
+      },
+      "changes": [
+        "ign_ramsac_ntrip.pmtiles",
+        "ign_ramsac_ntrip.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_ramsac_ntrip.pmtiles, ign_ramsac_ntrip.thumb.jpg"
+    }
+  ]
+}

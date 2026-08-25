@@ -1,0 +1,239 @@
+{
+  "type": "Collection",
+  "id": "ign_cartas_500000",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Maps 500000” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Cartography and reference products"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/cartografia-y-productos-de-referencia/ign_cartas_500000/ign_cartas_500000.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_cartas_500000"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/cartografia-y-productos-de-referencia/ign_cartas_500000/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "MultiPolygon",
+  "geoparquet:feature_count": 103,
+  "table:row_count": 103,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "carac",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "nombre",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "num_faja",
+      "type": "double",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "fecha_edic",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "meridiano_",
+      "type": "double",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "elipsoide",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "fecha_lev_",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "tipo_lev_c",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "marco_de_r",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "sist_de_pr",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Maps 500000",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -76.00000004,
+          -76.00000006,
+          -24.99999992,
+          -20.0
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_cartas_500000": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/cartografia-y-productos-de-referencia/ign_cartas_500000/ign_cartas_500000.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 297149,
+      "file:checksum": "122021f6fba660a64007969abd61aefbc5fc7bd9fce0df10b3c241b16b04a2ed271c",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_cartas_500000-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/cartografia-y-productos-de-referencia/ign_cartas_500000/ign_cartas_500000.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_cartas_500000 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 234789,
+      "file:checksum": "1220ca4f64bd3273147ce2aba6353673baddec4c6de26e9c98e5a558539e4ebcef49"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/cartografia-y-productos-de-referencia/ign_cartas_500000/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "polygon_ign",
+      "file:size": 471,
+      "file:checksum": "122047b2003c13bc914322250e870112f567758b01931a2afc3ec0359d975f633ce4"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/cartografia-y-productos-de-referencia/ign_cartas_500000/ign_cartas_500000.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 24462,
+      "file:checksum": "1220a0c8782b65814a2c9d78edef32e824e9133926d6cd4bfdf1c62ed52c1e30d669"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

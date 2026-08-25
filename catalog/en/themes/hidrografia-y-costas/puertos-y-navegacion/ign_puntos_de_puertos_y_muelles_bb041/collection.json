@@ -1,0 +1,229 @@
+{
+  "type": "Collection",
+  "id": "ign_puntos_de_puertos_y_muelles_bb041",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Points of Ports and Wharves BB041” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Ports and navigation"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/puertos-y-navegacion/ign_puntos_de_puertos_y_muelles_bb041/ign_puntos_de_puertos_y_muelles_bb041.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_puntos_de_puertos_y_muelles_bb041"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../../themes/hidrografia-y-costas/puertos-y-navegacion/ign_puntos_de_puertos_y_muelles_bb041/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 18,
+  "table:row_count": 18,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "fna",
+      "type": "string",
+      "description": "Full feature name as published by the WFS."
+    },
+    {
+      "name": "gna",
+      "type": "string",
+      "description": "Generic feature name as published by the WFS."
+    },
+    {
+      "name": "nam",
+      "type": "string",
+      "description": "Specific or qualifying component of the feature name as published by the WFS."
+    },
+    {
+      "name": "tro",
+      "type": "int64",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Points of Ports and Wharves BB041",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -67.45698853,
+          -45.86179273,
+          -57.52808206,
+          -34.57041968
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_puntos_de_puertos_y_muelles_bb041": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/puertos-y-navegacion/ign_puntos_de_puertos_y_muelles_bb041/ign_puntos_de_puertos_y_muelles_bb041.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 5802,
+      "file:checksum": "122001ba81972c38cb8c8b5c04c73881104b14c9fbda330f16011c1ac3e4d9099322",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_puntos_de_puertos_y_muelles_bb041-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/puertos-y-navegacion/ign_puntos_de_puertos_y_muelles_bb041/ign_puntos_de_puertos_y_muelles_bb041.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_puntos_de_puertos_y_muelles_bb041 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 2937,
+      "file:checksum": "1220e5b3ab5f931e9ab03cb477c295baf333dcc8aaeafb38c7f26030234cd15094a4"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/puertos-y-navegacion/ign_puntos_de_puertos_y_muelles_bb041/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "point_ign",
+      "file:size": 506,
+      "file:checksum": "1220536d2387feca57b8da4d846f75b5191e9ae794748545eccee50d8eb94fc33268"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/puertos-y-navegacion/ign_puntos_de_puertos_y_muelles_bb041/ign_puntos_de_puertos_y_muelles_bb041.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 22329,
+      "file:checksum": "12201894d0f8ee0a088c6344c8995506e58fd198fa5af3ac6387c135908c08c4e90c"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

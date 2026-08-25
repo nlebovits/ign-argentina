@@ -1,0 +1,229 @@
+{
+  "type": "Collection",
+  "id": "ign_nivelacion_alta_precision",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Levelling High Precision” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Geodesy and reference networks"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_nivelacion_alta_precision/ign_nivelacion_alta_precision.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_nivelacion_alta_precision"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/geodesia-y-redes-de-referencia/ign_nivelacion_alta_precision/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 18738,
+  "table:row_count": 18738,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "nomenclatura",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "red",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "latitud",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "longitud",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "cota",
+      "type": "double",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "marca",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "estado",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "ultima_visita",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Levelling High Precision",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -72.957298,
+          -54.80761875,
+          -53.64680556,
+          -22.09662765
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_nivelacion_alta_precision": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_nivelacion_alta_precision/ign_nivelacion_alta_precision.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 1333993,
+      "file:checksum": "12205a9593714f950ab619f2361e90988ea51d39f0908988ad4679436b246f41c249",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_nivelacion_alta_precision-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_nivelacion_alta_precision/ign_nivelacion_alta_precision.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_nivelacion_alta_precision (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1117790,
+      "file:checksum": "12209e078139768dc9182a6be1de30343c9f544850a42769a9ad2ed74517d7e164c2"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_nivelacion_alta_precision/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "point_ign",
+      "file:size": 490,
+      "file:checksum": "122061c0f26886994f9c843587274df0f1ed6db801cdeaefc89eb006d8b5703833fc"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_nivelacion_alta_precision/ign_nivelacion_alta_precision.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 48011,
+      "file:checksum": "1220e45e6be31bc495702cb67c11f570966ae4203f5d762aa9a8b377f53a8d88c986"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

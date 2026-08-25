@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.249124Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_transporte_aereo_gb055.parquet": {
+          "sha256": "ef42e2f03bd30265269ede678b80dcf53baa408fe7d6b0dd35f4717964b17421",
+          "size_bytes": 89950,
+          "href": "ign_lineas_de_transporte_aereo_gb055/ign_lineas_de_transporte_aereo_gb055.parquet",
+          "source_mtime": 1787665608.9358284,
+          "mtime": 1787665608.9358284,
+          "feature_count": 1065,
+          "schema_fingerprint": "3ca490f1a611897d"
+        }
+      },
+      "changes": [
+        "ign_lineas_de_transporte_aereo_gb055.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:55:14.994063Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_transporte_aereo_gb055.parquet": {
+          "sha256": "ef42e2f03bd30265269ede678b80dcf53baa408fe7d6b0dd35f4717964b17421",
+          "size_bytes": 89950,
+          "href": "ign_lineas_de_transporte_aereo_gb055/ign_lineas_de_transporte_aereo_gb055.parquet",
+          "source_mtime": 1787665608.9358284,
+          "mtime": 1787665608.9358284,
+          "feature_count": 1065,
+          "schema_fingerprint": "3ca490f1a611897d"
+        },
+        "ign_lineas_de_transporte_aereo_gb055.pmtiles": {
+          "sha256": "0d0b6c257eb30e2be9f085c653096ded93d923853b6b9f67e50e779489ff3bdd",
+          "size_bytes": 108367,
+          "href": "ign_lineas_de_transporte_aereo_gb055/ign_lineas_de_transporte_aereo_gb055.pmtiles",
+          "mtime": 1787673314.7946823
+        },
+        "ign_lineas_de_transporte_aereo_gb055.thumb.jpg": {
+          "sha256": "4b41fddd7d8b201a010479cd9dc96f4e1c8da46672466992df8d968b74d0a16f",
+          "size_bytes": 7077,
+          "href": "ign_lineas_de_transporte_aereo_gb055/ign_lineas_de_transporte_aereo_gb055.thumb.jpg",
+          "mtime": 1787673314.9766803
+        }
+      },
+      "changes": [
+        "ign_lineas_de_transporte_aereo_gb055.pmtiles",
+        "ign_lineas_de_transporte_aereo_gb055.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_lineas_de_transporte_aereo_gb055.pmtiles, ign_lineas_de_transporte_aereo_gb055.thumb.jpg"
+    }
+  ]
+}

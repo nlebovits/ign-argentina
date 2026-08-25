@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T14:06:27.914630Z",
+      "breaking": false,
+      "assets": {
+        "ign_doscientas_millas_sector_antartico.parquet": {
+          "sha256": "167289c473d5c8e560efd437d2f1ce79def9dbd2b66e9395b3087532375b743f",
+          "size_bytes": 33786075,
+          "href": "ign_doscientas_millas_sector_antartico/ign_doscientas_millas_sector_antartico.parquet",
+          "source_mtime": 1787665110.436616,
+          "mtime": 1787665110.436616,
+          "feature_count": 1,
+          "schema_fingerprint": "0fc9b021c4754895"
+        }
+      },
+      "changes": [
+        "ign_doscientas_millas_sector_antartico.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:56:37.939691Z",
+      "breaking": false,
+      "assets": {
+        "ign_doscientas_millas_sector_antartico.parquet": {
+          "sha256": "167289c473d5c8e560efd437d2f1ce79def9dbd2b66e9395b3087532375b743f",
+          "size_bytes": 33786075,
+          "href": "ign_doscientas_millas_sector_antartico/ign_doscientas_millas_sector_antartico.parquet",
+          "source_mtime": 1787665110.436616,
+          "mtime": 1787665110.436616,
+          "feature_count": 1,
+          "schema_fingerprint": "0fc9b021c4754895"
+        },
+        "ign_doscientas_millas_sector_antartico.pmtiles": {
+          "sha256": "b73ab8f41ae38bfacb8c5b59b98649ab768fed7f7482e7dff6c0c554703d40da",
+          "size_bytes": 10427724,
+          "href": "ign_doscientas_millas_sector_antartico/ign_doscientas_millas_sector_antartico.pmtiles",
+          "mtime": 1787673394.152789
+        },
+        "ign_doscientas_millas_sector_antartico.thumb.jpg": {
+          "sha256": "18c6865a31478b7c971fe98cc28d12941a0a76290a479858c45e6319db2747b6",
+          "size_bytes": 11964,
+          "href": "ign_doscientas_millas_sector_antartico/ign_doscientas_millas_sector_antartico.thumb.jpg",
+          "mtime": 1787673397.184755
+        }
+      },
+      "changes": [
+        "ign_doscientas_millas_sector_antartico.pmtiles",
+        "ign_doscientas_millas_sector_antartico.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_doscientas_millas_sector_antartico.pmtiles, ign_doscientas_millas_sector_antartico.thumb.jpg"
+    }
+  ]
+}

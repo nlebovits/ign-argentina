@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.433031Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_aguas_continentales_bh051.parquet": {
+          "sha256": "688025d4d4e407f97806c5ca97e602af2ba4b630127d233964fc508be5c41caf",
+          "size_bytes": 14813,
+          "href": "ign_puntos_de_aguas_continentales_bh051/ign_puntos_de_aguas_continentales_bh051.parquet",
+          "source_mtime": 1787665241.483371,
+          "mtime": 1787665241.483371,
+          "feature_count": 125,
+          "schema_fingerprint": "88a22550a3f685d1"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_aguas_continentales_bh051.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:54:11.470885Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_aguas_continentales_bh051.parquet": {
+          "sha256": "688025d4d4e407f97806c5ca97e602af2ba4b630127d233964fc508be5c41caf",
+          "size_bytes": 14813,
+          "href": "ign_puntos_de_aguas_continentales_bh051/ign_puntos_de_aguas_continentales_bh051.parquet",
+          "source_mtime": 1787665241.483371,
+          "mtime": 1787665241.483371,
+          "feature_count": 125,
+          "schema_fingerprint": "88a22550a3f685d1"
+        },
+        "ign_puntos_de_aguas_continentales_bh051.pmtiles": {
+          "sha256": "2ff90c6bfab2d348903f10472f9f17b1b37a5225ccbb553bc871d400e742893d",
+          "size_bytes": 13088,
+          "href": "ign_puntos_de_aguas_continentales_bh051/ign_puntos_de_aguas_continentales_bh051.pmtiles",
+          "mtime": 1787673251.3533986
+        },
+        "ign_puntos_de_aguas_continentales_bh051.thumb.jpg": {
+          "sha256": "148cdff75802d3da0b3efed6ef87bdbb38fafcf132bac480b5cce6e500cd8cf1",
+          "size_bytes": 11007,
+          "href": "ign_puntos_de_aguas_continentales_bh051/ign_puntos_de_aguas_continentales_bh051.thumb.jpg",
+          "mtime": 1787673251.4533975
+        }
+      },
+      "changes": [
+        "ign_puntos_de_aguas_continentales_bh051.pmtiles",
+        "ign_puntos_de_aguas_continentales_bh051.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_aguas_continentales_bh051.pmtiles, ign_puntos_de_aguas_continentales_bh051.thumb.jpg"
+    }
+  ]
+}

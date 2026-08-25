@@ -1,0 +1,224 @@
+{
+  "type": "Collection",
+  "id": "ign_instalacion_militar_su001",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Facility Military SU001” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Aviation and defence"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_instalacion_militar_su001/ign_instalacion_militar_su001.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_instalacion_militar_su001"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/aviacion-y-defensa/ign_instalacion_militar_su001/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 152,
+  "table:row_count": 152,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "fna",
+      "type": "string",
+      "description": "Full feature name as published by the WFS."
+    },
+    {
+      "name": "gna",
+      "type": "string",
+      "description": "Generic feature name as published by the WFS."
+    },
+    {
+      "name": "nam",
+      "type": "string",
+      "description": "Specific or qualifying component of the feature name as published by the WFS."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Facility Military SU001",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -72.15180003,
+          -54.80421846,
+          -53.6908013,
+          -22.51823323
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_instalacion_militar_su001": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_instalacion_militar_su001/ign_instalacion_militar_su001.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 17507,
+      "file:checksum": "1220b6e0b27a30b63aa384aee67d04e3dcfcae96977a7a8fe6af78fef829e796d401",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_instalacion_militar_su001-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_instalacion_militar_su001/ign_instalacion_militar_su001.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_instalacion_militar_su001 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 24020,
+      "file:checksum": "1220e5f44711566bb52376056dd4be587019ca97e1530de0511667d0e86fae6e0115"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_instalacion_militar_su001/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "point_ign",
+      "file:size": 490,
+      "file:checksum": "1220dc0af158a212fe26612aa9601391acb2f8311f34b063da59c5f2e39f35516b41"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_instalacion_militar_su001/ign_instalacion_militar_su001.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 29668,
+      "file:checksum": "1220626ce67227f460fc4d1196acd83b3537dbdc29a60684906b7c32252fcb302c33"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

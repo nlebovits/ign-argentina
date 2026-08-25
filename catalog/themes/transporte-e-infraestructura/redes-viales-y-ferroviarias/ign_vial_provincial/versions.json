@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.890127Z",
+      "breaking": false,
+      "assets": {
+        "ign_vial_provincial.parquet": {
+          "sha256": "4da5123fc619660a53aa5cf982246e628825b7d93eddb2201e28464e3484ae59",
+          "size_bytes": 12321985,
+          "href": "ign_vial_provincial/ign_vial_provincial.parquet",
+          "source_mtime": 1787665795.9950063,
+          "mtime": 1787665795.9950063,
+          "feature_count": 12928,
+          "schema_fingerprint": "63506cf313d5990c"
+        }
+      },
+      "changes": [
+        "ign_vial_provincial.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:33.990855Z",
+      "breaking": false,
+      "assets": {
+        "ign_vial_provincial.parquet": {
+          "sha256": "4da5123fc619660a53aa5cf982246e628825b7d93eddb2201e28464e3484ae59",
+          "size_bytes": 12321985,
+          "href": "ign_vial_provincial/ign_vial_provincial.parquet",
+          "source_mtime": 1787665795.9950063,
+          "mtime": 1787665795.9950063,
+          "feature_count": 12928,
+          "schema_fingerprint": "63506cf313d5990c"
+        },
+        "ign_vial_provincial.pmtiles": {
+          "sha256": "022b48a28f9cba2dc888dc9f6ddc5a248fdb6dc269958db5a746e289d4012337",
+          "size_bytes": 4839448,
+          "href": "ign_vial_provincial/ign_vial_provincial.pmtiles",
+          "mtime": 1787672612.434829
+        },
+        "ign_vial_provincial.thumb.jpg": {
+          "sha256": "fdf5782d4a63d2ec1d8ed0e13063de121af49b829be0c6cca116f02dce3bf9c9",
+          "size_bytes": 21946,
+          "href": "ign_vial_provincial/ign_vial_provincial.thumb.jpg",
+          "mtime": 1787672613.7198136
+        }
+      },
+      "changes": [
+        "ign_vial_provincial.pmtiles",
+        "ign_vial_provincial.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_vial_provincial.pmtiles, ign_vial_provincial.thumb.jpg"
+    }
+  ]
+}

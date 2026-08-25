@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.649522Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_cruces_y_enlaces_aq130.parquet": {
+          "sha256": "b1152dbd21958dcebbc23d79b203c0243d7073f679d1f2f113d7f890d08d704e",
+          "size_bytes": 7338,
+          "href": "ign_puntos_de_cruces_y_enlaces_aq130/ign_puntos_de_cruces_y_enlaces_aq130.parquet",
+          "source_mtime": 1787665841.7165596,
+          "mtime": 1787665841.7165596,
+          "feature_count": 28,
+          "schema_fingerprint": "6cbf4ed2d5b90785"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_cruces_y_enlaces_aq130.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:53:39.566956Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_cruces_y_enlaces_aq130.parquet": {
+          "sha256": "b1152dbd21958dcebbc23d79b203c0243d7073f679d1f2f113d7f890d08d704e",
+          "size_bytes": 7338,
+          "href": "ign_puntos_de_cruces_y_enlaces_aq130/ign_puntos_de_cruces_y_enlaces_aq130.parquet",
+          "source_mtime": 1787665841.7165596,
+          "mtime": 1787665841.7165596,
+          "feature_count": 28,
+          "schema_fingerprint": "6cbf4ed2d5b90785"
+        },
+        "ign_puntos_de_cruces_y_enlaces_aq130.pmtiles": {
+          "sha256": "6b56a66743e65bc812cfe96f405033226def9b47508b58adb76d6b1b33aebbaa",
+          "size_bytes": 5698,
+          "href": "ign_puntos_de_cruces_y_enlaces_aq130/ign_puntos_de_cruces_y_enlaces_aq130.pmtiles",
+          "mtime": 1787673217.7357793
+        },
+        "ign_puntos_de_cruces_y_enlaces_aq130.thumb.jpg": {
+          "sha256": "5944cdd018a5c30c87f5702636459dfa969574a90f3a5cd506d5699ad72b2d1d",
+          "size_bytes": 10851,
+          "href": "ign_puntos_de_cruces_y_enlaces_aq130/ign_puntos_de_cruces_y_enlaces_aq130.thumb.jpg",
+          "mtime": 1787673219.529759
+        }
+      },
+      "changes": [
+        "ign_puntos_de_cruces_y_enlaces_aq130.pmtiles",
+        "ign_puntos_de_cruces_y_enlaces_aq130.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_cruces_y_enlaces_aq130.pmtiles, ign_puntos_de_cruces_y_enlaces_aq130.thumb.jpg"
+    }
+  ]
+}

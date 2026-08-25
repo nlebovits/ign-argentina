@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.318609Z",
+      "breaking": false,
+      "assets": {
+        "ign_mareas_y_corrientes_bg020.parquet": {
+          "sha256": "6efa7df29d80838467e8c45153b906cee162bfbf3b78633644ddf1889071b9bd",
+          "size_bytes": 6228,
+          "href": "ign_mareas_y_corrientes_bg020/ign_mareas_y_corrientes_bg020.parquet",
+          "source_mtime": 1787665529.4875994,
+          "mtime": 1787665529.4875994,
+          "feature_count": 21,
+          "schema_fingerprint": "b0921d79b73c0622"
+        }
+      },
+      "changes": [
+        "ign_mareas_y_corrientes_bg020.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:46:30.015508Z",
+      "breaking": false,
+      "assets": {
+        "ign_mareas_y_corrientes_bg020.parquet": {
+          "sha256": "6efa7df29d80838467e8c45153b906cee162bfbf3b78633644ddf1889071b9bd",
+          "size_bytes": 6228,
+          "href": "ign_mareas_y_corrientes_bg020/ign_mareas_y_corrientes_bg020.parquet",
+          "source_mtime": 1787665529.4875994,
+          "mtime": 1787665529.4875994,
+          "feature_count": 21,
+          "schema_fingerprint": "b0921d79b73c0622"
+        },
+        "ign_mareas_y_corrientes_bg020.pmtiles": {
+          "sha256": "58458edf6fd4a490a972388656c1228e773772d745fdf0216b113213295f6a98",
+          "size_bytes": 2428,
+          "href": "ign_mareas_y_corrientes_bg020/ign_mareas_y_corrientes_bg020.pmtiles",
+          "mtime": 1787672789.7737122
+        },
+        "ign_mareas_y_corrientes_bg020.thumb.jpg": {
+          "sha256": "7e01cb3be8d7e3a49b97e285953568e61726b9cdbdc2263c9c6d630659879684",
+          "size_bytes": 6406,
+          "href": "ign_mareas_y_corrientes_bg020/ign_mareas_y_corrientes_bg020.thumb.jpg",
+          "mtime": 1787672789.9967096
+        }
+      },
+      "changes": [
+        "ign_mareas_y_corrientes_bg020.pmtiles",
+        "ign_mareas_y_corrientes_bg020.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_mareas_y_corrientes_bg020.pmtiles, ign_mareas_y_corrientes_bg020.thumb.jpg"
+    }
+  ]
+}

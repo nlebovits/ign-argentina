@@ -1,0 +1,229 @@
+{
+  "type": "Collection",
+  "id": "ign_controles_ah070",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Controls AH070” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Geodesy and reference networks"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_controles_ah070/ign_controles_ah070.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_controles_ah070"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/geodesia-y-redes-de-referencia/ign_controles_ah070/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 228,
+  "table:row_count": 228,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "fna",
+      "type": "string",
+      "description": "Full feature name as published by the WFS."
+    },
+    {
+      "name": "gna",
+      "type": "string",
+      "description": "Generic feature name as published by the WFS."
+    },
+    {
+      "name": "nam",
+      "type": "string",
+      "description": "Specific or qualifying component of the feature name as published by the WFS."
+    },
+    {
+      "name": "bcp",
+      "type": "decimal128(38, 0)",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Controls AH070",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -72.88508937,
+          -54.86802653,
+          -53.64404686,
+          -22.05369405
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_controles_ah070": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_controles_ah070/ign_controles_ah070.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 24229,
+      "file:checksum": "1220e0cc863efc02244b8098992e9ad1293ceb939e5aa0bd244ed4de36299a85d1ae",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_controles_ah070-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_controles_ah070/ign_controles_ah070.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_controles_ah070 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 17044,
+      "file:checksum": "1220cfc8247d2c4f1d44e624b37bf0a27cd60249c799d8417427482763e87cc6a8b0"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_controles_ah070/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "point_ign",
+      "file:size": 470,
+      "file:checksum": "1220e8853f03e484d512592d728aee5066de5c5089d2ed56b8574bf18154c78d616d"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_controles_ah070/ign_controles_ah070.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 42398,
+      "file:checksum": "1220e92f0f78e6ef48b9f287452da0ce81bab4630547ae89ccb1082bf0943a6ffe8b"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

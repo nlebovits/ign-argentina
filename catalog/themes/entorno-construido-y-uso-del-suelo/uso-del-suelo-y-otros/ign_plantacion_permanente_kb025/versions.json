@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.386104Z",
+      "breaking": false,
+      "assets": {
+        "ign_plantacion_permanente_kb025.parquet": {
+          "sha256": "65215db1be19ae93cb6081f9f556b1b3e69531688d765924a272976a663f816b",
+          "size_bytes": 1296352,
+          "href": "ign_plantacion_permanente_kb025/ign_plantacion_permanente_kb025.parquet",
+          "source_mtime": 1787665671.1932232,
+          "mtime": 1787665671.1932232,
+          "feature_count": 2031,
+          "schema_fingerprint": "5b20ad120201a4b5"
+        }
+      },
+      "changes": [
+        "ign_plantacion_permanente_kb025.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:51:35.612679Z",
+      "breaking": false,
+      "assets": {
+        "ign_plantacion_permanente_kb025.parquet": {
+          "sha256": "65215db1be19ae93cb6081f9f556b1b3e69531688d765924a272976a663f816b",
+          "size_bytes": 1296352,
+          "href": "ign_plantacion_permanente_kb025/ign_plantacion_permanente_kb025.parquet",
+          "source_mtime": 1787665671.1932232,
+          "mtime": 1787665671.1932232,
+          "feature_count": 2031,
+          "schema_fingerprint": "5b20ad120201a4b5"
+        },
+        "ign_plantacion_permanente_kb025.pmtiles": {
+          "sha256": "949a863a89f0ccc1df5d397d947bf97ab8c8b0cdac1c27c1d224a4a521c279f0",
+          "size_bytes": 735885,
+          "href": "ign_plantacion_permanente_kb025/ign_plantacion_permanente_kb025.pmtiles",
+          "mtime": 1787673094.9971757
+        },
+        "ign_plantacion_permanente_kb025.thumb.jpg": {
+          "sha256": "0626f11d8386caab85b8f68eaf465725d866d5e4951126c296188036a3db398e",
+          "size_bytes": 11412,
+          "href": "ign_plantacion_permanente_kb025/ign_plantacion_permanente_kb025.thumb.jpg",
+          "mtime": 1787673095.5461695
+        }
+      },
+      "changes": [
+        "ign_plantacion_permanente_kb025.pmtiles",
+        "ign_plantacion_permanente_kb025.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_plantacion_permanente_kb025.pmtiles, ign_plantacion_permanente_kb025.thumb.jpg"
+    }
+  ]
+}

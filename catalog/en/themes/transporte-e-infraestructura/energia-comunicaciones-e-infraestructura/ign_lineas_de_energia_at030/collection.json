@@ -1,0 +1,234 @@
+{
+  "type": "Collection",
+  "id": "ign_lineas_de_energia_at030",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Lines of Energy AT030” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Energy, communications, and infrastructure"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/energia-comunicaciones-e-infraestructura/ign_lineas_de_energia_at030/ign_lineas_de_energia_at030.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_lineas_de_energia_at030"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../../themes/transporte-e-infraestructura/energia-comunicaciones-e-infraestructura/ign_lineas_de_energia_at030/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "MultiLineString",
+  "geoparquet:feature_count": 333208,
+  "table:row_count": 333208,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "fna",
+      "type": "string",
+      "description": "Full feature name as published by the WFS."
+    },
+    {
+      "name": "gna",
+      "type": "string",
+      "description": "Generic feature name as published by the WFS."
+    },
+    {
+      "name": "nam",
+      "type": "string",
+      "description": "Specific or qualifying component of the feature name as published by the WFS."
+    },
+    {
+      "name": "fun",
+      "type": "double",
+      "description": "Functional code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "ten",
+      "type": "decimal128(38, 0)",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Lines of Energy AT030",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -72.23190257,
+          -51.65729963,
+          -55.64561198,
+          -22.54156044
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_lineas_de_energia_at030": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/energia-comunicaciones-e-infraestructura/ign_lineas_de_energia_at030/ign_lineas_de_energia_at030.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 18744776,
+      "file:checksum": "1220345f9c575da08a95aab9dccf13bb2b69ff8ceef716609b6506c5823f63047555",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_lineas_de_energia_at030-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/energia-comunicaciones-e-infraestructura/ign_lineas_de_energia_at030/ign_lineas_de_energia_at030.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_lineas_de_energia_at030 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 33162931,
+      "file:checksum": "122069241dd0cf336be82915b9dde289bf57ef690e70ac5423908feb71b51ec0e24f"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/energia-comunicaciones-e-infraestructura/ign_lineas_de_energia_at030/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "line_ign",
+      "file:size": 473,
+      "file:checksum": "122060e3a508a43e5e9dbcbaf9208106725a449efab9d6b74aae0bac14b472a28816"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/energia-comunicaciones-e-infraestructura/ign_lineas_de_energia_at030/ign_lineas_de_energia_at030.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 166290,
+      "file:checksum": "1220acd2edccfa42f76b63331679a37bfd5f4e1f2ffcebc72b255aada9bf297a5bcf"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

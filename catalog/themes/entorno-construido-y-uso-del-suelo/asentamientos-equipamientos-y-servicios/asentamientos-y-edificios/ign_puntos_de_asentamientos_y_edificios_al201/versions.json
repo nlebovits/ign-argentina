@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.563236Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_asentamientos_y_edificios_al201.parquet": {
+          "sha256": "025f3101a030d6ab745ba28bd67473d7d887b33e594e62c09c1e28f3260b049b",
+          "size_bytes": 89114,
+          "href": "ign_puntos_de_asentamientos_y_edificios_al201/ign_puntos_de_asentamientos_y_edificios_al201.parquet",
+          "source_mtime": 1787665825.7357159,
+          "mtime": 1787665825.7357159,
+          "feature_count": 1076,
+          "schema_fingerprint": "b0921d79b73c0622"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_asentamientos_y_edificios_al201.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:46:38.524477Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_asentamientos_y_edificios_al201.parquet": {
+          "sha256": "025f3101a030d6ab745ba28bd67473d7d887b33e594e62c09c1e28f3260b049b",
+          "size_bytes": 89114,
+          "href": "ign_puntos_de_asentamientos_y_edificios_al201/ign_puntos_de_asentamientos_y_edificios_al201.parquet",
+          "source_mtime": 1787665825.7357159,
+          "mtime": 1787665825.7357159,
+          "feature_count": 1076,
+          "schema_fingerprint": "b0921d79b73c0622"
+        },
+        "ign_puntos_de_asentamientos_y_edificios_al201.pmtiles": {
+          "sha256": "7f18c603bfb27478059fe0b1343ef204088197ce12ba2caf1668f13c3bad5bbc",
+          "size_bytes": 194862,
+          "href": "ign_puntos_de_asentamientos_y_edificios_al201/ign_puntos_de_asentamientos_y_edificios_al201.pmtiles",
+          "mtime": 1787672798.3186116
+        },
+        "ign_puntos_de_asentamientos_y_edificios_al201.thumb.jpg": {
+          "sha256": "3a062f99099b85331b6cf05f6dd38613539ef99a7c05570818566713f8dd03bf",
+          "size_bytes": 12211,
+          "href": "ign_puntos_de_asentamientos_y_edificios_al201/ign_puntos_de_asentamientos_y_edificios_al201.thumb.jpg",
+          "mtime": 1787672798.5056093
+        }
+      },
+      "changes": [
+        "ign_puntos_de_asentamientos_y_edificios_al201.pmtiles",
+        "ign_puntos_de_asentamientos_y_edificios_al201.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_asentamientos_y_edificios_al201.pmtiles, ign_puntos_de_asentamientos_y_edificios_al201.thumb.jpg"
+    }
+  ]
+}

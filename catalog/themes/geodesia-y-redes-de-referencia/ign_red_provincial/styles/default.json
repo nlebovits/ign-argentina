@@ -1,0 +1,25 @@
+{
+  "version": 8,
+  "name": "point_ign",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../ign_red_provincial.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 4
+    }
+  },
+  "layers": [
+    {
+      "id": "circle-0",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "ign_red_provincial",
+      "paint": {
+        "circle-color": "#ff9e17",
+        "circle-radius": 3.5,
+        "circle-opacity": 1.0
+      }
+    }
+  ]
+}

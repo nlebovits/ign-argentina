@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.595941Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_extraccion_aa052.parquet": {
+          "sha256": "93f9acdb55dd5b87cf6a76ab8f34827926f156c4273a2fabb6291e96cfe97684",
+          "size_bytes": 2998485,
+          "href": "ign_areas_de_extraccion_aa052/ign_areas_de_extraccion_aa052.parquet",
+          "source_mtime": 1787665864.6733353,
+          "mtime": 1787665864.6733353,
+          "feature_count": 872,
+          "schema_fingerprint": "ee1c9dee4392b570"
+        }
+      },
+      "changes": [
+        "ign_areas_de_extraccion_aa052.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:54:09.538874Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_extraccion_aa052.parquet": {
+          "sha256": "93f9acdb55dd5b87cf6a76ab8f34827926f156c4273a2fabb6291e96cfe97684",
+          "size_bytes": 2998485,
+          "href": "ign_areas_de_extraccion_aa052/ign_areas_de_extraccion_aa052.parquet",
+          "source_mtime": 1787665864.6733353,
+          "mtime": 1787665864.6733353,
+          "feature_count": 872,
+          "schema_fingerprint": "ee1c9dee4392b570"
+        },
+        "ign_areas_de_extraccion_aa052.pmtiles": {
+          "sha256": "64afe0bcdf1cecf19bea3269377cffba1712c6787bc848a03c8d1961f406096c",
+          "size_bytes": 1653080,
+          "href": "ign_areas_de_extraccion_aa052/ign_areas_de_extraccion_aa052.pmtiles",
+          "mtime": 1787673249.101424
+        },
+        "ign_areas_de_extraccion_aa052.thumb.jpg": {
+          "sha256": "9e96816f2b539669cc240c2f88cda6fc40da320658f9e662efec9cd0c20c7bcd",
+          "size_bytes": 7199,
+          "href": "ign_areas_de_extraccion_aa052/ign_areas_de_extraccion_aa052.thumb.jpg",
+          "mtime": 1787673249.47042
+        }
+      },
+      "changes": [
+        "ign_areas_de_extraccion_aa052.pmtiles",
+        "ign_areas_de_extraccion_aa052.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_extraccion_aa052.pmtiles, ign_areas_de_extraccion_aa052.thumb.jpg"
+    }
+  ]
+}

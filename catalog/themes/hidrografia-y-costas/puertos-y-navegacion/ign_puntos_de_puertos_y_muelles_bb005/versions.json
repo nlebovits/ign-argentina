@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.611402Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_puertos_y_muelles_bb005.parquet": {
+          "sha256": "9416a5064adf1f19044e49f7913755fc041f90356ebd6b869a2d4968734cd042",
+          "size_bytes": 17576,
+          "href": "ign_puntos_de_puertos_y_muelles_bb005/ign_puntos_de_puertos_y_muelles_bb005.parquet",
+          "source_mtime": 1787665712.8198178,
+          "mtime": 1787665712.8198178,
+          "feature_count": 155,
+          "schema_fingerprint": "c4e2b564ae6abd15"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_puertos_y_muelles_bb005.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:47:19.511550Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_puertos_y_muelles_bb005.parquet": {
+          "sha256": "9416a5064adf1f19044e49f7913755fc041f90356ebd6b869a2d4968734cd042",
+          "size_bytes": 17576,
+          "href": "ign_puntos_de_puertos_y_muelles_bb005/ign_puntos_de_puertos_y_muelles_bb005.parquet",
+          "source_mtime": 1787665712.8198178,
+          "mtime": 1787665712.8198178,
+          "feature_count": 155,
+          "schema_fingerprint": "c4e2b564ae6abd15"
+        },
+        "ign_puntos_de_puertos_y_muelles_bb005.pmtiles": {
+          "sha256": "f57d82efcb2ae9cde92d11b07359612488ce29d2750cc2303007b49b7df9cdb7",
+          "size_bytes": 17505,
+          "href": "ign_puntos_de_puertos_y_muelles_bb005/ign_puntos_de_puertos_y_muelles_bb005.pmtiles",
+          "mtime": 1787672839.2901306
+        },
+        "ign_puntos_de_puertos_y_muelles_bb005.thumb.jpg": {
+          "sha256": "b6867a56aae5a4864c03474b4656d7e40e6265fbbd5a20ee720557d9dbceebcd",
+          "size_bytes": 9057,
+          "href": "ign_puntos_de_puertos_y_muelles_bb005/ign_puntos_de_puertos_y_muelles_bb005.thumb.jpg",
+          "mtime": 1787672839.4891284
+        }
+      },
+      "changes": [
+        "ign_puntos_de_puertos_y_muelles_bb005.pmtiles",
+        "ign_puntos_de_puertos_y_muelles_bb005.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_puertos_y_muelles_bb005.pmtiles, ign_puntos_de_puertos_y_muelles_bb005.thumb.jpg"
+    }
+  ]
+}

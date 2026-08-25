@@ -1,0 +1,180 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "id": "aguas-continentales",
+  "title": "Inland waters",
+  "description": "Subcatalog of inland waters within “Hydrography and coasts”.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Hydrography and coasts"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/hidrografia-y-costas/aguas-continentales/catalog.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_aguas_continentales_041101/collection.json",
+      "type": "application/json",
+      "title": "Areas of Waters Inland 041101"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_aguas_continentales_bh020/collection.json",
+      "type": "application/json",
+      "title": "Areas of Waters Inland BH020"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_aguas_continentales_bh130/collection.json",
+      "type": "application/json",
+      "title": "Areas of Waters Inland BH130"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_aguas_continentales_bh140/collection.json",
+      "type": "application/json",
+      "title": "Areas of Waters Inland BH140"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_aguas_continentales_intermitente/collection.json",
+      "type": "application/json",
+      "title": "Areas of Waters Inland Intermittent"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_aguas_continentales_perenne/collection.json",
+      "type": "application/json",
+      "title": "Areas of Waters Inland Perenne"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_aguas_continentales_bh010/collection.json",
+      "type": "application/json",
+      "title": "Lines of Waters Inland BH010"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_aguas_continentales_bh020/collection.json",
+      "type": "application/json",
+      "title": "Lines of Waters Inland BH020"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_aguas_continentales_bh030/collection.json",
+      "type": "application/json",
+      "title": "Lines of Waters Inland BH030"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_aguas_continentales_bi020/collection.json",
+      "type": "application/json",
+      "title": "Lines of Waters Inland BI020"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_aguas_continentales_intermitentes/collection.json",
+      "type": "application/json",
+      "title": "Lines of Waters Inland Intermittent"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_aguas_continentales_perenne/collection.json",
+      "type": "application/json",
+      "title": "Lines of Waters Inland Perenne"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_aguas_continentales_041101/collection.json",
+      "type": "application/json",
+      "title": "Points of Waters Inland 041101"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_aguas_continentales_bh051/collection.json",
+      "type": "application/json",
+      "title": "Points of Waters Inland BH051"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_aguas_continentales_bh170/collection.json",
+      "type": "application/json",
+      "title": "Points of Waters Inland BH170"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_aguas_continentales_bh180/collection.json",
+      "type": "application/json",
+      "title": "Points of Waters Inland BH180"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

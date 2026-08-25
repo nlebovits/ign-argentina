@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.954475Z",
+      "breaking": false,
+      "assets": {
+        "ign_hitos_interprovinciales.parquet": {
+          "sha256": "c3cf1fab09de10fe67e208c48294cb4b6b2d0a36c2306a201245051562e43557",
+          "size_bytes": 10749,
+          "href": "ign_hitos_interprovinciales/ign_hitos_interprovinciales.parquet",
+          "source_mtime": 1787665411.4977398,
+          "mtime": 1787665411.4977398,
+          "feature_count": 143,
+          "schema_fingerprint": "48a91ac408a5b852"
+        }
+      },
+      "changes": [
+        "ign_hitos_interprovinciales.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:46:35.512268Z",
+      "breaking": false,
+      "assets": {
+        "ign_hitos_interprovinciales.parquet": {
+          "sha256": "c3cf1fab09de10fe67e208c48294cb4b6b2d0a36c2306a201245051562e43557",
+          "size_bytes": 10749,
+          "href": "ign_hitos_interprovinciales/ign_hitos_interprovinciales.parquet",
+          "source_mtime": 1787665411.4977398,
+          "mtime": 1787665411.4977398,
+          "feature_count": 143,
+          "schema_fingerprint": "48a91ac408a5b852"
+        },
+        "ign_hitos_interprovinciales.pmtiles": {
+          "sha256": "d9d4da39fa83a1d5e2801e0ec317eeb0d095ead877a40e413cae937e56d7aa1a",
+          "size_bytes": 6247,
+          "href": "ign_hitos_interprovinciales/ign_hitos_interprovinciales.pmtiles",
+          "mtime": 1787672795.3286467
+        },
+        "ign_hitos_interprovinciales.thumb.jpg": {
+          "sha256": "7ff302a064a0e502a528c8be47c21831b0e53a9d845f48aecdc25781eaf8232f",
+          "size_bytes": 10183,
+          "href": "ign_hitos_interprovinciales/ign_hitos_interprovinciales.thumb.jpg",
+          "mtime": 1787672795.4936447
+        }
+      },
+      "changes": [
+        "ign_hitos_interprovinciales.pmtiles",
+        "ign_hitos_interprovinciales.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_hitos_interprovinciales.pmtiles, ign_hitos_interprovinciales.thumb.jpg"
+    }
+  ]
+}

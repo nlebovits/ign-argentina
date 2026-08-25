@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.784768Z",
+      "breaking": false,
+      "assets": {
+        "ign_cartas_50000.parquet": {
+          "sha256": "68630b47c5c444f1286baf4381840befd95ffebc9c6edccdc101c54331f6ae49",
+          "size_bytes": 2671554,
+          "href": "ign_cartas_50000/ign_cartas_50000.parquet",
+          "source_mtime": 1787665125.9454691,
+          "mtime": 1787665125.9454691,
+          "feature_count": 7195,
+          "schema_fingerprint": "b30b762bfd45d8a7"
+        }
+      },
+      "changes": [
+        "ign_cartas_50000.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:42:58.555246Z",
+      "breaking": false,
+      "assets": {
+        "ign_cartas_50000.parquet": {
+          "sha256": "68630b47c5c444f1286baf4381840befd95ffebc9c6edccdc101c54331f6ae49",
+          "size_bytes": 2671554,
+          "href": "ign_cartas_50000/ign_cartas_50000.parquet",
+          "source_mtime": 1787665125.9454691,
+          "mtime": 1787665125.9454691,
+          "feature_count": 7195,
+          "schema_fingerprint": "b30b762bfd45d8a7"
+        },
+        "ign_cartas_50000.pmtiles": {
+          "sha256": "92c13a191f1377ed05e13bfc21939800bf9b3f9327e0ff6b55257ffdda6cd298",
+          "size_bytes": 1180598,
+          "href": "ign_cartas_50000/ign_cartas_50000.pmtiles",
+          "mtime": 1787672575.742275
+        },
+        "ign_cartas_50000.thumb.jpg": {
+          "sha256": "72e1e675834aaa0bf0f49f8593b25c1e9a536ba990b5c167660c55b39156a052",
+          "size_bytes": 12706,
+          "href": "ign_cartas_50000/ign_cartas_50000.thumb.jpg",
+          "mtime": 1787672578.3082438
+        }
+      },
+      "changes": [
+        "ign_cartas_50000.pmtiles",
+        "ign_cartas_50000.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_cartas_50000.pmtiles, ign_cartas_50000.thumb.jpg"
+    }
+  ]
+}

@@ -1,37 +1,27 @@
-# AGENTS.md — Example Catalog
+# Guía para agentes — catálogo IGN Argentina
 
-Guidance for AI agents and automated clients working with this catalog.
+## Qué es
 
-**One rule survives every edit to this file.** Every claim here is either quoted
-from a source or measured from the data. If you cannot point at where a fact
-came from, it does not belong in this file. An agent acting on an invented join
-key or an invented column name produces a confident wrong answer, and nothing
-downstream catches it.
+Espejo cloud-native del WFS del IGN, actualizado el 25 de agosto de 2026: 191 colecciones no vacías, 1,865,509 entidades y GeoParquet/PMTiles almacenados en Source Cooperative. El IGN es la fuente canónica.
 
-## What this catalog holds
+## Navegación
 
-TODO(setup): the collections, and what each one covers. Name the public root
-URL so a client that arrived here by another route can orient itself.
+`catalog.json` → tema → subtema cuando existe → colección hoja. Cada hoja incluye `collection.json`, README, AGENTS, GeoParquet, PMTiles, estilo y miniatura. Los árboles `es` y `en` son equivalentes, no relaciones de contención entre sí.
 
-## How to read it
+## Consulta
 
-TODO(setup): one worked query per format you publish, each one run against the
-published files before it was written down.
+Use URL HTTPS para DuckDB/GeoPandas y S3 para clientes autenticados. Instale/cargue `httpfs` y `spatial` en DuckDB. Antes de redactar una consulta, lea el README específico: contiene el conjunto de columnas existente, valores observados y ejemplos válidos.
 
-## Join keys
+## Campos y límites
 
-TODO(setup): the columns that join collections to each other, and their types.
-State which side is unique. If no two collections join, say that instead.
+No interprete códigos no documentados (`entidad`, `fun`, `fdc`, `sag`) como categorías verificadas. `objeto`, `fna`, `gna` y `nam` son etiquetas de la fuente, no un modelo semántico armonizado. GeoParquet es EPSG:4326; PMTiles no puede mostrar latitudes al sur de ~85.0511° por el límite de Web Mercator.
 
-## Quirks that produce silently wrong answers
+## Multilingüe
 
-TODO(setup): the traps. A projection that is not WGS84, so lengths come out in
-feet. A column whose name differs from the one the source documentation uses. A
-category field with inconsistent casing. A geometry column that GDAL names
-`geometry_bbox` where the query you copied says `bbox`. These are the entries
-that earn this file, so write them as you find them.
+Edite el árbol raíz en español y regenere `en/`; no modifique los valores identificadores al traducir. `alternate` une los objetos equivalentes.
 
-## Structure
+## Responsables
 
-Assets and structural links resolve relative to the object that carries them.
-Catalogs here carry no `self` link, so a client tracks its own location.
+- Productor y editor: Instituto Geográfico Nacional (Argentina).
+- Procesador y contacto: Nissim Lebovits — nissim.lebovits@radiant.earth.
+- Host: Source Cooperative.

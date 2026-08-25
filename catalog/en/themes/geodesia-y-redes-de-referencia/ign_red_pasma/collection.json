@@ -1,0 +1,224 @@
+{
+  "type": "Collection",
+  "id": "ign_red_pasma",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Network Pasma” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Geodesy and reference networks"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_red_pasma/ign_red_pasma.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_red_pasma"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/geodesia-y-redes-de-referencia/ign_red_pasma/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 1676,
+  "table:row_count": 1676,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "nomenclatura",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "red",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "latitud",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "longitud",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "altura_elip",
+      "type": "double",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "estado",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "ultima_visita",
+      "type": "string",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Network Pasma",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -72.89189144,
+          -54.87044602,
+          -53.8579427,
+          -21.87775024
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_red_pasma": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_red_pasma/ign_red_pasma.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 131053,
+      "file:checksum": "122047e62b881b7948ca11ec1efd1b862ae3960837588f299fc33c608c248acf3c96",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_red_pasma-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_red_pasma/ign_red_pasma.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_red_pasma (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 118313,
+      "file:checksum": "1220c34675aa0922118bee09ad0fbadb3b08fe913b3935cca202d3d37ba51e406d5a"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_red_pasma/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "point_ign",
+      "file:size": 458,
+      "file:checksum": "122071ecea1d47d7a5e2365b6afa05041ede3ee8bc1e21cccf89dac8afebc0e9fba0"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/geodesia-y-redes-de-referencia/ign_red_pasma/ign_red_pasma.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 24590,
+      "file:checksum": "12208829cc889c7e2b5fe4fdb0792d121df0fc328cc7d815d4455db50a1bc494b640"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

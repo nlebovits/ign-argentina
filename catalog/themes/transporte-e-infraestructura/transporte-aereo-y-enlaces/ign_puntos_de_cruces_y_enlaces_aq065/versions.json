@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:32.202907Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_cruces_y_enlaces_aq065.parquet": {
+          "sha256": "72bc720303399f9ee1554afb8794500e09acd0cb0b7625b291963bb2d23d525a",
+          "size_bytes": 1153933,
+          "href": "ign_puntos_de_cruces_y_enlaces_aq065/ign_puntos_de_cruces_y_enlaces_aq065.parquet",
+          "source_mtime": 1787672551.3045738,
+          "mtime": 1787672551.3045738,
+          "feature_count": 20910,
+          "schema_fingerprint": "642bcd1c58727f7a"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_cruces_y_enlaces_aq065.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:42:36.047972Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_cruces_y_enlaces_aq065.parquet": {
+          "sha256": "72bc720303399f9ee1554afb8794500e09acd0cb0b7625b291963bb2d23d525a",
+          "size_bytes": 1153933,
+          "href": "ign_puntos_de_cruces_y_enlaces_aq065/ign_puntos_de_cruces_y_enlaces_aq065.parquet",
+          "source_mtime": 1787672551.3045738,
+          "mtime": 1787672551.3045738,
+          "feature_count": 20910,
+          "schema_fingerprint": "642bcd1c58727f7a"
+        },
+        "ign_puntos_de_cruces_y_enlaces_aq065.pmtiles": {
+          "sha256": "4754bcc970b5812ed26f467029fa7448e27a56c4c793cc822fdd185319a3dc3d",
+          "size_bytes": 399430,
+          "href": "ign_puntos_de_cruces_y_enlaces_aq065/ign_puntos_de_cruces_y_enlaces_aq065.pmtiles",
+          "mtime": 1787672554.1135392
+        },
+        "ign_puntos_de_cruces_y_enlaces_aq065.thumb.jpg": {
+          "sha256": "799d8152162ef3cc3fdca9480ab0ce6f2007b848861bf921137cf632555fae58",
+          "size_bytes": 12418,
+          "href": "ign_puntos_de_cruces_y_enlaces_aq065/ign_puntos_de_cruces_y_enlaces_aq065.thumb.jpg",
+          "mtime": 1787672556.016516
+        }
+      },
+      "changes": [
+        "ign_puntos_de_cruces_y_enlaces_aq065.pmtiles",
+        "ign_puntos_de_cruces_y_enlaces_aq065.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_cruces_y_enlaces_aq065.pmtiles, ign_puntos_de_cruces_y_enlaces_aq065.thumb.jpg"
+    }
+  ]
+}

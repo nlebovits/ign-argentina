@@ -1,0 +1,244 @@
+{
+  "type": "Collection",
+  "id": "ign_lineas_de_transporte_ferroviario_an010",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Lines of Transport Rail AN010” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Road and rail networks"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/redes-viales-y-ferroviarias/ign_lineas_de_transporte_ferroviario_an010/ign_lineas_de_transporte_ferroviario_an010.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_lineas_de_transporte_ferroviario_an010"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../../themes/transporte-e-infraestructura/redes-viales-y-ferroviarias/ign_lineas_de_transporte_ferroviario_an010/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "MultiLineString",
+  "geoparquet:feature_count": 1092,
+  "table:row_count": 1092,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "fna",
+      "type": "string",
+      "description": "Full feature name as published by the WFS."
+    },
+    {
+      "name": "gna",
+      "type": "string",
+      "description": "Generic feature name as published by the WFS."
+    },
+    {
+      "name": "nam",
+      "type": "string",
+      "description": "Specific or qualifying component of the feature name as published by the WFS."
+    },
+    {
+      "name": "fun",
+      "type": "int64",
+      "description": "Functional code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "rgc",
+      "type": "int64",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "ltn",
+      "type": "int64",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "loc",
+      "type": "int64",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Lines of Transport Rail AN010",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -72.3043002,
+          -54.83605798,
+          -54.44447066,
+          -22.0479858
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_lineas_de_transporte_ferroviario_an010": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/redes-viales-y-ferroviarias/ign_lineas_de_transporte_ferroviario_an010/ign_lineas_de_transporte_ferroviario_an010.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 928501,
+      "file:checksum": "1220e44298eb22a122c47fdc582fa38140f3bb1262b85814cec56abb442e63999a48",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_lineas_de_transporte_ferroviario_an010-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/redes-viales-y-ferroviarias/ign_lineas_de_transporte_ferroviario_an010/ign_lineas_de_transporte_ferroviario_an010.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_lineas_de_transporte_ferroviario_an010 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 429488,
+      "file:checksum": "1220b81a6de893a7f8f0b11e00d60b315be4248728f36a3f156546bc68c302af5731"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/redes-viales-y-ferroviarias/ign_lineas_de_transporte_ferroviario_an010/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "line_ign",
+      "file:size": 502,
+      "file:checksum": "1220d5c27f43d8621dc88d80d6768c1b139ba7831c9aa397e57aab2af7400d61925b"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/redes-viales-y-ferroviarias/ign_lineas_de_transporte_ferroviario_an010/ign_lineas_de_transporte_ferroviario_an010.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 32778,
+      "file:checksum": "12205fdee6b24b15b320b154ef254b5d439e9e9335d0effea366a693e79ce97056c2"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

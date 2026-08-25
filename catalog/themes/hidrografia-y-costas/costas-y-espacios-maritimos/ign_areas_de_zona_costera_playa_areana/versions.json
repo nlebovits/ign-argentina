@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.684993Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_zona_costera_playa_areana.parquet": {
+          "sha256": "0f4c93ecfa630d5696ca9e7166551f73da33467d495841eb9866605d328782de",
+          "size_bytes": 472745,
+          "href": "ign_areas_de_zona_costera_playa_areana/ign_areas_de_zona_costera_playa_areana.parquet",
+          "source_mtime": 1787665691.3820267,
+          "mtime": 1787665691.3820267,
+          "feature_count": 408,
+          "schema_fingerprint": "02c3d08aa7bfdc27"
+        }
+      },
+      "changes": [
+        "ign_areas_de_zona_costera_playa_areana.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:46.763809Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_zona_costera_playa_areana.parquet": {
+          "sha256": "0f4c93ecfa630d5696ca9e7166551f73da33467d495841eb9866605d328782de",
+          "size_bytes": 472745,
+          "href": "ign_areas_de_zona_costera_playa_areana/ign_areas_de_zona_costera_playa_areana.parquet",
+          "source_mtime": 1787665691.3820267,
+          "mtime": 1787665691.3820267,
+          "feature_count": 408,
+          "schema_fingerprint": "02c3d08aa7bfdc27"
+        },
+        "ign_areas_de_zona_costera_playa_areana.pmtiles": {
+          "sha256": "101be6fa68b60360069a778da304cddd2f0ff247d3e1b8b613011916b8368b8b",
+          "size_bytes": 285900,
+          "href": "ign_areas_de_zona_costera_playa_areana/ign_areas_de_zona_costera_playa_areana.pmtiles",
+          "mtime": 1787672626.4786592
+        },
+        "ign_areas_de_zona_costera_playa_areana.thumb.jpg": {
+          "sha256": "afe34b9d9c5f77e866851d227a25f80965822584059613c652017adac5608ee6",
+          "size_bytes": 10390,
+          "href": "ign_areas_de_zona_costera_playa_areana/ign_areas_de_zona_costera_playa_areana.thumb.jpg",
+          "mtime": 1787672626.7296562
+        }
+      },
+      "changes": [
+        "ign_areas_de_zona_costera_playa_areana.pmtiles",
+        "ign_areas_de_zona_costera_playa_areana.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_zona_costera_playa_areana.pmtiles, ign_areas_de_zona_costera_playa_areana.thumb.jpg"
+    }
+  ]
+}

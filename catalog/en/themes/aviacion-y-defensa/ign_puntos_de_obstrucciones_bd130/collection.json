@@ -1,0 +1,224 @@
+{
+  "type": "Collection",
+  "id": "ign_puntos_de_obstrucciones_bd130",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Points of Obstructions BD130” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Aviation and defence"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_puntos_de_obstrucciones_bd130/ign_puntos_de_obstrucciones_bd130.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_puntos_de_obstrucciones_bd130"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/aviacion-y-defensa/ign_puntos_de_obstrucciones_bd130/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 179,
+  "table:row_count": 179,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "fna",
+      "type": "string",
+      "description": "Full feature name as published by the WFS."
+    },
+    {
+      "name": "gna",
+      "type": "string",
+      "description": "Generic feature name as published by the WFS."
+    },
+    {
+      "name": "nam",
+      "type": "string",
+      "description": "Specific or qualifying component of the feature name as published by the WFS."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Points of Obstructions BD130",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -68.27646596,
+          -65.3968554,
+          -26.44937094,
+          -44.48127173
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_puntos_de_obstrucciones_bd130": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_puntos_de_obstrucciones_bd130/ign_puntos_de_obstrucciones_bd130.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 16306,
+      "file:checksum": "12201486bbed79d6a1a4e6cf7f156f8e68f1bf310a8eaed997a2fb9af9da387c55d2",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_puntos_de_obstrucciones_bd130-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_puntos_de_obstrucciones_bd130/ign_puntos_de_obstrucciones_bd130.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_puntos_de_obstrucciones_bd130 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 17513,
+      "file:checksum": "1220aa0a72915dc91a7eed56b0bb244f85c055ef47ad53388fd1ee66a3c35a8d34a5"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_puntos_de_obstrucciones_bd130/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "point_ign",
+      "file:size": 498,
+      "file:checksum": "122017a85bb90c55209ad78b6fd77007e1fa018a72154af6dd5424786c76cefdcfdc"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_puntos_de_obstrucciones_bd130/ign_puntos_de_obstrucciones_bd130.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 14379,
+      "file:checksum": "1220bcb1688997a82d5f9797e023ee5db45f11a3d71d384fe7d30303ec0557f0acd2"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

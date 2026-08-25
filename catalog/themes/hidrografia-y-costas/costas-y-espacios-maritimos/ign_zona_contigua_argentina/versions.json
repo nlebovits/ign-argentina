@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.900232Z",
+      "breaking": false,
+      "assets": {
+        "ign_zona_contigua_argentina.parquet": {
+          "sha256": "a54328200c36130cc39deccba2d564d41313558528532041a675daeaa6405e22",
+          "size_bytes": 95055,
+          "href": "ign_zona_contigua_argentina/ign_zona_contigua_argentina.parquet",
+          "source_mtime": 1787665860.7403736,
+          "mtime": 1787665860.7403736,
+          "feature_count": 1,
+          "schema_fingerprint": "0faecd08398c4787"
+        }
+      },
+      "changes": [
+        "ign_zona_contigua_argentina.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:42:59.672467Z",
+      "breaking": false,
+      "assets": {
+        "ign_zona_contigua_argentina.parquet": {
+          "sha256": "a54328200c36130cc39deccba2d564d41313558528532041a675daeaa6405e22",
+          "size_bytes": 95055,
+          "href": "ign_zona_contigua_argentina/ign_zona_contigua_argentina.parquet",
+          "source_mtime": 1787665860.7403736,
+          "mtime": 1787665860.7403736,
+          "feature_count": 1,
+          "schema_fingerprint": "0faecd08398c4787"
+        },
+        "ign_zona_contigua_argentina.pmtiles": {
+          "sha256": "5c8d40acc1f7f49f274564e57f84df6ae6240f0780a46f2798aebac2052ccbba",
+          "size_bytes": 18376,
+          "href": "ign_zona_contigua_argentina/ign_zona_contigua_argentina.pmtiles",
+          "mtime": 1787672579.1232338
+        },
+        "ign_zona_contigua_argentina.thumb.jpg": {
+          "sha256": "b4690265cbeb8c1e2a95ca8acc0a38bcd6d9398014ff5a35ede467432ff510be",
+          "size_bytes": 7573,
+          "href": "ign_zona_contigua_argentina/ign_zona_contigua_argentina.thumb.jpg",
+          "mtime": 1787672579.6562274
+        }
+      },
+      "changes": [
+        "ign_zona_contigua_argentina.pmtiles",
+        "ign_zona_contigua_argentina.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_zona_contigua_argentina.pmtiles, ign_zona_contigua_argentina.thumb.jpg"
+    }
+  ]
+}

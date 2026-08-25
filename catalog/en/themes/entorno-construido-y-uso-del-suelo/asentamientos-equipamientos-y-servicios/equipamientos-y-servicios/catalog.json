@@ -1,0 +1,162 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "id": "equipamientos-y-servicios",
+  "title": "Facilities and services",
+  "description": "Subcatalog of facilities and services from the Instituto Geográfico Nacional of Argentina WFS.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Settlements, facilities, and services"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../../themes/entorno-construido-y-uso-del-suelo/asentamientos-equipamientos-y-servicios/equipamientos-y-servicios/catalog.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_equipamiento_al030/collection.json",
+      "type": "application/json",
+      "title": "Areas of Facilities AL030"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_equipamiento_al170/collection.json",
+      "type": "application/json",
+      "title": "Areas of Facilities AL170"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_cultura_y_religion_al021/collection.json",
+      "type": "application/json",
+      "title": "Culture and Religion AL021"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_cultura_y_religion_al330/collection.json",
+      "type": "application/json",
+      "title": "Culture and Religion AL330"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_ciencia_y_educacion_020601/collection.json",
+      "type": "application/json",
+      "title": "Points of Science and Education 020601"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_ciencia_y_educacion_020602/collection.json",
+      "type": "application/json",
+      "title": "Points of Science and Education 020602"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_ciencia_y_educacion_al295/collection.json",
+      "type": "application/json",
+      "title": "Points of Science and Education AL295"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_equipamiento_ah030/collection.json",
+      "type": "application/json",
+      "title": "Points of Facilities AH030"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_equipamiento_al030/collection.json",
+      "type": "application/json",
+      "title": "Points of Facilities AL030"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_equipamiento_al130/collection.json",
+      "type": "application/json",
+      "title": "Points of Facilities AL130"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_recreacion_020401/collection.json",
+      "type": "application/json",
+      "title": "Points of Recreation 020401"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_recreacion_ak040/collection.json",
+      "type": "application/json",
+      "title": "Points of Recreation AK040"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_salud_020801/collection.json",
+      "type": "application/json",
+      "title": "Health 020801"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

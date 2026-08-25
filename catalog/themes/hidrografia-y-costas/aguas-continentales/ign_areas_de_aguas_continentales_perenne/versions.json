@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.604539Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_aguas_continentales_perenne.parquet": {
+          "sha256": "ebbb232c8d1c11c9cb703b38baa7b11ca1b7b5014bf5766c8b42cc3383e05f9d",
+          "size_bytes": 15384730,
+          "href": "ign_areas_de_aguas_continentales_perenne/ign_areas_de_aguas_continentales_perenne.parquet",
+          "source_mtime": 1787665350.8943229,
+          "mtime": 1787665350.8943229,
+          "feature_count": 21389,
+          "schema_fingerprint": "903191040939a13f"
+        }
+      },
+      "changes": [
+        "ign_areas_de_aguas_continentales_perenne.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:54:04.452568Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_aguas_continentales_perenne.parquet": {
+          "sha256": "ebbb232c8d1c11c9cb703b38baa7b11ca1b7b5014bf5766c8b42cc3383e05f9d",
+          "size_bytes": 15384730,
+          "href": "ign_areas_de_aguas_continentales_perenne/ign_areas_de_aguas_continentales_perenne.parquet",
+          "source_mtime": 1787665350.8943229,
+          "mtime": 1787665350.8943229,
+          "feature_count": 21389,
+          "schema_fingerprint": "903191040939a13f"
+        },
+        "ign_areas_de_aguas_continentales_perenne.pmtiles": {
+          "sha256": "7c202c25aa1b4e0bfaec749418997269a5a5a10dae6b8fc0b5df3dd17036ceb4",
+          "size_bytes": 9358998,
+          "href": "ign_areas_de_aguas_continentales_perenne/ign_areas_de_aguas_continentales_perenne.pmtiles",
+          "mtime": 1787673240.3075235
+        },
+        "ign_areas_de_aguas_continentales_perenne.thumb.jpg": {
+          "sha256": "9790b3229fecc7f31cf94c190fda9481ff0b8dbbbc96500b33c53b97aef410fd",
+          "size_bytes": 9606,
+          "href": "ign_areas_de_aguas_continentales_perenne/ign_areas_de_aguas_continentales_perenne.thumb.jpg",
+          "mtime": 1787673244.0164816
+        }
+      },
+      "changes": [
+        "ign_areas_de_aguas_continentales_perenne.pmtiles",
+        "ign_areas_de_aguas_continentales_perenne.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_aguas_continentales_perenne.pmtiles, ign_areas_de_aguas_continentales_perenne.thumb.jpg"
+    }
+  ]
+}

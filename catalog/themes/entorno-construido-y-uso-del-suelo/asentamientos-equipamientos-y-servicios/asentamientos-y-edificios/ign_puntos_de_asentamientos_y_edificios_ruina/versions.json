@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.572829Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_asentamientos_y_edificios_ruina.parquet": {
+          "sha256": "b89b9a507378dbd2ee420b31adde243ae7a38e67bfc3988f489c2609400eae85",
+          "size_bytes": 7739,
+          "href": "ign_puntos_de_asentamientos_y_edificios_ruina/ign_puntos_de_asentamientos_y_edificios_ruina.parquet",
+          "source_mtime": 1787665803.6709313,
+          "mtime": 1787665803.6709313,
+          "feature_count": 62,
+          "schema_fingerprint": "44416ee105d5b54d"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_asentamientos_y_edificios_ruina.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:52:13.559371Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_asentamientos_y_edificios_ruina.parquet": {
+          "sha256": "b89b9a507378dbd2ee420b31adde243ae7a38e67bfc3988f489c2609400eae85",
+          "size_bytes": 7739,
+          "href": "ign_puntos_de_asentamientos_y_edificios_ruina/ign_puntos_de_asentamientos_y_edificios_ruina.parquet",
+          "source_mtime": 1787665803.6709313,
+          "mtime": 1787665803.6709313,
+          "feature_count": 62,
+          "schema_fingerprint": "44416ee105d5b54d"
+        },
+        "ign_puntos_de_asentamientos_y_edificios_ruina.pmtiles": {
+          "sha256": "629a64b20c25009aa5be82ca2bd0818dcddfe76fc3f25d61d28d299de48947ba",
+          "size_bytes": 3591,
+          "href": "ign_puntos_de_asentamientos_y_edificios_ruina/ign_puntos_de_asentamientos_y_edificios_ruina.pmtiles",
+          "mtime": 1787673133.347738
+        },
+        "ign_puntos_de_asentamientos_y_edificios_ruina.thumb.jpg": {
+          "sha256": "5adcc4e1f88a2b2d49d10309ef0d4053476e53be28b5496db20fab25a14f505f",
+          "size_bytes": 8167,
+          "href": "ign_puntos_de_asentamientos_y_edificios_ruina/ign_puntos_de_asentamientos_y_edificios_ruina.thumb.jpg",
+          "mtime": 1787673133.5397358
+        }
+      },
+      "changes": [
+        "ign_puntos_de_asentamientos_y_edificios_ruina.pmtiles",
+        "ign_puntos_de_asentamientos_y_edificios_ruina.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_asentamientos_y_edificios_ruina.pmtiles, ign_puntos_de_asentamientos_y_edificios_ruina.thumb.jpg"
+    }
+  ]
+}

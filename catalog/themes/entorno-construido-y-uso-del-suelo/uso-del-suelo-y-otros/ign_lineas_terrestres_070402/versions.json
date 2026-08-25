@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.288516Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_terrestres_070402.parquet": {
+          "sha256": "38e81a4520b96981ac3adaedfd822dd9d71c19f7cb8f12dc500576a86167cce7",
+          "size_bytes": 9332,
+          "href": "ign_lineas_terrestres_070402/ign_lineas_terrestres_070402.parquet",
+          "source_mtime": 1787665840.4225724,
+          "mtime": 1787665840.4225724,
+          "feature_count": 2,
+          "schema_fingerprint": "18c828dd757b17f5"
+        }
+      },
+      "changes": [
+        "ign_lineas_terrestres_070402.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:47:22.456665Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_terrestres_070402.parquet": {
+          "sha256": "38e81a4520b96981ac3adaedfd822dd9d71c19f7cb8f12dc500576a86167cce7",
+          "size_bytes": 9332,
+          "href": "ign_lineas_terrestres_070402/ign_lineas_terrestres_070402.parquet",
+          "source_mtime": 1787665840.4225724,
+          "mtime": 1787665840.4225724,
+          "feature_count": 2,
+          "schema_fingerprint": "18c828dd757b17f5"
+        },
+        "ign_lineas_terrestres_070402.pmtiles": {
+          "sha256": "37257b0ebd71165d1bb286f1b5dfaf1b8ec61a8940b6e2a1c4a506facea238d4",
+          "size_bytes": 1125,
+          "href": "ign_lineas_terrestres_070402/ign_lineas_terrestres_070402.pmtiles",
+          "mtime": 1787672842.2500958
+        },
+        "ign_lineas_terrestres_070402.thumb.jpg": {
+          "sha256": "08462b1b70e1390a8aed634d61b5ee8a3b48a11675a21c7cfa3c7130477fe2f9",
+          "size_bytes": 8531,
+          "href": "ign_lineas_terrestres_070402/ign_lineas_terrestres_070402.thumb.jpg",
+          "mtime": 1787672842.431094
+        }
+      },
+      "changes": [
+        "ign_lineas_terrestres_070402.pmtiles",
+        "ign_lineas_terrestres_070402.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_lineas_terrestres_070402.pmtiles, ign_lineas_terrestres_070402.thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.582080Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_ciencia_y_educacion_020601.parquet": {
+          "sha256": "4452e7f95382db0b145a7fc4008f80f5320f8c6e306c4b62d5fb050bd142cbab",
+          "size_bytes": 3164313,
+          "href": "ign_puntos_de_ciencia_y_educacion_020601/ign_puntos_de_ciencia_y_educacion_020601.parquet",
+          "source_mtime": 1787665347.7873528,
+          "mtime": 1787665347.7873528,
+          "feature_count": 51141,
+          "schema_fingerprint": "4d347ac430e170af"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_ciencia_y_educacion_020601.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:53:44.819997Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_ciencia_y_educacion_020601.parquet": {
+          "sha256": "4452e7f95382db0b145a7fc4008f80f5320f8c6e306c4b62d5fb050bd142cbab",
+          "size_bytes": 3164313,
+          "href": "ign_puntos_de_ciencia_y_educacion_020601/ign_puntos_de_ciencia_y_educacion_020601.parquet",
+          "source_mtime": 1787665347.7873528,
+          "mtime": 1787665347.7873528,
+          "feature_count": 51141,
+          "schema_fingerprint": "4d347ac430e170af"
+        },
+        "ign_puntos_de_ciencia_y_educacion_020601.pmtiles": {
+          "sha256": "4d19ef6d4a1e8e932c523995687a6fbad165d9a72cc3dbe7e4839184d9112d9f",
+          "size_bytes": 3992583,
+          "href": "ign_puntos_de_ciencia_y_educacion_020601/ign_puntos_de_ciencia_y_educacion_020601.pmtiles",
+          "mtime": 1787673223.8377101
+        },
+        "ign_puntos_de_ciencia_y_educacion_020601.thumb.jpg": {
+          "sha256": "9801cfd88df46d443bffedda232eba6668c04f59970062cc17c4ede3baaf88c6",
+          "size_bytes": 15002,
+          "href": "ign_puntos_de_ciencia_y_educacion_020601/ign_puntos_de_ciencia_y_educacion_020601.thumb.jpg",
+          "mtime": 1787673224.7796993
+        }
+      },
+      "changes": [
+        "ign_puntos_de_ciencia_y_educacion_020601.pmtiles",
+        "ign_puntos_de_ciencia_y_educacion_020601.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_ciencia_y_educacion_020601.pmtiles, ign_puntos_de_ciencia_y_educacion_020601.thumb.jpg"
+    }
+  ]
+}

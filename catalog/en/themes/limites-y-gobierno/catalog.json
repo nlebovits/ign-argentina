@@ -1,0 +1,186 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "id": "limites-y-gobierno",
+  "title": "Boundaries and government",
+  "description": "Political-administrative divisions, boundaries, localities, and government reference data for Argentina.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "WFS Instituto Geográfico Nacional"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "WFS Instituto Geográfico Nacional"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_bahra_base_antartica/collection.json",
+      "type": "application/json",
+      "title": "Bahra Base Antartica"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_bahra_paraje/collection.json",
+      "type": "application/json",
+      "title": "Bahra Locality"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_complejos_fronterizos/collection.json",
+      "type": "application/json",
+      "title": "Complejos Border"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_departamento/collection.json",
+      "type": "application/json",
+      "title": "Department"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_gobiernoslocales_2022/collection.json",
+      "type": "application/json",
+      "title": "Local Governments 2022"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_hitos_internacionales/collection.json",
+      "type": "application/json",
+      "title": "Markers International"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_hitos_interprovinciales/collection.json",
+      "type": "application/json",
+      "title": "Markers Interprovinciales"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_linea_de_limite_070110/collection.json",
+      "type": "application/json",
+      "title": "Line of Boundary 070110"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_linea_de_limite_070111/collection.json",
+      "type": "application/json",
+      "title": "Line of Boundary 070111"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_linea_de_limite_070114/collection.json",
+      "type": "application/json",
+      "title": "Line of Boundary 070114"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_linea_de_limite_fa004/collection.json",
+      "type": "application/json",
+      "title": "Line of Boundary FA004"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_localidad_bahra/collection.json",
+      "type": "application/json",
+      "title": "Locality Bahra"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_municipio/collection.json",
+      "type": "application/json",
+      "title": "Municipality"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_pais/collection.json",
+      "type": "application/json",
+      "title": "Country"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_pasos_de_fronteras_internacionales/collection.json",
+      "type": "application/json",
+      "title": "Crossings of Fronteras International"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_provincia/collection.json",
+      "type": "application/json",
+      "title": "Province"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_sublocalidad_entidad_bahra/collection.json",
+      "type": "application/json",
+      "title": "Sub-locality Entity Bahra"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../themes/limites-y-gobierno/catalog.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

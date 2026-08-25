@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.766803Z",
+      "breaking": false,
+      "assets": {
+        "ign_complejos_fronterizos.parquet": {
+          "sha256": "471fc4d32823914b65749f42cb1eb88d590783aa011dfbe6098dcbeea41f5a3e",
+          "size_bytes": 23358,
+          "href": "ign_complejos_fronterizos/ign_complejos_fronterizos.parquet",
+          "source_mtime": 1787665140.9113276,
+          "mtime": 1787665140.9113276,
+          "feature_count": 144,
+          "schema_fingerprint": "be5d6a7fbe5c7a7b"
+        }
+      },
+      "changes": [
+        "ign_complejos_fronterizos.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:54:21.589225Z",
+      "breaking": false,
+      "assets": {
+        "ign_complejos_fronterizos.parquet": {
+          "sha256": "471fc4d32823914b65749f42cb1eb88d590783aa011dfbe6098dcbeea41f5a3e",
+          "size_bytes": 23358,
+          "href": "ign_complejos_fronterizos/ign_complejos_fronterizos.parquet",
+          "source_mtime": 1787665140.9113276,
+          "mtime": 1787665140.9113276,
+          "feature_count": 144,
+          "schema_fingerprint": "be5d6a7fbe5c7a7b"
+        },
+        "ign_complejos_fronterizos.pmtiles": {
+          "sha256": "03f24958fc80ae0aa26ed5c57b04891fcba6b51ec3c5124e62dfb699c09b70f6",
+          "size_bytes": 27470,
+          "href": "ign_complejos_fronterizos/ign_complejos_fronterizos.pmtiles",
+          "mtime": 1787673261.325286
+        },
+        "ign_complejos_fronterizos.thumb.jpg": {
+          "sha256": "e87a8c709153ff87ac4809553bf17c1b9973b6d39e4081aa6b2759cf5dc62599",
+          "size_bytes": 10094,
+          "href": "ign_complejos_fronterizos/ign_complejos_fronterizos.thumb.jpg",
+          "mtime": 1787673261.561283
+        }
+      },
+      "changes": [
+        "ign_complejos_fronterizos.pmtiles",
+        "ign_complejos_fronterizos.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_complejos_fronterizos.pmtiles, ign_complejos_fronterizos.thumb.jpg"
+    }
+  ]
+}

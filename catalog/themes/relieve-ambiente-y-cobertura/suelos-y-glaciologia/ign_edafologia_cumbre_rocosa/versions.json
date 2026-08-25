@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.829062Z",
+      "breaking": false,
+      "assets": {
+        "ign_edafologia_cumbre_rocosa.parquet": {
+          "sha256": "00108b7218c57634c4dae8c073a7ab15828c8c400c249c9f12c4a73217bd910f",
+          "size_bytes": 3149752,
+          "href": "ign_edafologia_cumbre_rocosa/ign_edafologia_cumbre_rocosa.parquet",
+          "source_mtime": 1787665180.9319477,
+          "mtime": 1787665180.9319477,
+          "feature_count": 994,
+          "schema_fingerprint": "3bea8beec39459da"
+        }
+      },
+      "changes": [
+        "ign_edafologia_cumbre_rocosa.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:05.350594Z",
+      "breaking": false,
+      "assets": {
+        "ign_edafologia_cumbre_rocosa.parquet": {
+          "sha256": "00108b7218c57634c4dae8c073a7ab15828c8c400c249c9f12c4a73217bd910f",
+          "size_bytes": 3149752,
+          "href": "ign_edafologia_cumbre_rocosa/ign_edafologia_cumbre_rocosa.parquet",
+          "source_mtime": 1787665180.9319477,
+          "mtime": 1787665180.9319477,
+          "feature_count": 994,
+          "schema_fingerprint": "3bea8beec39459da"
+        },
+        "ign_edafologia_cumbre_rocosa.pmtiles": {
+          "sha256": "0227f8467e0e2bf0263c0e521c05d28a07dd78abcc2890ffeac0fe21620358fc",
+          "size_bytes": 1108314,
+          "href": "ign_edafologia_cumbre_rocosa/ign_edafologia_cumbre_rocosa.pmtiles",
+          "mtime": 1787672584.7941647
+        },
+        "ign_edafologia_cumbre_rocosa.thumb.jpg": {
+          "sha256": "f74a7f8e6b41abcf7a3ad11168e9d8ca0cf6b6cba3b13d64d4f9219ba9d4d366",
+          "size_bytes": 10143,
+          "href": "ign_edafologia_cumbre_rocosa/ign_edafologia_cumbre_rocosa.thumb.jpg",
+          "mtime": 1787672585.265159
+        }
+      },
+      "changes": [
+        "ign_edafologia_cumbre_rocosa.pmtiles",
+        "ign_edafologia_cumbre_rocosa.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_edafologia_cumbre_rocosa.pmtiles, ign_edafologia_cumbre_rocosa.thumb.jpg"
+    }
+  ]
+}

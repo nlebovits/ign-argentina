@@ -1,0 +1,229 @@
+{
+  "type": "Collection",
+  "id": "ign_areas_de_actividad_agropecuaria_al270",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Areas of Activity Agricultural AL270” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Vegetation and agricultural activity"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/vegetacion-y-actividad-agropecuaria/ign_areas_de_actividad_agropecuaria_al270/ign_areas_de_actividad_agropecuaria_al270.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_areas_de_actividad_agropecuaria_al270"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../../themes/relieve-ambiente-y-cobertura/vegetacion-y-actividad-agropecuaria/ign_areas_de_actividad_agropecuaria_al270/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Polygon",
+  "geoparquet:feature_count": 434,
+  "table:row_count": 434,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "fna",
+      "type": "string",
+      "description": "Full feature name as published by the WFS."
+    },
+    {
+      "name": "gna",
+      "type": "string",
+      "description": "Generic feature name as published by the WFS."
+    },
+    {
+      "name": "nam",
+      "type": "string",
+      "description": "Specific or qualifying component of the feature name as published by the WFS."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "fun",
+      "type": "decimal128(38, 0)",
+      "description": "Functional code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Areas of Activity Agricultural AL270",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -70.93603662,
+          -39.22941873,
+          -57.25,
+          -26.74042843
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_areas_de_actividad_agropecuaria_al270": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/vegetacion-y-actividad-agropecuaria/ign_areas_de_actividad_agropecuaria_al270/ign_areas_de_actividad_agropecuaria_al270.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 100412,
+      "file:checksum": "1220da988684607486eb8df8e266982b8f3d32f0f417adaa880e6e973b67805f083d",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_areas_de_actividad_agropecuaria_al270-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/vegetacion-y-actividad-agropecuaria/ign_areas_de_actividad_agropecuaria_al270/ign_areas_de_actividad_agropecuaria_al270.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_areas_de_actividad_agropecuaria_al270 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 99023,
+      "file:checksum": "12203479d0bef6d68204e30640eaedb8cec1b0094ebbd253e513a1bbd408db15ca62"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/vegetacion-y-actividad-agropecuaria/ign_areas_de_actividad_agropecuaria_al270/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "polygon_ign",
+      "file:size": 520,
+      "file:checksum": "12200209e2c9e5f50051ada5938b1ad9f8b77f9b23af68665f9ed00f99f32334dcf4"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/vegetacion-y-actividad-agropecuaria/ign_areas_de_actividad_agropecuaria_al270/ign_areas_de_actividad_agropecuaria_al270.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 26905,
+      "file:checksum": "122004799e507dab962cedd89d5956573111cf7e936cc7618ce9f0b4340a0be396a5"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

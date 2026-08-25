@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.649477Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_glaciologia_bj020.parquet": {
+          "sha256": "33f034f6d945e0986714c39fde31697deff7e85c79ddf2ec4f0c51fd8612e10e",
+          "size_bytes": 135223,
+          "href": "ign_areas_de_glaciologia_bj020/ign_areas_de_glaciologia_bj020.parquet",
+          "source_mtime": 1787665578.3211257,
+          "mtime": 1787665578.3211257,
+          "feature_count": 35,
+          "schema_fingerprint": "c1e04032a2acee5a"
+        }
+      },
+      "changes": [
+        "ign_areas_de_glaciologia_bj020.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:09.268583Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_glaciologia_bj020.parquet": {
+          "sha256": "33f034f6d945e0986714c39fde31697deff7e85c79ddf2ec4f0c51fd8612e10e",
+          "size_bytes": 135223,
+          "href": "ign_areas_de_glaciologia_bj020/ign_areas_de_glaciologia_bj020.parquet",
+          "source_mtime": 1787665578.3211257,
+          "mtime": 1787665578.3211257,
+          "feature_count": 35,
+          "schema_fingerprint": "c1e04032a2acee5a"
+        },
+        "ign_areas_de_glaciologia_bj020.pmtiles": {
+          "sha256": "23022e7507297314556f78c528c851f8c467bf56fc7e9bb9324c453a154ff7af",
+          "size_bytes": 62588,
+          "href": "ign_areas_de_glaciologia_bj020/ign_areas_de_glaciologia_bj020.pmtiles",
+          "mtime": 1787672587.4951317
+        },
+        "ign_areas_de_glaciologia_bj020.thumb.jpg": {
+          "sha256": "792e21fe2a251a51bd5194a067eefa9b9991057a4e75db4b6ce19017f84465b2",
+          "size_bytes": 5517,
+          "href": "ign_areas_de_glaciologia_bj020/ign_areas_de_glaciologia_bj020.thumb.jpg",
+          "mtime": 1787672589.2341106
+        }
+      },
+      "changes": [
+        "ign_areas_de_glaciologia_bj020.pmtiles",
+        "ign_areas_de_glaciologia_bj020.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_glaciologia_bj020.pmtiles, ign_areas_de_glaciologia_bj020.thumb.jpg"
+    }
+  ]
+}

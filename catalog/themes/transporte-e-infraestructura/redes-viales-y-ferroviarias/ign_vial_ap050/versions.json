@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.859366Z",
+      "breaking": false,
+      "assets": {
+        "ign_vial_ap050.parquet": {
+          "sha256": "7bce4e5a32815efe56dd5da0d829fb5019867e67f19ce75af3f37ffdfce25c7a",
+          "size_bytes": 2222561,
+          "href": "ign_vial_ap050/ign_vial_ap050.parquet",
+          "source_mtime": 1787665817.5467958,
+          "mtime": 1787665817.5467958,
+          "feature_count": 20965,
+          "schema_fingerprint": "e382b69f92b2d8aa"
+        }
+      },
+      "changes": [
+        "ign_vial_ap050.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:46:34.163431Z",
+      "breaking": false,
+      "assets": {
+        "ign_vial_ap050.parquet": {
+          "sha256": "7bce4e5a32815efe56dd5da0d829fb5019867e67f19ce75af3f37ffdfce25c7a",
+          "size_bytes": 2222561,
+          "href": "ign_vial_ap050/ign_vial_ap050.parquet",
+          "source_mtime": 1787665817.5467958,
+          "mtime": 1787665817.5467958,
+          "feature_count": 20965,
+          "schema_fingerprint": "e382b69f92b2d8aa"
+        },
+        "ign_vial_ap050.pmtiles": {
+          "sha256": "3e17330c3d85ceffd452c27609ba83468b3cb1cd919e5c11371c58caa9983c52",
+          "size_bytes": 2769194,
+          "href": "ign_vial_ap050/ign_vial_ap050.pmtiles",
+          "mtime": 1787672792.9966743
+        },
+        "ign_vial_ap050.thumb.jpg": {
+          "sha256": "9cbf4129092d3a0980051729dd826a338ee8df5a0e85e41c8c06bf32afb2632d",
+          "size_bytes": 11694,
+          "href": "ign_vial_ap050/ign_vial_ap050.thumb.jpg",
+          "mtime": 1787672794.0666616
+        }
+      },
+      "changes": [
+        "ign_vial_ap050.pmtiles",
+        "ign_vial_ap050.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_vial_ap050.pmtiles, ign_vial_ap050.thumb.jpg"
+    }
+  ]
+}

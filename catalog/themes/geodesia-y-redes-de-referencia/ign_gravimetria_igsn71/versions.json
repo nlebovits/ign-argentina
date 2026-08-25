@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.901250Z",
+      "breaking": false,
+      "assets": {
+        "ign_gravimetria_igsn71.parquet": {
+          "sha256": "8c7945185f5cca84f0c71e8f66965158100fba5190b4a9fac1811c72021c77f3",
+          "size_bytes": 7070,
+          "href": "ign_gravimetria_igsn71/ign_gravimetria_igsn71.parquet",
+          "source_mtime": 1787665756.67439,
+          "mtime": 1787665756.67439,
+          "feature_count": 34,
+          "schema_fingerprint": "e6e024fece84b462"
+        }
+      },
+      "changes": [
+        "ign_gravimetria_igsn71.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:23.755499Z",
+      "breaking": false,
+      "assets": {
+        "ign_gravimetria_igsn71.parquet": {
+          "sha256": "8c7945185f5cca84f0c71e8f66965158100fba5190b4a9fac1811c72021c77f3",
+          "size_bytes": 7070,
+          "href": "ign_gravimetria_igsn71/ign_gravimetria_igsn71.parquet",
+          "source_mtime": 1787665756.67439,
+          "mtime": 1787665756.67439,
+          "feature_count": 34,
+          "schema_fingerprint": "e6e024fece84b462"
+        },
+        "ign_gravimetria_igsn71.pmtiles": {
+          "sha256": "398114a22f5f384af264803adf714527c4176d45c694cc1eebdd56c9b6dfb835",
+          "size_bytes": 10491,
+          "href": "ign_gravimetria_igsn71/ign_gravimetria_igsn71.pmtiles",
+          "mtime": 1787672603.5959363
+        },
+        "ign_gravimetria_igsn71.thumb.jpg": {
+          "sha256": "a78f432408ef2cf7797faa6b13625d7a3c49267746ad72060808e657307f492f",
+          "size_bytes": 6456,
+          "href": "ign_gravimetria_igsn71/ign_gravimetria_igsn71.thumb.jpg",
+          "mtime": 1787672603.7339346
+        }
+      },
+      "changes": [
+        "ign_gravimetria_igsn71.pmtiles",
+        "ign_gravimetria_igsn71.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_gravimetria_igsn71.pmtiles, ign_gravimetria_igsn71.thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.103073Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_energia_at030.parquet": {
+          "sha256": "345f9c575da08a95aab9dccf13bb2b69ff8ceef716609b6506c5823f63047555",
+          "size_bytes": 18744776,
+          "href": "ign_lineas_de_energia_at030/ign_lineas_de_energia_at030.parquet",
+          "source_mtime": 1787665562.9212754,
+          "mtime": 1787665562.9212754,
+          "feature_count": 333208,
+          "schema_fingerprint": "0406ad86d89c801f"
+        }
+      },
+      "changes": [
+        "ign_lineas_de_energia_at030.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:55:34.626192Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_energia_at030.parquet": {
+          "sha256": "345f9c575da08a95aab9dccf13bb2b69ff8ceef716609b6506c5823f63047555",
+          "size_bytes": 18744776,
+          "href": "ign_lineas_de_energia_at030/ign_lineas_de_energia_at030.parquet",
+          "source_mtime": 1787665562.9212754,
+          "mtime": 1787665562.9212754,
+          "feature_count": 333208,
+          "schema_fingerprint": "0406ad86d89c801f"
+        },
+        "ign_lineas_de_energia_at030.pmtiles": {
+          "sha256": "69241dd0cf336be82915b9dde289bf57ef690e70ac5423908feb71b51ec0e24f",
+          "size_bytes": 33162931,
+          "href": "ign_lineas_de_energia_at030/ign_lineas_de_energia_at030.pmtiles",
+          "mtime": 1787673329.6645145
+        },
+        "ign_lineas_de_energia_at030.thumb.jpg": {
+          "sha256": "c55668fd7e57ea8b88eff7e8b75dfba25036e14ea3206e2074ca20367a9aa3c6",
+          "size_bytes": 13200,
+          "href": "ign_lineas_de_energia_at030/ign_lineas_de_energia_at030.thumb.jpg",
+          "mtime": 1787673334.257463
+        }
+      },
+      "changes": [
+        "ign_lineas_de_energia_at030.pmtiles",
+        "ign_lineas_de_energia_at030.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_lineas_de_energia_at030.pmtiles, ign_lineas_de_energia_at030.thumb.jpg"
+    }
+  ]
+}

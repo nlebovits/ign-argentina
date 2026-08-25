@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.909927Z",
+      "breaking": false,
+      "assets": {
+        "ign_zona_economica_exclusiva_argentina.parquet": {
+          "sha256": "e03d9ff5f62c9c5eb1999a8cbb37607223a0cc627a3da9ee18d75e52b1df9529",
+          "size_bytes": 415352,
+          "href": "ign_zona_economica_exclusiva_argentina/ign_zona_economica_exclusiva_argentina.parquet",
+          "source_mtime": 1787665863.7153447,
+          "mtime": 1787665863.7153447,
+          "feature_count": 2,
+          "schema_fingerprint": "4fa7b0f79c03db3e"
+        }
+      },
+      "changes": [
+        "ign_zona_economica_exclusiva_argentina.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:55:06.842673Z",
+      "breaking": false,
+      "assets": {
+        "ign_zona_economica_exclusiva_argentina.parquet": {
+          "sha256": "e03d9ff5f62c9c5eb1999a8cbb37607223a0cc627a3da9ee18d75e52b1df9529",
+          "size_bytes": 415352,
+          "href": "ign_zona_economica_exclusiva_argentina/ign_zona_economica_exclusiva_argentina.parquet",
+          "source_mtime": 1787665863.7153447,
+          "mtime": 1787665863.7153447,
+          "feature_count": 2,
+          "schema_fingerprint": "4fa7b0f79c03db3e"
+        },
+        "ign_zona_economica_exclusiva_argentina.pmtiles": {
+          "sha256": "6bc378273d7228884db53b5807fd6ef97d0e8a668b344524a9108ce3a4de74b9",
+          "size_bytes": 68608,
+          "href": "ign_zona_economica_exclusiva_argentina/ign_zona_economica_exclusiva_argentina.pmtiles",
+          "mtime": 1787673306.6037745
+        },
+        "ign_zona_economica_exclusiva_argentina.thumb.jpg": {
+          "sha256": "20bf49f6b54f5b869d6db1b3741cfd49f03f98063d7127a0f8d3dd15160852f2",
+          "size_bytes": 9868,
+          "href": "ign_zona_economica_exclusiva_argentina/ign_zona_economica_exclusiva_argentina.thumb.jpg",
+          "mtime": 1787673306.8087723
+        }
+      },
+      "changes": [
+        "ign_zona_economica_exclusiva_argentina.pmtiles",
+        "ign_zona_economica_exclusiva_argentina.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_zona_economica_exclusiva_argentina.pmtiles, ign_zona_economica_exclusiva_argentina.thumb.jpg"
+    }
+  ]
+}

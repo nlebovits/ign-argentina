@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:59:46.573298Z",
+      "breaking": false,
+      "assets": {
+        "ign_departamento.parquet": {
+          "sha256": "b723e571c7c84dd212d01c5d31cadfe36534afb37df8af4cd998c4194f63a0f6",
+          "size_bytes": 69005029,
+          "href": "ign_departamento/ign_departamento.parquet",
+          "source_mtime": 1787673564.1928854,
+          "mtime": 1787673564.1928854,
+          "feature_count": 529,
+          "schema_fingerprint": "fee335566193367f"
+        }
+      },
+      "changes": [
+        "ign_departamento.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T16:00:36.186386Z",
+      "breaking": false,
+      "assets": {
+        "ign_departamento.parquet": {
+          "sha256": "b723e571c7c84dd212d01c5d31cadfe36534afb37df8af4cd998c4194f63a0f6",
+          "size_bytes": 69005029,
+          "href": "ign_departamento/ign_departamento.parquet",
+          "source_mtime": 1787673564.1928854,
+          "mtime": 1787673564.1928854,
+          "feature_count": 529,
+          "schema_fingerprint": "fee335566193367f"
+        },
+        "ign_departamento.pmtiles": {
+          "sha256": "900b5077b15bf7ebd0dc2f41c547bd952e64ecdf1f05767cd09c5e27e08ae212",
+          "size_bytes": 14599992,
+          "href": "ign_departamento/ign_departamento.pmtiles",
+          "mtime": 1787673628.8161647
+        },
+        "ign_departamento.thumb.jpg": {
+          "sha256": "94c9d908c1a9feec8255f5484a193d1b9c8d7b2431d1df0bd23e05bc3e4be38f",
+          "size_bytes": 13000,
+          "href": "ign_departamento/ign_departamento.thumb.jpg",
+          "mtime": 1787673635.067095
+        }
+      },
+      "changes": [
+        "ign_departamento.pmtiles",
+        "ign_departamento.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_departamento.pmtiles, ign_departamento.thumb.jpg"
+    }
+  ]
+}

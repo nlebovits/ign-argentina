@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.910710Z",
+      "breaking": false,
+      "assets": {
+        "ign_gravimetria_raga.parquet": {
+          "sha256": "042673ea47b955062e726c02a6d32714d8b0b2c73b86d9c2d20f32e072dca769",
+          "size_bytes": 8448,
+          "href": "ign_gravimetria_raga/ign_gravimetria_raga.parquet",
+          "source_mtime": 1787665760.5103526,
+          "mtime": 1787665760.5103526,
+          "feature_count": 45,
+          "schema_fingerprint": "3e35d923939b67d0"
+        }
+      },
+      "changes": [
+        "ign_gravimetria_raga.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:48:49.895556Z",
+      "breaking": false,
+      "assets": {
+        "ign_gravimetria_raga.parquet": {
+          "sha256": "042673ea47b955062e726c02a6d32714d8b0b2c73b86d9c2d20f32e072dca769",
+          "size_bytes": 8448,
+          "href": "ign_gravimetria_raga/ign_gravimetria_raga.parquet",
+          "source_mtime": 1787665760.5103526,
+          "mtime": 1787665760.5103526,
+          "feature_count": 45,
+          "schema_fingerprint": "3e35d923939b67d0"
+        },
+        "ign_gravimetria_raga.pmtiles": {
+          "sha256": "6c4e22ed06aea804c2e9983da8675ba50175359cbdd7efa1db0dce6f1c9368ca",
+          "size_bytes": 4642,
+          "href": "ign_gravimetria_raga/ign_gravimetria_raga.pmtiles",
+          "mtime": 1787672929.6380782
+        },
+        "ign_gravimetria_raga.thumb.jpg": {
+          "sha256": "763751fcacd6cfd74f8f7b49301ae036dc077838d5d5cc714fe4b108c07e45f4",
+          "size_bytes": 9423,
+          "href": "ign_gravimetria_raga/ign_gravimetria_raga.thumb.jpg",
+          "mtime": 1787672929.8690755
+        }
+      },
+      "changes": [
+        "ign_gravimetria_raga.pmtiles",
+        "ign_gravimetria_raga.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_gravimetria_raga.pmtiles, ign_gravimetria_raga.thumb.jpg"
+    }
+  ]
+}

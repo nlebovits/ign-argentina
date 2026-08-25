@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.737769Z",
+      "breaking": false,
+      "assets": {
+        "ign_bahra_paraje.parquet": {
+          "sha256": "9ceecb37f4d153a1e9eed509d764482d00b20e9bd0dfd61a9b437d62499825a7",
+          "size_bytes": 954799,
+          "href": "ign_bahra_paraje/ign_bahra_paraje.parquet",
+          "source_mtime": 1787665589.3850183,
+          "mtime": 1787665589.3850183,
+          "feature_count": 10425,
+          "schema_fingerprint": "97613269e36bf0d7"
+        }
+      },
+      "changes": [
+        "ign_bahra_paraje.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:52:09.747916Z",
+      "breaking": false,
+      "assets": {
+        "ign_bahra_paraje.parquet": {
+          "sha256": "9ceecb37f4d153a1e9eed509d764482d00b20e9bd0dfd61a9b437d62499825a7",
+          "size_bytes": 954799,
+          "href": "ign_bahra_paraje/ign_bahra_paraje.parquet",
+          "source_mtime": 1787665589.3850183,
+          "mtime": 1787665589.3850183,
+          "feature_count": 10425,
+          "schema_fingerprint": "97613269e36bf0d7"
+        },
+        "ign_bahra_paraje.pmtiles": {
+          "sha256": "e04c50f76cd0240fd6e67a64386eae3627bf71a845c7fdbe59d4a3ec90c5d16c",
+          "size_bytes": 992925,
+          "href": "ign_bahra_paraje/ign_bahra_paraje.pmtiles",
+          "mtime": 1787673129.2197852
+        },
+        "ign_bahra_paraje.thumb.jpg": {
+          "sha256": "48571d5cd42f6be6d21614742960b4979c09721080f94a113fae2f1fe9ccee06",
+          "size_bytes": 15481,
+          "href": "ign_bahra_paraje/ign_bahra_paraje.thumb.jpg",
+          "mtime": 1787673129.7207794
+        }
+      },
+      "changes": [
+        "ign_bahra_paraje.pmtiles",
+        "ign_bahra_paraje.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_bahra_paraje.pmtiles, ign_bahra_paraje.thumb.jpg"
+    }
+  ]
+}

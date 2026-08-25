@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.973712Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_zona_costera_ba030.parquet": {
+          "sha256": "0d9212fdf1099fa7782710ed262642b5f1fd1ffcf35668007735d239b6d2770d",
+          "size_bytes": 26291976,
+          "href": "ign_areas_de_zona_costera_ba030/ign_areas_de_zona_costera_ba030.parquet",
+          "source_mtime": 1787665523.5686567,
+          "mtime": 1787665523.5686567,
+          "feature_count": 7556,
+          "schema_fingerprint": "070391885c7df8fa"
+        }
+      },
+      "changes": [
+        "ign_areas_de_zona_costera_ba030.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:46:14.436172Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_zona_costera_ba030.parquet": {
+          "sha256": "0d9212fdf1099fa7782710ed262642b5f1fd1ffcf35668007735d239b6d2770d",
+          "size_bytes": 26291976,
+          "href": "ign_areas_de_zona_costera_ba030/ign_areas_de_zona_costera_ba030.parquet",
+          "source_mtime": 1787665523.5686567,
+          "mtime": 1787665523.5686567,
+          "feature_count": 7556,
+          "schema_fingerprint": "070391885c7df8fa"
+        },
+        "ign_areas_de_zona_costera_ba030.pmtiles": {
+          "sha256": "d958dc12396ad1b8346ebae249092684bf886731a9bdb656c1abf372925e6d9e",
+          "size_bytes": 23481431,
+          "href": "ign_areas_de_zona_costera_ba030/ign_areas_de_zona_costera_ba030.pmtiles",
+          "mtime": 1787672771.051933
+        },
+        "ign_areas_de_zona_costera_ba030.thumb.jpg": {
+          "sha256": "d135f1028e3dc7b34e6d12dec52598b4d5e784a564a34c9add60816b0335738a",
+          "size_bytes": 9648,
+          "href": "ign_areas_de_zona_costera_ba030/ign_areas_de_zona_costera_ba030.thumb.jpg",
+          "mtime": 1787672773.9038994
+        }
+      },
+      "changes": [
+        "ign_areas_de_zona_costera_ba030.pmtiles",
+        "ign_areas_de_zona_costera_ba030.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_zona_costera_ba030.pmtiles, ign_areas_de_zona_costera_ba030.thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T16:01:38.229695Z",
+      "breaking": false,
+      "assets": {
+        "ign_provincia.parquet": {
+          "sha256": "bb7ed3e9597c4d0ebe2df88f5fd9a9056e7c2d6619a6e5673201b28cd8c81791",
+          "size_bytes": 54839872,
+          "href": "ign_provincia/ign_provincia.parquet",
+          "source_mtime": 1787673572.7107904,
+          "mtime": 1787673572.7107904,
+          "feature_count": 24,
+          "schema_fingerprint": "e518703614c63767"
+        }
+      },
+      "changes": [
+        "ign_provincia.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T16:02:26.022743Z",
+      "breaking": false,
+      "assets": {
+        "ign_provincia.parquet": {
+          "sha256": "bb7ed3e9597c4d0ebe2df88f5fd9a9056e7c2d6619a6e5673201b28cd8c81791",
+          "size_bytes": 54839872,
+          "href": "ign_provincia/ign_provincia.parquet",
+          "source_mtime": 1787673572.7107904,
+          "mtime": 1787673572.7107904,
+          "feature_count": 24,
+          "schema_fingerprint": "e518703614c63767"
+        },
+        "ign_provincia.pmtiles": {
+          "sha256": "9428b2143ef4502ac6ad8a4e6c980c2a3252f3a065247b5ef4ee18f1527bf253",
+          "size_bytes": 9791915,
+          "href": "ign_provincia/ign_provincia.pmtiles",
+          "mtime": 1787673738.680942
+        },
+        "ign_provincia.thumb.jpg": {
+          "sha256": "f9c2190bc26cf57f5441647315cd58955c3bd489f7c03cbf7a2fcfc6cd5214ba",
+          "size_bytes": 13371,
+          "href": "ign_provincia/ign_provincia.thumb.jpg",
+          "mtime": 1787673744.978872
+        }
+      },
+      "changes": [
+        "ign_provincia.pmtiles",
+        "ign_provincia.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_provincia.pmtiles, ign_provincia.thumb.jpg"
+    }
+  ]
+}

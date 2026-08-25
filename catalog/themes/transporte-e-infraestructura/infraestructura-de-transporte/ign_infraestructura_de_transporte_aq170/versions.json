@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.019794Z",
+      "breaking": false,
+      "assets": {
+        "ign_infraestructura_de_transporte_aq170.parquet": {
+          "sha256": "50bd8298095aca10737bd4a58cf123b49b59b143db33394b9de8ce3ab27ea557",
+          "size_bytes": 381307,
+          "href": "ign_infraestructura_de_transporte_aq170/ign_infraestructura_de_transporte_aq170.parquet",
+          "source_mtime": 1787665356.6902673,
+          "mtime": 1787665356.6902673,
+          "feature_count": 5383,
+          "schema_fingerprint": "5cb181951af32d44"
+        }
+      },
+      "changes": [
+        "ign_infraestructura_de_transporte_aq170.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:46:18.002460Z",
+      "breaking": false,
+      "assets": {
+        "ign_infraestructura_de_transporte_aq170.parquet": {
+          "sha256": "50bd8298095aca10737bd4a58cf123b49b59b143db33394b9de8ce3ab27ea557",
+          "size_bytes": 381307,
+          "href": "ign_infraestructura_de_transporte_aq170/ign_infraestructura_de_transporte_aq170.parquet",
+          "source_mtime": 1787665356.6902673,
+          "mtime": 1787665356.6902673,
+          "feature_count": 5383,
+          "schema_fingerprint": "5cb181951af32d44"
+        },
+        "ign_infraestructura_de_transporte_aq170.pmtiles": {
+          "sha256": "65dc6c05053bc7092bc0d0338b91fe278ba6dcdd9f948f36f5d89f486a547173",
+          "size_bytes": 286119,
+          "href": "ign_infraestructura_de_transporte_aq170/ign_infraestructura_de_transporte_aq170.pmtiles",
+          "mtime": 1787672777.6108556
+        },
+        "ign_infraestructura_de_transporte_aq170.thumb.jpg": {
+          "sha256": "0c93801769e63b7e93ce112ee4f0dc692699574c0b8b75cfe8b2ceb4cfa691b2",
+          "size_bytes": 17894,
+          "href": "ign_infraestructura_de_transporte_aq170/ign_infraestructura_de_transporte_aq170.thumb.jpg",
+          "mtime": 1787672777.9738512
+        }
+      },
+      "changes": [
+        "ign_infraestructura_de_transporte_aq170.pmtiles",
+        "ign_infraestructura_de_transporte_aq170.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_infraestructura_de_transporte_aq170.pmtiles, ign_infraestructura_de_transporte_aq170.thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "type": "Collection",
+  "id": "ign_puntos_de_cruces_y_enlaces_aq040",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Points of Crossings and Links AQ040” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Air transport and links"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/transporte-aereo-y-enlaces/ign_puntos_de_cruces_y_enlaces_aq040/ign_puntos_de_cruces_y_enlaces_aq040.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_puntos_de_cruces_y_enlaces_aq040"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../../themes/transporte-e-infraestructura/transporte-aereo-y-enlaces/ign_puntos_de_cruces_y_enlaces_aq040/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 6002,
+  "table:row_count": 6002,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "fna",
+      "type": "string",
+      "description": "Full feature name as published by the WFS."
+    },
+    {
+      "name": "gna",
+      "type": "string",
+      "description": "Generic feature name as published by the WFS."
+    },
+    {
+      "name": "nam",
+      "type": "string",
+      "description": "Specific or qualifying component of the feature name as published by the WFS."
+    },
+    {
+      "name": "fun",
+      "type": "decimal128(38, 0)",
+      "description": "Functional code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "tup",
+      "type": "decimal128(38, 0)",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "mcc",
+      "type": "decimal128(38, 0)",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "bsc",
+      "type": "decimal128(38, 0)",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "feo",
+      "type": "int64",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Points of Crossings and Links AQ040",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -73.21969604,
+          -54.8462863,
+          -53.67174911,
+          -21.96200507
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_puntos_de_cruces_y_enlaces_aq040": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/transporte-aereo-y-enlaces/ign_puntos_de_cruces_y_enlaces_aq040/ign_puntos_de_cruces_y_enlaces_aq040.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 317772,
+      "file:checksum": "1220b096f160ab49858fb5f563dd7becca683fda6e00b16427624aa5114ceed241a8",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_puntos_de_cruces_y_enlaces_aq040-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/transporte-aereo-y-enlaces/ign_puntos_de_cruces_y_enlaces_aq040/ign_puntos_de_cruces_y_enlaces_aq040.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_puntos_de_cruces_y_enlaces_aq040 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 140964,
+      "file:checksum": "12201aa0c2cbf7329d2cf97d4ca62c7eacb43d00017723bd5f9f2cc7c220a247efe9"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/transporte-aereo-y-enlaces/ign_puntos_de_cruces_y_enlaces_aq040/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "point_ign",
+      "file:size": 504,
+      "file:checksum": "122082a61d8d1570cefec4cd9794dbe956a2c5c83a7423421bcecd229f63b4ae24ae"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/transporte-e-infraestructura/transporte-aereo-y-enlaces/ign_puntos_de_cruces_y_enlaces_aq040/ign_puntos_de_cruces_y_enlaces_aq040.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 97765,
+      "file:checksum": "122060dabfd1958c90c8a1d337587655ae3dc519a9754529854aebc576c1db83b900"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

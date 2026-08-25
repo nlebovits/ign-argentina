@@ -1,0 +1,1154 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "ign-argentina",
+  "created": "2026-08-25T14:06:24.501545+00:00",
+  "collections": {
+    "ign_doscientas_millas_sector_antartico": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T14:06:27.914919+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 33786075
+    },
+    "ign_puntos_de_geomorfologia_db120": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T14:06:27.924411+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 62519
+    },
+    "ign_lineas_de_zona_costera_ba040": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T14:06:27.933599+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 199115
+    },
+    "ign_lineas_de_aguas_continentales_bh030": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T14:06:27.945352+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 2302912
+    },
+    "ign_lineas_de_aguas_continentales_bh010": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T14:06:27.954754+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 101934
+    },
+    "ign_puntos_de_transporte_aereo_gb005": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T14:06:27.964201+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 11159
+    },
+    "ign_puntos_de_transporte_aereo_gb001": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T14:06:27.974744+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 68406
+    },
+    "ign_edafologia_afloramiento_rocoso": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T14:06:27.984417+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 7910473
+    },
+    "ign_area_vuelos_dsr_sig": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.439441+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 27773
+    },
+    "ign_area_vuelos_vant_sig": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.448299+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 124668
+    },
+    "ign_areas_de_actividad_agropecuaria_al270": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.457227+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 100412
+    },
+    "ign_areas_de_actividad_agropecuaria_aj110": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.465746+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 74772
+    },
+    "ign_areas_de_aguas_continentales_041101": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.474132+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 174548
+    },
+    "ign_areas_de_aguas_continentales_bh020": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.482934+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 292473
+    },
+    "ign_areas_de_aguas_continentales_bh130": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.492109+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1287806
+    },
+    "ign_areas_de_aguas_continentales_intermitente": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.500313+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1019831
+    },
+    "ign_area_protegida": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.510036+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 5793556
+    },
+    "ign_areas_de_aguas_continentales_bh140": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.518252+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 11360611
+    },
+    "ign_areas_de_equipamiento_al030": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.526988+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 234375
+    },
+    "ign_areas_de_asentamientos_y_edificios_020105": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.535170+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 10599329
+    },
+    "ign_areas_de_equipamiento_al170": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.544117+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 2434684
+    },
+    "ign_areas_de_estructura_asociada_010601": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.552282+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 32473
+    },
+    "ign_areas_de_extraccion_aa012": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.561135+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 277540
+    },
+    "ign_areas_de_fabricacion_y_procesamiento_ac070": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.569909+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 132134
+    },
+    "ign_areas_de_fabricacion_y_procesamiento_ac507": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.578596+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 50200
+    },
+    "ign_areas_de_fabricacion_y_procesamiento_bh220": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.587055+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 32526
+    },
+    "ign_areas_de_extraccion_aa052": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.596226+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 2998485
+    },
+    "ign_areas_de_aguas_continentales_perenne": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.604780+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 15384730
+    },
+    "ign_areas_de_gestion_de_residuos_ab000": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.613819+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 35785
+    },
+    "ign_areas_de_gestion_de_residuos_ab030": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.622715+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 22229
+    },
+    "ign_areas_de_geomorfologia_db560": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.632256+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1347832
+    },
+    "ign_areas_de_gestion_de_residuos_relleno_sanitario": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.640909+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 13829
+    },
+    "ign_areas_de_glaciologia_bj020": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.649747+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 135223
+    },
+    "ign_areas_de_geomorfologia_050202": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.659005+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 4738343
+    },
+    "ign_areas_de_glaciologia_050705": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.667674+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1838558
+    },
+    "ign_areas_de_zona_costera_playa_grava": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.676515+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 76644
+    },
+    "ign_areas_de_zona_costera_playa_areana": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.685301+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 472745
+    },
+    "ign_ayuda_a_la_navegacion_bc020": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.694593+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 5087
+    },
+    "ign_areas_de_zona_costera_playa_restinga": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.703304+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 76283
+    },
+    "ign_ayuda_a_la_navegacion_bc101": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.711758+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 14795
+    },
+    "ign_ayuda_a_la_navegacion_bc050": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.720287+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 10607
+    },
+    "ign_bahra_base_antartica": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.729500+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 8879
+    },
+    "ign_bahra_paraje": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.738049+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 954799
+    },
+    "ign_cartas_100000": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.748008+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1174477
+    },
+    "ign_cartas_500000": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.758119+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 297149
+    },
+    "ign_complejos_fronterizos": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.767080+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 23358
+    },
+    "ign_controles_ah070": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.776263+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 24229
+    },
+    "ign_cartas_50000": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.785045+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 2671554
+    },
+    "ign_cultura_y_religion_al021": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.793959+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 264476
+    },
+    "ign_cultura_y_religion_al330": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.802335+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 601958
+    },
+    "ign_area_de_montana": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.811723+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 32679583
+    },
+    "ign_edafologia_barrial_barrizal": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.820545+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 2079288
+    },
+    "ign_edafologia_cumbre_rocosa": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.829345+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 3149752
+    },
+    "ign_edafologia_salina": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.837947+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1044189
+    },
+    "ign_edafologia_arenal": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.846695+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 8746694
+    },
+    "ign_estructuras_operativas_y_defensivas_090101": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.855082+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 20561
+    },
+    "ign_estructuras_operativas_y_defensivas_090102": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.864432+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 85803
+    },
+    "ign_estructuras_operativas_y_defensivas_fa517": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.873844+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 282759
+    },
+    "ign_gobiernoslocales_2022": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.882695+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 178429
+    },
+    "ign_gravimetria_bacara": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.892635+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 8898
+    },
+    "ign_gravimetria_igsn71": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.901541+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 7070
+    },
+    "ign_gravimetria_raga": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.910983+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 8448
+    },
+    "ign_gravimetria_rpo": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.919620+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 21997
+    },
+    "ign_edafologia_sedimento_fluvial": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.929146+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 8508375
+    },
+    "ign_gravimetria_rso": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.937661+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1046418
+    },
+    "ign_gravimetria_rto": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.946333+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 88677
+    },
+    "ign_hitos_interprovinciales": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.954755+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 10749
+    },
+    "ign_hitos_internacionales": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.964136+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 99771
+    },
+    "ign_areas_de_zona_costera_ba030": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.974128+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 26291976
+    },
+    "ign_infraestructura_de_transporte_030801": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.982831+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 16509
+    },
+    "ign_infraestructura_de_transporte_030803": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:49.992856+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 125036
+    },
+    "ign_infraestructura_de_transporte_aq125": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.001926+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 52527
+    },
+    "ign_infraestructura_de_transporte_aq180": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.011355+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 8320
+    },
+    "ign_infraestructura_de_transporte_aq170": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.020068+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 381307
+    },
+    "ign_instalacion_militar_su001": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.029180+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 17507
+    },
+    "ign_linea_de_limite_070111": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.037831+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1209047
+    },
+    "ign_linea_limite_maritimos": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.046354+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 681439
+    },
+    "ign_linea_de_limite_070114": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.054996+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 4377361
+    },
+    "ign_lineas_de_aguas_continentales_bi020": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.065006+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 21280
+    },
+    "ign_lineas_de_aguas_continentales_bh020": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.074489+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1448200
+    },
+    "ign_edafologia_pedregal": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.083688+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 22742202
+    },
+    "ign_lineas_de_cruces_y_enlaces_aq040": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.094343+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 82450
+    },
+    "ign_lineas_de_energia_at030": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.103370+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 18744776
+    },
+    "ign_lineas_de_aguas_continentales_perenne": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.113115+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 29529612
+    },
+    "ign_lineas_de_geomorfologia_050204": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.122057+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 382703
+    },
+    "ign_lineas_de_geomorfologia_050205": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.133157+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 939546
+    },
+    "ign_linea_de_limite_070110": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.143290+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 40803341
+    },
+    "ign_lineas_de_geomorfologia_050206": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.152048+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 257613
+    },
+    "ign_lineas_de_geomorfologia_050207": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.162034+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 127370
+    },
+    "ign_lineas_de_geomorfologia_050208": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.170786+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 25015
+    },
+    "ign_lineas_de_geomorfologia_barranca": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.180403+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 600918
+    },
+    "ign_lineas_de_geomorfologia_ca020": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.189178+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 50126
+    },
+    "ign_lineas_de_geomorfologia_ca025": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.199518+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 372242
+    },
+    "ign_lineas_de_geomorfologia_db001": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.210561+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 54480
+    },
+    "ign_lineas_de_estructura_asociada_ducto_subterraneo": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.219765+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 15323360
+    },
+    "ign_lineas_de_puertos_y_muelles_bb041": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.230508+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 6737
+    },
+    "ign_lineas_de_puertos_y_muelles_bb190": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.240370+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 29085
+    },
+    "ign_lineas_de_transporte_aereo_gb055": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.249445+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 89950
+    },
+    "ign_lineas_de_geomorfologia_db200": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.260352+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 4325092
+    },
+    "ign_lineas_de_transporte_ferroviario_an010": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.270584+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 928501
+    },
+    "ign_lineas_terrestres_070401": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.279842+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 7561
+    },
+    "ign_lineas_terrestres_070402": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.288830+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 9332
+    },
+    "ign_lineas_terrestres_070403": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.299462+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 6422
+    },
+    "ign_localidad_bahra": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.309946+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 399338
+    },
+    "ign_mareas_y_corrientes_bg020": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.318936+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 6228
+    },
+    "ign_mar_territorial_argentino": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.328884+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 4670729
+    },
+    "ign_mde": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.338034+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 11742677
+    },
+    "ign_nivelacion_alta_precision": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.347194+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1333993
+    },
+    "ign_nivelacion_precision": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.356810+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 634693
+    },
+    "ign_nivelacion_topografica": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.366251+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 579448
+    },
+    "ign_pasos_de_fronteras_internacionales": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.377434+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 25587
+    },
+    "ign_plantacion_permanente_kb025": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.386452+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1296352
+    },
+    "ign_plataforma_continental": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.395421+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1201090
+    },
+    "ign_puntos_de_actividad_agropecuaria_aj050": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.405055+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 203441
+    },
+    "ign_puntos_de_actividad_agropecuaria_aj110": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.414666+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 20293
+    },
+    "ign_puntos_de_aguas_continentales_041101": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.423894+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 52313
+    },
+    "ign_puntos_de_aguas_continentales_bh051": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.433388+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 14813
+    },
+    "ign_puntos_de_aguas_continentales_bh170": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.442578+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 13283
+    },
+    "ign_municipio": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.451559+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 20017920
+    },
+    "ign_puntos_de_aguas_continentales_bh180": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.461537+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 10912
+    },
+    "ign_puntos_de_almacenamiento_y_logistica_am070": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.512796+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 62412
+    },
+    "ign_puntos_de_almacenamiento_y_logistica_am080": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.522140+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 11620
+    },
+    "ign_puntos_de_asentamientos_y_edificios_020102": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.532709+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 103000
+    },
+    "ign_puntos_de_asentamientos_y_edificios_020101": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.544531+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 358798
+    },
+    "ign_puntos_de_asentamientos_y_edificios_020108": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.553528+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 10575
+    },
+    "ign_puntos_de_asentamientos_y_edificios_al201": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.563553+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 89114
+    },
+    "ign_puntos_de_asentamientos_y_edificios_ruina": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.573387+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 7739
+    },
+    "ign_puntos_de_ciencia_y_educacion_020601": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.582438+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 3164313
+    },
+    "ign_puntos_de_ciencia_y_educacion_020602": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.592402+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 86468
+    },
+    "ign_puntos_de_ciencia_y_educacion_al295": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.601708+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 47964
+    },
+    "ign_puntos_de_comunicacion_at010": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.611665+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 27949
+    },
+    "ign_puntos_de_comunicacion_at080": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.620578+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 44446
+    },
+    "ign_puntos_de_cruces_y_enlaces_aq040": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.631174+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 317772
+    },
+    "ign_puntos_de_asentamientos_y_edificios_al015": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.640586+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 8658300
+    },
+    "ign_puntos_de_cruces_y_enlaces_aq130": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:41:50.649864+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 7338
+    },
+    "ign_puntos_de_cruces_y_enlaces_aq065": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:32.203253+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1153933
+    },
+    "ign_puntos_de_energia_ad010": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.368854+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 38430
+    },
+    "ign_puntos_de_energia_ad030": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.393265+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 39308
+    },
+    "ign_puntos_de_equipamiento_ah030": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.407349+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 15543
+    },
+    "ign_puntos_de_cruces_y_enlaces_bh070": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.419607+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1919511
+    },
+    "ign_puntos_de_equipamiento_al030": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.432531+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 135445
+    },
+    "ign_puntos_de_equipamiento_al130": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.445102+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 62931
+    },
+    "ign_puntos_de_estructura_asociada_aa051": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.456267+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 16559
+    },
+    "ign_puntos_de_estructura_asociada_aq116": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.467775+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 7709
+    },
+    "ign_puntos_de_estructura_asociada_aj080": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.479582+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 386490
+    },
+    "ign_puntos_de_extraccion_aa010": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.491435+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 113944
+    },
+    "ign_puntos_de_fabricacion_y_procesamiento_ac000": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.503634+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 156332
+    },
+    "ign_puntos_de_fabricacion_y_procesamiento_ac507": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.514700+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 24615
+    },
+    "ign_puntos_de_fabricacion_y_procesamiento_bh220": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.525666+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 20864
+    },
+    "ign_puntos_de_geomorfologia_050203": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.535219+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 10448
+    },
+    "ign_puntos_de_extraccion_aa050": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.545079+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 4067675
+    },
+    "ign_puntos_de_geomorfologia_na100": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.556128+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 415338
+    },
+    "ign_puntos_de_gestion_de_residuos_ab030": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.566912+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 17185
+    },
+    "ign_puntos_de_glaciologia_bj030": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.579103+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 33014
+    },
+    "ign_puntos_de_geomorfologia_ca030": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.590899+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 3848086
+    },
+    "ign_puntos_de_obstrucciones_bd130": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.601893+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 16306
+    },
+    "ign_puntos_de_puertos_y_muelles_bb005": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.611763+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 17576
+    },
+    "ign_puntos_de_puertos_y_muelles_bb041": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.622599+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 5802
+    },
+    "ign_puntos_de_recreacion_020401": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.634369+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 6531
+    },
+    "ign_puntos_de_recreacion_ak040": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.647039+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 218153
+    },
+    "ign_puntos_de_transporte_aereo_gb035": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.658692+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 17534
+    },
+    "ign_puntos_de_transporte_ferroviario_an070": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.669530+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 191743
+    },
+    "ign_ramsac": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.679992+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 14076
+    },
+    "ign_ramsac_ntrip": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.690955+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 11713
+    },
+    "ign_red_densificacion_posgar": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.700930+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 202349
+    },
+    "ign_red_pasma": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.712158+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 131053
+    },
+    "ign_red_posgar": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.723834+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 19326
+    },
+    "ign_red_provincial": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.736098+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 189048
+    },
+    "ign_salud_020801": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.746971+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 599449
+    },
+    "ign_sin_vegetacion_061001": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.757403+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1074999
+    },
+    "ign_sublocalidad_entidad_bahra": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.768420+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 75854
+    },
+    "ign_vegetacion_arborea_060301": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.780040+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1546504
+    },
+    "ign_vegetacion_arborea_060302": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.791120+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 1644748
+    },
+    "ign_vegetacion_arborea_ak120": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.802246+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 177679
+    },
+    "ign_terreno_para_cultivo_ea010": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.813302+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 15678205
+    },
+    "ign_vegetacion_arborea_ec015": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.825399+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 13829753
+    },
+    "ign_vegetacion_arbustiva_eb015": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.836769+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 11826698
+    },
+    "ign_vial_ap010": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.847457+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 22394746
+    },
+    "ign_vial_ap050": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.860034+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 2222561
+    },
+    "ign_vegetacion_hidrofila_ed020": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.869983+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 39862480
+    },
+    "ign_vial_nacional": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.880394+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 2920949
+    },
+    "ign_vial_provincial": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.890566+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 12321985
+    },
+    "ign_zona_contigua_argentina": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.900595+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 95055
+    },
+    "ign_zona_economica_exclusiva_argentina": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.910314+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 415352
+    },
+    "ign_vial_terciaria": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.920416+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 15517465
+    },
+    "ign_lineas_de_aguas_continentales_intermitentes": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.931554+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 142537362
+    },
+    "ign_lineas_de_geomorfologia_ca010": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:42:49.941878+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 387081623
+    },
+    "ign_departamento": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T15:59:46.573914+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 69005029
+    },
+    "ign_linea_de_limite_fa004": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T16:00:37.444774+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 2691121
+    },
+    "ign_pais": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T16:00:42.893225+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 55875499
+    },
+    "ign_provincia": {
+      "current_version": "1.0.0",
+      "updated": "2026-08-25T16:01:38.230117+00:00",
+      "asset_count": 1,
+      "total_size_bytes": 54839872
+    }
+  },
+  "updated": "2026-08-25T16:01:38.230117+00:00"
+}

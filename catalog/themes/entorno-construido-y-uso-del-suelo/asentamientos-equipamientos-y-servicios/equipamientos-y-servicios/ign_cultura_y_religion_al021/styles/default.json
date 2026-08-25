@@ -1,0 +1,25 @@
+{
+  "version": 8,
+  "name": "point_ign",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../ign_cultura_y_religion_al021.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 8
+    }
+  },
+  "layers": [
+    {
+      "id": "circle-0",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "ign_cultura_y_religion_al021",
+      "paint": {
+        "circle-color": "#ff9e17",
+        "circle-radius": 3.5,
+        "circle-opacity": 1.0
+      }
+    }
+  ]
+}

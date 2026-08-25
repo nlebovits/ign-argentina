@@ -1,92 +1,34 @@
-# Portolan Catalog Template
+# Catálogo cloud-native del IGN Argentina
 
-A starting point for a [Portolan](https://www.portolan-sdi.org/) catalog whose
-metadata lives in git. Click **Use this template**, work through
-[SETUP.md](SETUP.md), and you have a repository whose CI validates every change
-before it publishes.
+Este repositorio Git contiene los metadatos, documentación, estilos, miniaturas y logotipo del [espejo cloud-native del WFS del Instituto Geográfico Nacional de Argentina](https://data.source.coop/nlebovits/ign-argentina/catalog.json). Los GeoParquet y PMTiles se mantienen fuera de Git y se publican desde la etapa local para mantener el historial manejable.
 
-**`catalog/` is the published catalog.** Everything in it is published.
-Everything outside it never is. That boundary is the whole publish contract,
-and `tools/publish.py` has no flag or config key that widens it.
+## Explorar
 
-## Three kinds of file
+- [Catálogo STAC en español](https://data.source.coop/nlebovits/ign-argentina/catalog.json) (árbol fuente)
+- [English STAC catalog](https://data.source.coop/nlebovits/ign-argentina/en/catalog.json)
+- [Documentación publicada en español](catalog/README.md)
+- [Documentación publicada en inglés](catalog/en/README.md)
 
-| Kind | Where | Example |
-|---|---|---|
-| Tracked and published | inside `catalog/` | STAC JSON, `README.md`, `AGENTS.md`, thumbnails, logos |
-| Tracked, never published | outside `catalog/` | `tools/`, `tests/`, `docs/`, this README, `catalog.publish.yaml` |
-| Neither | gitignored | GeoParquet, COGs, PMTiles, credentials |
+## Contrato de publicación
 
-The data lives in object storage next to the published metadata. The
-repository references it by URL and never stores it.
+`catalog/` es el único límite de publicación de metadatos. Contiene archivos pequeños y Git-tracked; no debe contener GeoParquet ni PMTiles. `catalog.publish.yaml` declara el prefijo de Source Cooperative y el directorio de datos de la etapa local.
 
-## Layout
+1. Ejecute las comprobaciones antes de publicar.
+2. Revise `python3 tools/upload_data.py` (sin `--confirm`) para los datos.
+3. Revise `python3 tools/publish.py` (sin `--confirm`) para los metadatos.
+4. El borrado de un prefijo remoto es una operación separada y explícita; estos scripts nunca borran objetos.
 
-| Path | What it is |
-|---|---|
-| `catalog/` | The published tree, synced 1:1 to object storage |
-| `catalog.publish.yaml` | Where it publishes, and under what public URL |
-| `tools/publish.py` | The sync. Dry run by default |
-| `tools/upload_data.py` | The data upload. Dry run by default |
-| `tests/` | The gates CI runs on every pull request |
-| `docs/conformance.md` | Any validator finding this catalog accepts, and why |
-| `SETUP.md` | The checklist. Delete it when you are done |
-
-## Publish
+## Desarrollo y validación
 
 ```bash
-python3 tools/publish.py            # dry run: what would change
-python3 tools/publish.py --confirm  # upload; needs AWS credentials
-```
-
-It never deletes. Removing a file from `catalog/` does not unpublish it, so
-delete the object yourself if that is what you meant.
-
-## Upload the data
-
-The data is too large for git, so it lives outside `catalog/`.
-`tools/upload_data.py` carries it to the same bucket prefix. Set `data_dir` in
-`catalog.publish.yaml` to the directory that holds it.
-
-```bash
-python3 tools/upload_data.py            # dry run: what would change
-python3 tools/upload_data.py --confirm  # upload; needs AWS credentials
-```
-
-Both scripts share one set of rules. `upload_data.py` imports the sentinel
-guard, the content types, the change detection, and the upload pool from
-`publish.py`. It changes one thing, the directory it walks. Only the suffixes
-in its allow-list upload, so staged scratch files stay out of the bucket.
-
-## Test
-
-```bash
+CI_LIGHT=1 \
+PATH=/home/nissim/Documents/dev/portolan/reis/.venv/bin:$PATH \
+PYTHONPATH=/home/nissim/Documents/dev/portolan/reis/src \
 python3 tests/run_all.py
 ```
 
-| Gate | What it checks |
-|---|---|
-| `test_setup.py` | Template placeholders are all edited, or all untouched |
-| `test_links.py` | Every relative link and asset href resolves |
-| `test_publish.py` | Nothing outside `catalog/` can be uploaded |
-| `test_upload_data.py` | Only staged files with an allowed suffix upload |
-| `test_stac_valid.py` | Valid STAC 1.1.0, via `stac-check` |
-| `test_conformance.py` | Portolan conformance, via `rashid` |
+El catálogo se valida localmente con la versión actual de Portolan CLI y Rashid. La CI de GitHub ejecuta las comprobaciones de repositorio para cada cambio en `main` o pull request.
 
-The two validator gates skip when their tools are absent, so a clean checkout
-runs with no setup. CI installs both and enforces them.
+## Créditos
 
-## What this template does not decide
-
-How a published catalog points back at the repository that maintains it. Three
-encodings are in use across real catalogs and none is standardized, so this
-template ships none of them rather than freezing one in by default. The
-tradeoffs are in
-[portolan-spec#145](https://github.com/portolan-sdi/portolan-spec/issues/145)
-and in the
-[git-backed catalogs guidance](https://github.com/portolan-sdi/portolan-spec/blob/main/specs/best-practices/git-backed-catalogs.md).
-
-## License
-
-Apache-2.0, covering the tooling in this repository. The data you catalog
-carries its own license, which belongs in `catalog/README.md`.
+El Instituto Geográfico Nacional de Argentina es productor y editor de las capas. Nissim Lebovits (nissim.lebovits@radiant.earth) procesó el espejo y es el contacto de mantenimiento. Source Cooperative aloja los objetos públicos. La licencia publicada por colección es `LicenseRef-Ley-27275`.

@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.812791Z",
+      "breaking": false,
+      "assets": {
+        "ign_terreno_para_cultivo_ea010.parquet": {
+          "sha256": "cfd3615d05ed1126c6c0a93f2836c5c727de3d9d0926bd7e6ecd261b52f61f0e",
+          "size_bytes": 15678205,
+          "href": "ign_terreno_para_cultivo_ea010/ign_terreno_para_cultivo_ea010.parquet",
+          "source_mtime": 1787665877.48521,
+          "mtime": 1787665877.48521,
+          "feature_count": 5045,
+          "schema_fingerprint": "5b20ad120201a4b5"
+        }
+      },
+      "changes": [
+        "ign_terreno_para_cultivo_ea010.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:51:59.824769Z",
+      "breaking": false,
+      "assets": {
+        "ign_terreno_para_cultivo_ea010.parquet": {
+          "sha256": "cfd3615d05ed1126c6c0a93f2836c5c727de3d9d0926bd7e6ecd261b52f61f0e",
+          "size_bytes": 15678205,
+          "href": "ign_terreno_para_cultivo_ea010/ign_terreno_para_cultivo_ea010.parquet",
+          "source_mtime": 1787665877.48521,
+          "mtime": 1787665877.48521,
+          "feature_count": 5045,
+          "schema_fingerprint": "5b20ad120201a4b5"
+        },
+        "ign_terreno_para_cultivo_ea010.pmtiles": {
+          "sha256": "36386e4f007944f53291fd9c9452ce44c222c09249f5314b11eebdecef85ff0b",
+          "size_bytes": 8013721,
+          "href": "ign_terreno_para_cultivo_ea010/ign_terreno_para_cultivo_ea010.pmtiles",
+          "mtime": 1787673117.3299208
+        },
+        "ign_terreno_para_cultivo_ea010.thumb.jpg": {
+          "sha256": "ecc369f5e985a6ab3f5f60901f63b97dabd44b09ca49ae4ebb14b7ad40d9b2f5",
+          "size_bytes": 18745,
+          "href": "ign_terreno_para_cultivo_ea010/ign_terreno_para_cultivo_ea010.thumb.jpg",
+          "mtime": 1787673119.3558977
+        }
+      },
+      "changes": [
+        "ign_terreno_para_cultivo_ea010.pmtiles",
+        "ign_terreno_para_cultivo_ea010.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_terreno_para_cultivo_ea010.pmtiles, ign_terreno_para_cultivo_ea010.thumb.jpg"
+    }
+  ]
+}

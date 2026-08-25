@@ -1,0 +1,156 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "id": "vegetacion-y-actividad-agropecuaria",
+  "title": "Vegetation and agricultural activity",
+  "description": "Subcatalog of vegetation and agricultural activity within “Terrain, environment, and land cover”.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Terrain, environment, and land cover"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/relieve-ambiente-y-cobertura/vegetacion-y-actividad-agropecuaria/catalog.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_actividad_agropecuaria_aj110/collection.json",
+      "type": "application/json",
+      "title": "Areas of Activity Agricultural AJ110"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_actividad_agropecuaria_al270/collection.json",
+      "type": "application/json",
+      "title": "Areas of Activity Agricultural AL270"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_actividad_agropecuaria_aj050/collection.json",
+      "type": "application/json",
+      "title": "Points of Activity Agricultural AJ050"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_actividad_agropecuaria_aj110/collection.json",
+      "type": "application/json",
+      "title": "Points of Activity Agricultural AJ110"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_sin_vegetacion_061001/collection.json",
+      "type": "application/json",
+      "title": "Without Vegetation 061001"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_terreno_para_cultivo_ea010/collection.json",
+      "type": "application/json",
+      "title": "Land Para Cultivation EA010"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_vegetacion_arborea_060301/collection.json",
+      "type": "application/json",
+      "title": "Vegetation Tree 060301"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_vegetacion_arborea_060302/collection.json",
+      "type": "application/json",
+      "title": "Vegetation Tree 060302"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_vegetacion_arborea_ak120/collection.json",
+      "type": "application/json",
+      "title": "Vegetation Tree AK120"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_vegetacion_arborea_ec015/collection.json",
+      "type": "application/json",
+      "title": "Vegetation Tree EC015"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_vegetacion_arbustiva_eb015/collection.json",
+      "type": "application/json",
+      "title": "Vegetation Shrub EB015"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_vegetacion_hidrofila_ed020/collection.json",
+      "type": "application/json",
+      "title": "Vegetation Hydrophilic ED020"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

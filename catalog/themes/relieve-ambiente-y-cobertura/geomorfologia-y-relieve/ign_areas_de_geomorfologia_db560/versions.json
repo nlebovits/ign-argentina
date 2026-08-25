@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.631978Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_geomorfologia_db560.parquet": {
+          "sha256": "3f1cc8fffd568d3e3925a634b471ddb86c3d67285f6400cb5afc54838dfc4d62",
+          "size_bytes": 1347832,
+          "href": "ign_areas_de_geomorfologia_db560/ign_areas_de_geomorfologia_db560.parquet",
+          "source_mtime": 1787665587.7410345,
+          "mtime": 1787665587.7410345,
+          "feature_count": 621,
+          "schema_fingerprint": "2c2d29533631b5cd"
+        }
+      },
+      "changes": [
+        "ign_areas_de_geomorfologia_db560.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:52:17.195957Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_geomorfologia_db560.parquet": {
+          "sha256": "3f1cc8fffd568d3e3925a634b471ddb86c3d67285f6400cb5afc54838dfc4d62",
+          "size_bytes": 1347832,
+          "href": "ign_areas_de_geomorfologia_db560/ign_areas_de_geomorfologia_db560.parquet",
+          "source_mtime": 1787665587.7410345,
+          "mtime": 1787665587.7410345,
+          "feature_count": 621,
+          "schema_fingerprint": "2c2d29533631b5cd"
+        },
+        "ign_areas_de_geomorfologia_db560.pmtiles": {
+          "sha256": "6f3acafae8e06ed2b49dd706248f860b618dc9d72e21b7f60e8379473618be43",
+          "size_bytes": 571697,
+          "href": "ign_areas_de_geomorfologia_db560/ign_areas_de_geomorfologia_db560.pmtiles",
+          "mtime": 1787673136.7326996
+        },
+        "ign_areas_de_geomorfologia_db560.thumb.jpg": {
+          "sha256": "93804979adc5db3d740c16d105526f8503038fe18243dd723f0606502ae45842",
+          "size_bytes": 15242,
+          "href": "ign_areas_de_geomorfologia_db560/ign_areas_de_geomorfologia_db560.thumb.jpg",
+          "mtime": 1787673137.1416948
+        }
+      },
+      "changes": [
+        "ign_areas_de_geomorfologia_db560.pmtiles",
+        "ign_areas_de_geomorfologia_db560.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_geomorfologia_db560.pmtiles, ign_areas_de_geomorfologia_db560.thumb.jpg"
+    }
+  ]
+}

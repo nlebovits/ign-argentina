@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T14:06:27.924071Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_geomorfologia_db120.parquet": {
+          "sha256": "59bee573d744796e9db9acacb22c5c1d37adde685303abebb7691fa5ae6e60c7",
+          "size_bytes": 62519,
+          "href": "ign_puntos_de_geomorfologia_db120/ign_puntos_de_geomorfologia_db120.parquet",
+          "source_mtime": 1787665023.1654372,
+          "mtime": 1787665023.1654372,
+          "feature_count": 839,
+          "schema_fingerprint": "2a5774cd7d238696"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_geomorfologia_db120.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:44:49.339888Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_geomorfologia_db120.parquet": {
+          "sha256": "59bee573d744796e9db9acacb22c5c1d37adde685303abebb7691fa5ae6e60c7",
+          "size_bytes": 62519,
+          "href": "ign_puntos_de_geomorfologia_db120/ign_puntos_de_geomorfologia_db120.parquet",
+          "source_mtime": 1787665023.1654372,
+          "mtime": 1787665023.1654372,
+          "feature_count": 839,
+          "schema_fingerprint": "2a5774cd7d238696"
+        },
+        "ign_puntos_de_geomorfologia_db120.pmtiles": {
+          "sha256": "6f2fb862fd27beefcdc1e0f1364b41a66dbab29d3478cb6fea38ef6a62fb04a4",
+          "size_bytes": 45446,
+          "href": "ign_puntos_de_geomorfologia_db120/ign_puntos_de_geomorfologia_db120.pmtiles",
+          "mtime": 1787672689.169906
+        },
+        "ign_puntos_de_geomorfologia_db120.thumb.jpg": {
+          "sha256": "0c8dee557899a24f0ad5bf8f366d06cfdb4a104096deb82e47f2919c5084d1e6",
+          "size_bytes": 9883,
+          "href": "ign_puntos_de_geomorfologia_db120/ign_puntos_de_geomorfologia_db120.thumb.jpg",
+          "mtime": 1787672689.3189042
+        }
+      },
+      "changes": [
+        "ign_puntos_de_geomorfologia_db120.pmtiles",
+        "ign_puntos_de_geomorfologia_db120.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_geomorfologia_db120.pmtiles, ign_puntos_de_geomorfologia_db120.thumb.jpg"
+    }
+  ]
+}

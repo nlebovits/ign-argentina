@@ -1,0 +1,108 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "id": "cartografia-y-productos-de-referencia",
+  "title": "Cartography and reference products",
+  "description": "Elevation models, topographic maps, and reference cartographic products.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "WFS Instituto Geográfico Nacional"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "WFS Instituto Geográfico Nacional"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_cartas_100000/collection.json",
+      "type": "application/json",
+      "title": "Maps 100000"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_cartas_50000/collection.json",
+      "type": "application/json",
+      "title": "Maps 50000"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_cartas_500000/collection.json",
+      "type": "application/json",
+      "title": "Maps 500000"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_mde/collection.json",
+      "type": "application/json",
+      "title": "Digital Elevation Model"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../themes/cartografia-y-productos-de-referencia/catalog.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "id": "actividades-productivas-y-residuos",
+  "title": "Productive activities and waste",
+  "description": "Subcatalog of productive activities and waste within “Built environment and land use”.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Built environment and land use"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/entorno-construido-y-uso-del-suelo/actividades-productivas-y-residuos/catalog.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_extraccion_aa012/collection.json",
+      "type": "application/json",
+      "title": "Areas of Extraction AA012"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_extraccion_aa052/collection.json",
+      "type": "application/json",
+      "title": "Areas of Extraction AA052"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_fabricacion_y_procesamiento_ac070/collection.json",
+      "type": "application/json",
+      "title": "Areas of Manufacturing and Processing AC070"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_fabricacion_y_procesamiento_ac507/collection.json",
+      "type": "application/json",
+      "title": "Areas of Manufacturing and Processing AC507"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_fabricacion_y_procesamiento_bh220/collection.json",
+      "type": "application/json",
+      "title": "Areas of Manufacturing and Processing BH220"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_gestion_de_residuos_ab000/collection.json",
+      "type": "application/json",
+      "title": "Areas of Management of Waste AB000"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_gestion_de_residuos_ab030/collection.json",
+      "type": "application/json",
+      "title": "Areas of Management of Waste AB030"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_gestion_de_residuos_relleno_sanitario/collection.json",
+      "type": "application/json",
+      "title": "Areas of Management of Waste Landfill Sanitary"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_almacenamiento_y_logistica_am070/collection.json",
+      "type": "application/json",
+      "title": "Points of Storage and Logistics AM070"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_almacenamiento_y_logistica_am080/collection.json",
+      "type": "application/json",
+      "title": "Points of Storage and Logistics AM080"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_extraccion_aa010/collection.json",
+      "type": "application/json",
+      "title": "Points of Extraction AA010"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_extraccion_aa050/collection.json",
+      "type": "application/json",
+      "title": "Points of Extraction AA050"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_fabricacion_y_procesamiento_ac000/collection.json",
+      "type": "application/json",
+      "title": "Points of Manufacturing and Processing AC000"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_fabricacion_y_procesamiento_ac507/collection.json",
+      "type": "application/json",
+      "title": "Points of Manufacturing and Processing AC507"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_fabricacion_y_procesamiento_bh220/collection.json",
+      "type": "application/json",
+      "title": "Points of Manufacturing and Processing BH220"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_gestion_de_residuos_ab030/collection.json",
+      "type": "application/json",
+      "title": "Points of Management of Waste AB030"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

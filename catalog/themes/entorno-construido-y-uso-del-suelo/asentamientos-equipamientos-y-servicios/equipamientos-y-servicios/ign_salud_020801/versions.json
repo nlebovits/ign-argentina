@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.746588Z",
+      "breaking": false,
+      "assets": {
+        "ign_salud_020801.parquet": {
+          "sha256": "984b067f442454194a1e0cf17837f42161be2cad1f861358cd41b28a845c6026",
+          "size_bytes": 599449,
+          "href": "ign_salud_020801/ign_salud_020801.parquet",
+          "source_mtime": 1787665302.8427842,
+          "mtime": 1787665302.8427842,
+          "feature_count": 8311,
+          "schema_fingerprint": "e923c11d323c97a8"
+        }
+      },
+      "changes": [
+        "ign_salud_020801.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:44:30.831893Z",
+      "breaking": false,
+      "assets": {
+        "ign_salud_020801.parquet": {
+          "sha256": "984b067f442454194a1e0cf17837f42161be2cad1f861358cd41b28a845c6026",
+          "size_bytes": 599449,
+          "href": "ign_salud_020801/ign_salud_020801.parquet",
+          "source_mtime": 1787665302.8427842,
+          "mtime": 1787665302.8427842,
+          "feature_count": 8311,
+          "schema_fingerprint": "e923c11d323c97a8"
+        },
+        "ign_salud_020801.pmtiles": {
+          "sha256": "d37d652f22dbf19e74ac3dc143d47dd0138c0efc294f512f00072b1ad682e271",
+          "size_bytes": 460758,
+          "href": "ign_salud_020801/ign_salud_020801.pmtiles",
+          "mtime": 1787672670.356131
+        },
+        "ign_salud_020801.thumb.jpg": {
+          "sha256": "76065c7a1ee0c4b6c0a0d37ff6752061f1b7ffc2729bf9b5f559036b14db5f25",
+          "size_bytes": 20568,
+          "href": "ign_salud_020801/ign_salud_020801.thumb.jpg",
+          "mtime": 1787672670.7981257
+        }
+      },
+      "changes": [
+        "ign_salud_020801.pmtiles",
+        "ign_salud_020801.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_salud_020801.pmtiles, ign_salud_020801.thumb.jpg"
+    }
+  ]
+}

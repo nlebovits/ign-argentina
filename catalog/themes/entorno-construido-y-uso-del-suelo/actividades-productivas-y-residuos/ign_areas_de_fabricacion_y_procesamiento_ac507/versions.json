@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.578346Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_fabricacion_y_procesamiento_ac507.parquet": {
+          "sha256": "66dd13a6b8209bf4de70a1212a25af0769b45705660b34ef91a15779f48986d6",
+          "size_bytes": 50200,
+          "href": "ign_areas_de_fabricacion_y_procesamiento_ac507/ign_areas_de_fabricacion_y_procesamiento_ac507.parquet",
+          "source_mtime": 1787665623.4196877,
+          "mtime": 1787665623.4196877,
+          "feature_count": 249,
+          "schema_fingerprint": "5b24e08c41881301"
+        }
+      },
+      "changes": [
+        "ign_areas_de_fabricacion_y_procesamiento_ac507.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:55:02.449122Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_fabricacion_y_procesamiento_ac507.parquet": {
+          "sha256": "66dd13a6b8209bf4de70a1212a25af0769b45705660b34ef91a15779f48986d6",
+          "size_bytes": 50200,
+          "href": "ign_areas_de_fabricacion_y_procesamiento_ac507/ign_areas_de_fabricacion_y_procesamiento_ac507.parquet",
+          "source_mtime": 1787665623.4196877,
+          "mtime": 1787665623.4196877,
+          "feature_count": 249,
+          "schema_fingerprint": "5b24e08c41881301"
+        },
+        "ign_areas_de_fabricacion_y_procesamiento_ac507.pmtiles": {
+          "sha256": "e4e463f72b87f18a5aabf9d1ddae5f7522c0916ed5d0de5d96f15f7d375d0857",
+          "size_bytes": 340591,
+          "href": "ign_areas_de_fabricacion_y_procesamiento_ac507/ign_areas_de_fabricacion_y_procesamiento_ac507.pmtiles",
+          "mtime": 1787673302.1948242
+        },
+        "ign_areas_de_fabricacion_y_procesamiento_ac507.thumb.jpg": {
+          "sha256": "5da89e84c118f306840354ff32486be591baa653cdda8d61983716cb58eeeebe",
+          "size_bytes": 7609,
+          "href": "ign_areas_de_fabricacion_y_procesamiento_ac507/ign_areas_de_fabricacion_y_procesamiento_ac507.thumb.jpg",
+          "mtime": 1787673302.4278216
+        }
+      },
+      "changes": [
+        "ign_areas_de_fabricacion_y_procesamiento_ac507.pmtiles",
+        "ign_areas_de_fabricacion_y_procesamiento_ac507.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_fabricacion_y_procesamiento_ac507.pmtiles, ign_areas_de_fabricacion_y_procesamiento_ac507.thumb.jpg"
+    }
+  ]
+}

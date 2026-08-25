@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.703014Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_zona_costera_playa_restinga.parquet": {
+          "sha256": "9158011f97430991ff19308cabfc79618cd759fb1bf5077a763187b9e91bfce3",
+          "size_bytes": 76283,
+          "href": "ign_areas_de_zona_costera_playa_restinga/ign_areas_de_zona_costera_playa_restinga.parquet",
+          "source_mtime": 1787665698.5629566,
+          "mtime": 1787665698.5629566,
+          "feature_count": 153,
+          "schema_fingerprint": "3cabc06003c2ee19"
+        }
+      },
+      "changes": [
+        "ign_areas_de_zona_costera_playa_restinga.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:47:14.526876Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_zona_costera_playa_restinga.parquet": {
+          "sha256": "9158011f97430991ff19308cabfc79618cd759fb1bf5077a763187b9e91bfce3",
+          "size_bytes": 76283,
+          "href": "ign_areas_de_zona_costera_playa_restinga/ign_areas_de_zona_costera_playa_restinga.parquet",
+          "source_mtime": 1787665698.5629566,
+          "mtime": 1787665698.5629566,
+          "feature_count": 153,
+          "schema_fingerprint": "3cabc06003c2ee19"
+        },
+        "ign_areas_de_zona_costera_playa_restinga.pmtiles": {
+          "sha256": "6352a427d3582f89ab2cfbef47b682c791a6d3541c9c808501bf22c84fbc56ea",
+          "size_bytes": 50394,
+          "href": "ign_areas_de_zona_costera_playa_restinga/ign_areas_de_zona_costera_playa_restinga.pmtiles",
+          "mtime": 1787672833.7701952
+        },
+        "ign_areas_de_zona_costera_playa_restinga.thumb.jpg": {
+          "sha256": "c8008115f765624179d7b51536f477723fbc860a76b7acdc39e4f9963ae5f164",
+          "size_bytes": 9778,
+          "href": "ign_areas_de_zona_costera_playa_restinga/ign_areas_de_zona_costera_playa_restinga.thumb.jpg",
+          "mtime": 1787672834.4921868
+        }
+      },
+      "changes": [
+        "ign_areas_de_zona_costera_playa_restinga.pmtiles",
+        "ign_areas_de_zona_costera_playa_restinga.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_zona_costera_playa_restinga.pmtiles, ign_areas_de_zona_costera_playa_restinga.thumb.jpg"
+    }
+  ]
+}

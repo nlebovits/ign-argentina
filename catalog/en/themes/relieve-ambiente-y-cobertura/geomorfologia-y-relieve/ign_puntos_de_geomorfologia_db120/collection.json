@@ -1,0 +1,219 @@
+{
+  "type": "Collection",
+  "id": "ign_puntos_de_geomorfologia_db120",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Points of Geomorphology DB120” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Geomorphology and terrain"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/geomorfologia-y-relieve/ign_puntos_de_geomorfologia_db120/ign_puntos_de_geomorfologia_db120.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_puntos_de_geomorfologia_db120"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../../themes/relieve-ambiente-y-cobertura/geomorfologia-y-relieve/ign_puntos_de_geomorfologia_db120/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 839,
+  "table:row_count": 839,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "fna",
+      "type": "string",
+      "description": "Full feature name as published by the WFS."
+    },
+    {
+      "name": "gna",
+      "type": "string",
+      "description": "Generic feature name as published by the WFS."
+    },
+    {
+      "name": "nam",
+      "type": "string",
+      "description": "Specific or qualifying component of the feature name as published by the WFS."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Points of Geomorphology DB120",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -73.1290741,
+          -54.97873899,
+          -60.28712608,
+          -21.8029283
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_puntos_de_geomorfologia_db120": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/geomorfologia-y-relieve/ign_puntos_de_geomorfologia_db120/ign_puntos_de_geomorfologia_db120.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 62519,
+      "file:checksum": "122059bee573d744796e9db9acacb22c5c1d37adde685303abebb7691fa5ae6e60c7",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_puntos_de_geomorfologia_db120-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/geomorfologia-y-relieve/ign_puntos_de_geomorfologia_db120/ign_puntos_de_geomorfologia_db120.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_puntos_de_geomorfologia_db120 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 45446,
+      "file:checksum": "12206f2fb862fd27beefcdc1e0f1364b41a66dbab29d3478cb6fea38ef6a62fb04a4"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/geomorfologia-y-relieve/ign_puntos_de_geomorfologia_db120/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "point_ign",
+      "file:size": 498,
+      "file:checksum": "122051e0daf41fe8c669680123e77c5b9c4497983cee6c7a32c3d96770e13e1fa74b"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/relieve-ambiente-y-cobertura/geomorfologia-y-relieve/ign_puntos_de_geomorfologia_db120/ign_puntos_de_geomorfologia_db120.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 45831,
+      "file:checksum": "1220f4381d10d089dec5503a819be09edf2c6764a03e3fcf65a8eda31e108c04ffef"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

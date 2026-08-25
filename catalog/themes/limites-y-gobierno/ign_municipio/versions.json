@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.451229Z",
+      "breaking": false,
+      "assets": {
+        "ign_municipio.parquet": {
+          "sha256": "5bba3dc7087317ffcd1cd5ebde5f266a8abca530f87b79004af42ffd27bcfe0c",
+          "size_bytes": 20017920,
+          "href": "ign_municipio/ign_municipio.parquet",
+          "source_mtime": 1787665464.1282318,
+          "mtime": 1787665464.1282318,
+          "feature_count": 2114,
+          "schema_fingerprint": "344bfcfc4559573b"
+        }
+      },
+      "changes": [
+        "ign_municipio.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:47:40.849207Z",
+      "breaking": false,
+      "assets": {
+        "ign_municipio.parquet": {
+          "sha256": "5bba3dc7087317ffcd1cd5ebde5f266a8abca530f87b79004af42ffd27bcfe0c",
+          "size_bytes": 20017920,
+          "href": "ign_municipio/ign_municipio.parquet",
+          "source_mtime": 1787665464.1282318,
+          "mtime": 1787665464.1282318,
+          "feature_count": 2114,
+          "schema_fingerprint": "344bfcfc4559573b"
+        },
+        "ign_municipio.pmtiles": {
+          "sha256": "8335974469316c70763777df9cb6a8564f486a790b2ba752ca0f63366a02b4aa",
+          "size_bytes": 15755415,
+          "href": "ign_municipio/ign_municipio.pmtiles",
+          "mtime": 1787672858.0479112
+        },
+        "ign_municipio.thumb.jpg": {
+          "sha256": "daa69495ac2af3ffa146e6e9b1a2f0ff88fc5e9891e76db1b0c489cad1284537",
+          "size_bytes": 14616,
+          "href": "ign_municipio/ign_municipio.thumb.jpg",
+          "mtime": 1787672860.3278847
+        }
+      },
+      "changes": [
+        "ign_municipio.pmtiles",
+        "ign_municipio.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_municipio.pmtiles, ign_municipio.thumb.jpg"
+    }
+  ]
+}

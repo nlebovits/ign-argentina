@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.873509Z",
+      "breaking": false,
+      "assets": {
+        "ign_estructuras_operativas_y_defensivas_fa517.parquet": {
+          "sha256": "19a670f5490076cafb213ed86d2c50b6a8990c49a181149049bf836590b9ac91",
+          "size_bytes": 282759,
+          "href": "ign_estructuras_operativas_y_defensivas_fa517/ign_estructuras_operativas_y_defensivas_fa517.parquet",
+          "source_mtime": 1787665308.4377306,
+          "mtime": 1787665308.4377306,
+          "feature_count": 4117,
+          "schema_fingerprint": "1412b9960479704c"
+        }
+      },
+      "changes": [
+        "ign_estructuras_operativas_y_defensivas_fa517.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:01.410079Z",
+      "breaking": false,
+      "assets": {
+        "ign_estructuras_operativas_y_defensivas_fa517.parquet": {
+          "sha256": "19a670f5490076cafb213ed86d2c50b6a8990c49a181149049bf836590b9ac91",
+          "size_bytes": 282759,
+          "href": "ign_estructuras_operativas_y_defensivas_fa517/ign_estructuras_operativas_y_defensivas_fa517.parquet",
+          "source_mtime": 1787665308.4377306,
+          "mtime": 1787665308.4377306,
+          "feature_count": 4117,
+          "schema_fingerprint": "1412b9960479704c"
+        },
+        "ign_estructuras_operativas_y_defensivas_fa517.pmtiles": {
+          "sha256": "f3d7f4fe13596aa7c915c44f5d7596a5239b8c18812f7689a0861b609e75f6c6",
+          "size_bytes": 237914,
+          "href": "ign_estructuras_operativas_y_defensivas_fa517/ign_estructuras_operativas_y_defensivas_fa517.pmtiles",
+          "mtime": 1787672581.07521
+        },
+        "ign_estructuras_operativas_y_defensivas_fa517.thumb.jpg": {
+          "sha256": "c4dfec53d8d476a0ce9e0e180a9dfdfc8e5527022b314c0aaa0b555bf467bcab",
+          "size_bytes": 18973,
+          "href": "ign_estructuras_operativas_y_defensivas_fa517/ign_estructuras_operativas_y_defensivas_fa517.thumb.jpg",
+          "mtime": 1787672581.3812063
+        }
+      },
+      "changes": [
+        "ign_estructuras_operativas_y_defensivas_fa517.pmtiles",
+        "ign_estructuras_operativas_y_defensivas_fa517.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_estructuras_operativas_y_defensivas_fa517.pmtiles, ign_estructuras_operativas_y_defensivas_fa517.thumb.jpg"
+    }
+  ]
+}

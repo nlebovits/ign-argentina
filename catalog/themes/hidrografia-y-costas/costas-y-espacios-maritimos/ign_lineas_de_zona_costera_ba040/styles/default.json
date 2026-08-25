@@ -1,0 +1,25 @@
+{
+  "version": 8,
+  "name": "line_ign",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../ign_lineas_de_zona_costera_ba040.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 7
+    }
+  },
+  "layers": [
+    {
+      "id": "line-0",
+      "type": "line",
+      "source": "data",
+      "source-layer": "ign_lineas_de_zona_costera_ba040",
+      "paint": {
+        "line-color": "#3434b5",
+        "line-width": 1,
+        "line-opacity": 1.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.518007Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_aguas_continentales_bh140.parquet": {
+          "sha256": "d4f7845fd0263dcbdf6ccc7883e53cc35526bbfd1709828c793d256d0365244f",
+          "size_bytes": 11360611,
+          "href": "ign_areas_de_aguas_continentales_bh140/ign_areas_de_aguas_continentales_bh140.parquet",
+          "source_mtime": 1787665186.7328925,
+          "mtime": 1787665186.7328925,
+          "feature_count": 854,
+          "schema_fingerprint": "0fc22faaba73c58e"
+        }
+      },
+      "changes": [
+        "ign_areas_de_aguas_continentales_bh140.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:45:16.943425Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_aguas_continentales_bh140.parquet": {
+          "sha256": "d4f7845fd0263dcbdf6ccc7883e53cc35526bbfd1709828c793d256d0365244f",
+          "size_bytes": 11360611,
+          "href": "ign_areas_de_aguas_continentales_bh140/ign_areas_de_aguas_continentales_bh140.parquet",
+          "source_mtime": 1787665186.7328925,
+          "mtime": 1787665186.7328925,
+          "feature_count": 854,
+          "schema_fingerprint": "0fc22faaba73c58e"
+        },
+        "ign_areas_de_aguas_continentales_bh140.pmtiles": {
+          "sha256": "c02969addeaf9ea9405ee81ae3d65b0216fec6847e5b1a1a3e3faa98659c14b5",
+          "size_bytes": 3341204,
+          "href": "ign_areas_de_aguas_continentales_bh140/ign_areas_de_aguas_continentales_bh140.pmtiles",
+          "mtime": 1787672715.3485935
+        },
+        "ign_areas_de_aguas_continentales_bh140.thumb.jpg": {
+          "sha256": "83bab96262fc042dc47154a333e23fe86f9a98d0455665a6130b7d2cbe7014af",
+          "size_bytes": 12776,
+          "href": "ign_areas_de_aguas_continentales_bh140/ign_areas_de_aguas_continentales_bh140.thumb.jpg",
+          "mtime": 1787672716.6865776
+        }
+      },
+      "changes": [
+        "ign_areas_de_aguas_continentales_bh140.pmtiles",
+        "ign_areas_de_aguas_continentales_bh140.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_aguas_continentales_bh140.pmtiles, ign_areas_de_aguas_continentales_bh140.thumb.jpg"
+    }
+  ]
+}

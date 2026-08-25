@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.869632Z",
+      "breaking": false,
+      "assets": {
+        "ign_vegetacion_hidrofila_ed020.parquet": {
+          "sha256": "5836d464a84b7b2d5659edccc1664434029cd1ccbd1962fe1fafffa509c68246",
+          "size_bytes": 39862480,
+          "href": "ign_vegetacion_hidrofila_ed020/ign_vegetacion_hidrofila_ed020.parquet",
+          "source_mtime": 1787665699.3809485,
+          "mtime": 1787665699.3809485,
+          "feature_count": 7547,
+          "schema_fingerprint": "229617253a9921e9"
+        }
+      },
+      "changes": [
+        "ign_vegetacion_hidrofila_ed020.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:54:43.767320Z",
+      "breaking": false,
+      "assets": {
+        "ign_vegetacion_hidrofila_ed020.parquet": {
+          "sha256": "5836d464a84b7b2d5659edccc1664434029cd1ccbd1962fe1fafffa509c68246",
+          "size_bytes": 39862480,
+          "href": "ign_vegetacion_hidrofila_ed020/ign_vegetacion_hidrofila_ed020.parquet",
+          "source_mtime": 1787665699.3809485,
+          "mtime": 1787665699.3809485,
+          "feature_count": 7547,
+          "schema_fingerprint": "229617253a9921e9"
+        },
+        "ign_vegetacion_hidrofila_ed020.pmtiles": {
+          "sha256": "cfd709ea938b53fa759768af07dd919641fdf71dc85c9c46ac3338e775b683af",
+          "size_bytes": 8051429,
+          "href": "ign_vegetacion_hidrofila_ed020/ign_vegetacion_hidrofila_ed020.pmtiles",
+          "mtime": 1787673279.4180813
+        },
+        "ign_vegetacion_hidrofila_ed020.thumb.jpg": {
+          "sha256": "528ec35c2000e411ca9f556cf50db0b05b248bd7258251c328235a07d566c404",
+          "size_bytes": 13467,
+          "href": "ign_vegetacion_hidrofila_ed020/ign_vegetacion_hidrofila_ed020.thumb.jpg",
+          "mtime": 1787673283.007041
+        }
+      },
+      "changes": [
+        "ign_vegetacion_hidrofila_ed020.pmtiles",
+        "ign_vegetacion_hidrofila_ed020.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_vegetacion_hidrofila_ed020.pmtiles, ign_vegetacion_hidrofila_ed020.thumb.jpg"
+    }
+  ]
+}

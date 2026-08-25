@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.365932Z",
+      "breaking": false,
+      "assets": {
+        "ign_nivelacion_topografica.parquet": {
+          "sha256": "c19b1d9ddfa05356df23145f9b21b6cd8bb5f06cddebbfc36b378988e18b3183",
+          "size_bytes": 579448,
+          "href": "ign_nivelacion_topografica/ign_nivelacion_topografica.parquet",
+          "source_mtime": 1787665737.6665754,
+          "mtime": 1787665737.6665754,
+          "feature_count": 8576,
+          "schema_fingerprint": "15b95cdc665c25e7"
+        }
+      },
+      "changes": [
+        "ign_nivelacion_topografica.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:52:15.671808Z",
+      "breaking": false,
+      "assets": {
+        "ign_nivelacion_topografica.parquet": {
+          "sha256": "c19b1d9ddfa05356df23145f9b21b6cd8bb5f06cddebbfc36b378988e18b3183",
+          "size_bytes": 579448,
+          "href": "ign_nivelacion_topografica/ign_nivelacion_topografica.parquet",
+          "source_mtime": 1787665737.6665754,
+          "mtime": 1787665737.6665754,
+          "feature_count": 8576,
+          "schema_fingerprint": "15b95cdc665c25e7"
+        },
+        "ign_nivelacion_topografica.pmtiles": {
+          "sha256": "cf40ea955dd9d47f63abfdd76afc2b3dcecffbe4946fb4dfe6510af1922594d0",
+          "size_bytes": 469455,
+          "href": "ign_nivelacion_topografica/ign_nivelacion_topografica.pmtiles",
+          "mtime": 1787673135.1307178
+        },
+        "ign_nivelacion_topografica.thumb.jpg": {
+          "sha256": "d64568744fe894fbbb051d75be56d6aaffcff264ee8abe34f6df086a347f78d2",
+          "size_bytes": 25361,
+          "href": "ign_nivelacion_topografica/ign_nivelacion_topografica.thumb.jpg",
+          "mtime": 1787673135.638712
+        }
+      },
+      "changes": [
+        "ign_nivelacion_topografica.pmtiles",
+        "ign_nivelacion_topografica.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_nivelacion_topografica.pmtiles, ign_nivelacion_topografica.thumb.jpg"
+    }
+  ]
+}

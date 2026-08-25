@@ -1,0 +1,156 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "id": "costas-y-espacios-maritimos",
+  "title": "Coasts and maritime areas",
+  "description": "Subcatalog of coasts and maritime areas within “Hydrography and coasts”.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Hydrography and coasts"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/hidrografia-y-costas/costas-y-espacios-maritimos/catalog.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_zona_costera_ba030/collection.json",
+      "type": "application/json",
+      "title": "Areas of Zone Coastal BA030"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_zona_costera_playa_areana/collection.json",
+      "type": "application/json",
+      "title": "Areas of Zone Coastal Beach Sandy"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_zona_costera_playa_grava/collection.json",
+      "type": "application/json",
+      "title": "Areas of Zone Coastal Beach Gravel"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_zona_costera_playa_restinga/collection.json",
+      "type": "application/json",
+      "title": "Areas of Zone Coastal Beach Rocky Shore"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_doscientas_millas_sector_antartico/collection.json",
+      "type": "application/json",
+      "title": "Two Hundred Mile Sector Antarctic"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_linea_limite_maritimos/collection.json",
+      "type": "application/json",
+      "title": "Line Boundary Maritime"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_zona_costera_ba040/collection.json",
+      "type": "application/json",
+      "title": "Lines of Zone Coastal BA040"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_mar_territorial_argentino/collection.json",
+      "type": "application/json",
+      "title": "Sea Territorial Argentino"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_mareas_y_corrientes_bg020/collection.json",
+      "type": "application/json",
+      "title": "Tides and Currents BG020"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_plataforma_continental/collection.json",
+      "type": "application/json",
+      "title": "Continental Shelf Continental"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_zona_contigua_argentina/collection.json",
+      "type": "application/json",
+      "title": "Zone Contigua Argentina"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_zona_economica_exclusiva_argentina/collection.json",
+      "type": "application/json",
+      "title": "Zone Economic Exclusive Argentina"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

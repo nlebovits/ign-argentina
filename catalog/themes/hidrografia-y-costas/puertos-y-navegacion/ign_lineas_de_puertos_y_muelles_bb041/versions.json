@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.230124Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_puertos_y_muelles_bb041.parquet": {
+          "sha256": "d6ea1f13561c90f70d46968014bfcbb53a8f3867173f593bfbf3898f270a0e9a",
+          "size_bytes": 6737,
+          "href": "ign_lineas_de_puertos_y_muelles_bb041/ign_lineas_de_puertos_y_muelles_bb041.parquet",
+          "source_mtime": 1787665801.4989526,
+          "mtime": 1787665801.4989526,
+          "feature_count": 18,
+          "schema_fingerprint": "73ebeb82c8e3a1a7"
+        }
+      },
+      "changes": [
+        "ign_lineas_de_puertos_y_muelles_bb041.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:54:45.129178Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_puertos_y_muelles_bb041.parquet": {
+          "sha256": "d6ea1f13561c90f70d46968014bfcbb53a8f3867173f593bfbf3898f270a0e9a",
+          "size_bytes": 6737,
+          "href": "ign_lineas_de_puertos_y_muelles_bb041/ign_lineas_de_puertos_y_muelles_bb041.parquet",
+          "source_mtime": 1787665801.4989526,
+          "mtime": 1787665801.4989526,
+          "feature_count": 18,
+          "schema_fingerprint": "73ebeb82c8e3a1a7"
+        },
+        "ign_lineas_de_puertos_y_muelles_bb041.pmtiles": {
+          "sha256": "1a18186717816a5b2db119cdf31c121ae5dfbd1ee5fac42cbcea3b56c126ee4e",
+          "size_bytes": 8300,
+          "href": "ign_lineas_de_puertos_y_muelles_bb041/ign_lineas_de_puertos_y_muelles_bb041.pmtiles",
+          "mtime": 1787673284.942019
+        },
+        "ign_lineas_de_puertos_y_muelles_bb041.thumb.jpg": {
+          "sha256": "6b66d26c879c17a966c5a98ed4caa07b4b7b1b845cef779271f11955fd496e60",
+          "size_bytes": 8313,
+          "href": "ign_lineas_de_puertos_y_muelles_bb041/ign_lineas_de_puertos_y_muelles_bb041.thumb.jpg",
+          "mtime": 1787673285.1090171
+        }
+      },
+      "changes": [
+        "ign_lineas_de_puertos_y_muelles_bb041.pmtiles",
+        "ign_lineas_de_puertos_y_muelles_bb041.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_lineas_de_puertos_y_muelles_bb041.pmtiles, ign_lineas_de_puertos_y_muelles_bb041.thumb.jpg"
+    }
+  ]
+}

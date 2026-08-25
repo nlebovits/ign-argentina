@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.578697Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_glaciologia_bj030.parquet": {
+          "sha256": "4b02917bcdecd32847d222c321ed63b6cc96477f09777aeffeab8627c253fc67",
+          "size_bytes": 33014,
+          "href": "ign_puntos_de_glaciologia_bj030/ign_puntos_de_glaciologia_bj030.parquet",
+          "source_mtime": 1787665384.2220025,
+          "mtime": 1787665384.2220025,
+          "feature_count": 404,
+          "schema_fingerprint": "438e19827182f627"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_glaciologia_bj030.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:48:52.323776Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_glaciologia_bj030.parquet": {
+          "sha256": "4b02917bcdecd32847d222c321ed63b6cc96477f09777aeffeab8627c253fc67",
+          "size_bytes": 33014,
+          "href": "ign_puntos_de_glaciologia_bj030/ign_puntos_de_glaciologia_bj030.parquet",
+          "source_mtime": 1787665384.2220025,
+          "mtime": 1787665384.2220025,
+          "feature_count": 404,
+          "schema_fingerprint": "438e19827182f627"
+        },
+        "ign_puntos_de_glaciologia_bj030.pmtiles": {
+          "sha256": "fe67204a2cb920a1a6b0371a3e1dab38c7f63e2dccbccdb0c2a03c3890660790",
+          "size_bytes": 26132,
+          "href": "ign_puntos_de_glaciologia_bj030/ign_puntos_de_glaciologia_bj030.pmtiles",
+          "mtime": 1787672931.9190516
+        },
+        "ign_puntos_de_glaciologia_bj030.thumb.jpg": {
+          "sha256": "3a885b32a03860a6336320d57432a259b29be23b9bea6fdae80a65a97e67e083",
+          "size_bytes": 9861,
+          "href": "ign_puntos_de_glaciologia_bj030/ign_puntos_de_glaciologia_bj030.thumb.jpg",
+          "mtime": 1787672932.2830474
+        }
+      },
+      "changes": [
+        "ign_puntos_de_glaciologia_bj030.pmtiles",
+        "ign_puntos_de_glaciologia_bj030.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_glaciologia_bj030.pmtiles, ign_puntos_de_glaciologia_bj030.thumb.jpg"
+    }
+  ]
+}

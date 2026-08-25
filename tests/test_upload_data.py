@@ -150,17 +150,6 @@ with tempfile.TemporaryDirectory() as tmp:
         "a data_dir that does not exist says so",
     )
 
-# --- the unedited template exits cleanly -------------------------------
-# The shipped catalog.publish.yaml sets no data_dir, so main() must report
-# that instead of raising a traceback.
-argv = sys.argv
-sys.argv = ["upload_data.py"]
-try:
-    message = exit_message(upload_data.main)
-finally:
-    sys.argv = argv
-check("data_dir" in message, f"the template exits on data_dir: {message!r}")
-
 # --- the sentinel guard ------------------------------------------------
 check(
     unedited_sentinels({

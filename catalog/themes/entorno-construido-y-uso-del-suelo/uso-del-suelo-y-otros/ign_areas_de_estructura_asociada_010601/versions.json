@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.552037Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_estructura_asociada_010601.parquet": {
+          "sha256": "e3ae78e794523a809dd64fdf52bb40f127f98f2842578bb944482ff0d246a4c9",
+          "size_bytes": 32473,
+          "href": "ign_areas_de_estructura_asociada_010601/ign_areas_de_estructura_asociada_010601.parquet",
+          "source_mtime": 1787665867.6053066,
+          "mtime": 1787665867.6053066,
+          "feature_count": 80,
+          "schema_fingerprint": "ad08466bbe0cce44"
+        }
+      },
+      "changes": [
+        "ign_areas_de_estructura_asociada_010601.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:54:49.777518Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_estructura_asociada_010601.parquet": {
+          "sha256": "e3ae78e794523a809dd64fdf52bb40f127f98f2842578bb944482ff0d246a4c9",
+          "size_bytes": 32473,
+          "href": "ign_areas_de_estructura_asociada_010601/ign_areas_de_estructura_asociada_010601.parquet",
+          "source_mtime": 1787665867.6053066,
+          "mtime": 1787665867.6053066,
+          "feature_count": 80,
+          "schema_fingerprint": "ad08466bbe0cce44"
+        },
+        "ign_areas_de_estructura_asociada_010601.pmtiles": {
+          "sha256": "cdd8475db101205985c34fe41052c1c2c3c862380039e0aaf1ec2e5a0d62bf00",
+          "size_bytes": 31043,
+          "href": "ign_areas_de_estructura_asociada_010601/ign_areas_de_estructura_asociada_010601.pmtiles",
+          "mtime": 1787673289.6199663
+        },
+        "ign_areas_de_estructura_asociada_010601.thumb.jpg": {
+          "sha256": "3c601045cae3595b9b3694a279aa0b4ea576922badb538f0642821c49ae6ed69",
+          "size_bytes": 7595,
+          "href": "ign_areas_de_estructura_asociada_010601/ign_areas_de_estructura_asociada_010601.thumb.jpg",
+          "mtime": 1787673289.7579646
+        }
+      },
+      "changes": [
+        "ign_areas_de_estructura_asociada_010601.pmtiles",
+        "ign_areas_de_estructura_asociada_010601.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_estructura_asociada_010601.pmtiles, ign_areas_de_estructura_asociada_010601.thumb.jpg"
+    }
+  ]
+}

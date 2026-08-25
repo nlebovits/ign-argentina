@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.054698Z",
+      "breaking": false,
+      "assets": {
+        "ign_linea_de_limite_070114.parquet": {
+          "sha256": "c713f92926986662a735fa9103485027d8a57a1b604e5aa2685dd6379c4a0920",
+          "size_bytes": 4377361,
+          "href": "ign_linea_de_limite_070114/ign_linea_de_limite_070114.parquet",
+          "source_mtime": 1787665478.6530914,
+          "mtime": 1787665478.6530914,
+          "feature_count": 3751,
+          "schema_fingerprint": "5f03efc0430c8565"
+        }
+      },
+      "changes": [
+        "ign_linea_de_limite_070114.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:54:48.443212Z",
+      "breaking": false,
+      "assets": {
+        "ign_linea_de_limite_070114.parquet": {
+          "sha256": "c713f92926986662a735fa9103485027d8a57a1b604e5aa2685dd6379c4a0920",
+          "size_bytes": 4377361,
+          "href": "ign_linea_de_limite_070114/ign_linea_de_limite_070114.parquet",
+          "source_mtime": 1787665478.6530914,
+          "mtime": 1787665478.6530914,
+          "feature_count": 3751,
+          "schema_fingerprint": "5f03efc0430c8565"
+        },
+        "ign_linea_de_limite_070114.pmtiles": {
+          "sha256": "b00e4adb05e801648d9fe967a6afa85b96b1cf861a00bf37a2670865c449daa6",
+          "size_bytes": 2331901,
+          "href": "ign_linea_de_limite_070114/ign_linea_de_limite_070114.pmtiles",
+          "mtime": 1787673287.5899892
+        },
+        "ign_linea_de_limite_070114.thumb.jpg": {
+          "sha256": "cf42edae59446afdd7abdf536a54219411f01e21f2175d4fef0514bac55fe926",
+          "size_bytes": 14801,
+          "href": "ign_linea_de_limite_070114/ign_linea_de_limite_070114.thumb.jpg",
+          "mtime": 1787673288.3249807
+        }
+      },
+      "changes": [
+        "ign_linea_de_limite_070114.pmtiles",
+        "ign_linea_de_limite_070114.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_linea_de_limite_070114.pmtiles, ign_linea_de_limite_070114.thumb.jpg"
+    }
+  ]
+}

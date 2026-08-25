@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.729189Z",
+      "breaking": false,
+      "assets": {
+        "ign_bahra_base_antartica.parquet": {
+          "sha256": "466b44aaa77806d01aca394704f5214325ae6cf4112242241c5f50f06b8c4459",
+          "size_bytes": 8879,
+          "href": "ign_bahra_base_antartica/ign_bahra_base_antartica.parquet",
+          "source_mtime": 1787665086.7098398,
+          "mtime": 1787665086.7098398,
+          "feature_count": 13,
+          "schema_fingerprint": "b7edc69e5db73eda"
+        }
+      },
+      "changes": [
+        "ign_bahra_base_antartica.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:51:40.659936Z",
+      "breaking": false,
+      "assets": {
+        "ign_bahra_base_antartica.parquet": {
+          "sha256": "466b44aaa77806d01aca394704f5214325ae6cf4112242241c5f50f06b8c4459",
+          "size_bytes": 8879,
+          "href": "ign_bahra_base_antartica/ign_bahra_base_antartica.parquet",
+          "source_mtime": 1787665086.7098398,
+          "mtime": 1787665086.7098398,
+          "feature_count": 13,
+          "schema_fingerprint": "b7edc69e5db73eda"
+        },
+        "ign_bahra_base_antartica.pmtiles": {
+          "sha256": "cab8caf5e267670a8a2fffc2061f906ea61690ea6c5895bd1885a8fbe3c31f93",
+          "size_bytes": 2641,
+          "href": "ign_bahra_base_antartica/ign_bahra_base_antartica.pmtiles",
+          "mtime": 1787673099.243127
+        },
+        "ign_bahra_base_antartica.thumb.jpg": {
+          "sha256": "269f48da16195ecc43d0ddabf7d9088ab0841a8dee356579bb464888b48eeb39",
+          "size_bytes": 5349,
+          "href": "ign_bahra_base_antartica/ign_bahra_base_antartica.thumb.jpg",
+          "mtime": 1787673100.6331112
+        }
+      },
+      "changes": [
+        "ign_bahra_base_antartica.pmtiles",
+        "ign_bahra_base_antartica.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_bahra_base_antartica.pmtiles, ign_bahra_base_antartica.thumb.jpg"
+    }
+  ]
+}

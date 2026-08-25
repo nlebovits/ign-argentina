@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.270281Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_transporte_ferroviario_an010.parquet": {
+          "sha256": "e44298eb22a122c47fdc582fa38140f3bb1262b85814cec56abb442e63999a48",
+          "size_bytes": 928501,
+          "href": "ign_lineas_de_transporte_ferroviario_an010/ign_lineas_de_transporte_ferroviario_an010.parquet",
+          "source_mtime": 1787665367.9021595,
+          "mtime": 1787665367.9021595,
+          "feature_count": 1092,
+          "schema_fingerprint": "f307f7235f45b941"
+        }
+      },
+      "changes": [
+        "ign_lineas_de_transporte_ferroviario_an010.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:10.369101Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_transporte_ferroviario_an010.parquet": {
+          "sha256": "e44298eb22a122c47fdc582fa38140f3bb1262b85814cec56abb442e63999a48",
+          "size_bytes": 928501,
+          "href": "ign_lineas_de_transporte_ferroviario_an010/ign_lineas_de_transporte_ferroviario_an010.parquet",
+          "source_mtime": 1787665367.9021595,
+          "mtime": 1787665367.9021595,
+          "feature_count": 1092,
+          "schema_fingerprint": "f307f7235f45b941"
+        },
+        "ign_lineas_de_transporte_ferroviario_an010.pmtiles": {
+          "sha256": "b81a6de893a7f8f0b11e00d60b315be4248728f36a3f156546bc68c302af5731",
+          "size_bytes": 429488,
+          "href": "ign_lineas_de_transporte_ferroviario_an010/ign_lineas_de_transporte_ferroviario_an010.pmtiles",
+          "mtime": 1787672590.0031013
+        },
+        "ign_lineas_de_transporte_ferroviario_an010.thumb.jpg": {
+          "sha256": "ca4f6208fdfa1629a6135ff4a78c60bd3e7148d8a6c4c0331d976212eb04a55b",
+          "size_bytes": 15506,
+          "href": "ign_lineas_de_transporte_ferroviario_an010/ign_lineas_de_transporte_ferroviario_an010.thumb.jpg",
+          "mtime": 1787672590.3280973
+        }
+      },
+      "changes": [
+        "ign_lineas_de_transporte_ferroviario_an010.pmtiles",
+        "ign_lineas_de_transporte_ferroviario_an010.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_lineas_de_transporte_ferroviario_an010.pmtiles, ign_lineas_de_transporte_ferroviario_an010.thumb.jpg"
+    }
+  ]
+}

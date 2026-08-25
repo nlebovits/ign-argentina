@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.455897Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_estructura_asociada_aa051.parquet": {
+          "sha256": "368922e3227b292d69d8ec26da5bce504d200f6dfb05ea61a87cf525a683aaaf",
+          "size_bytes": 16559,
+          "href": "ign_puntos_de_estructura_asociada_aa051/ign_puntos_de_estructura_asociada_aa051.parquet",
+          "source_mtime": 1787665187.2968872,
+          "mtime": 1787665187.2968872,
+          "feature_count": 236,
+          "schema_fingerprint": "4769d711f50413ed"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_estructura_asociada_aa051.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:54:10.135276Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_estructura_asociada_aa051.parquet": {
+          "sha256": "368922e3227b292d69d8ec26da5bce504d200f6dfb05ea61a87cf525a683aaaf",
+          "size_bytes": 16559,
+          "href": "ign_puntos_de_estructura_asociada_aa051/ign_puntos_de_estructura_asociada_aa051.parquet",
+          "source_mtime": 1787665187.2968872,
+          "mtime": 1787665187.2968872,
+          "feature_count": 236,
+          "schema_fingerprint": "4769d711f50413ed"
+        },
+        "ign_puntos_de_estructura_asociada_aa051.pmtiles": {
+          "sha256": "b205a5a137ad6abb1b99bb02f4309fdcc4ed62d71b983ad06964cae50b4bb436",
+          "size_bytes": 13262,
+          "href": "ign_puntos_de_estructura_asociada_aa051/ign_puntos_de_estructura_asociada_aa051.pmtiles",
+          "mtime": 1787673249.995414
+        },
+        "ign_puntos_de_estructura_asociada_aa051.thumb.jpg": {
+          "sha256": "a9889a5173461d2c8961b2a6d70a0ca291a866f5878e857c233f5b20bb0bcd53",
+          "size_bytes": 8916,
+          "href": "ign_puntos_de_estructura_asociada_aa051/ign_puntos_de_estructura_asociada_aa051.thumb.jpg",
+          "mtime": 1787673250.1154127
+        }
+      },
+      "changes": [
+        "ign_puntos_de_estructura_asociada_aa051.pmtiles",
+        "ign_puntos_de_estructura_asociada_aa051.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_estructura_asociada_aa051.pmtiles, ign_puntos_de_estructura_asociada_aa051.thumb.jpg"
+    }
+  ]
+}

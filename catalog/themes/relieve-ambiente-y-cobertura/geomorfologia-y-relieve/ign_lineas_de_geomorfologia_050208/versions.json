@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.170499Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_geomorfologia_050208.parquet": {
+          "sha256": "2cc5cc3e1c579b35cf7404e976adbe5b99277b739cc8b18c6b2864a816eb38bf",
+          "size_bytes": 25015,
+          "href": "ign_lineas_de_geomorfologia_050208/ign_lineas_de_geomorfologia_050208.parquet",
+          "source_mtime": 1787665169.13706,
+          "mtime": 1787665169.13706,
+          "feature_count": 27,
+          "schema_fingerprint": "6a68ba51b7b34bfa"
+        }
+      },
+      "changes": [
+        "ign_lineas_de_geomorfologia_050208.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:17.203104Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_geomorfologia_050208.parquet": {
+          "sha256": "2cc5cc3e1c579b35cf7404e976adbe5b99277b739cc8b18c6b2864a816eb38bf",
+          "size_bytes": 25015,
+          "href": "ign_lineas_de_geomorfologia_050208/ign_lineas_de_geomorfologia_050208.parquet",
+          "source_mtime": 1787665169.13706,
+          "mtime": 1787665169.13706,
+          "feature_count": 27,
+          "schema_fingerprint": "6a68ba51b7b34bfa"
+        },
+        "ign_lineas_de_geomorfologia_050208.pmtiles": {
+          "sha256": "b1ea3dcb3c1179aaca76138268071790c9c148ba4e4e73d4bf4738fb3bd17216",
+          "size_bytes": 39983,
+          "href": "ign_lineas_de_geomorfologia_050208/ign_lineas_de_geomorfologia_050208.pmtiles",
+          "mtime": 1787672596.9000175
+        },
+        "ign_lineas_de_geomorfologia_050208.thumb.jpg": {
+          "sha256": "45ceedf9f3d6569bf60949d7c6e7999095075789dc54549c4ec7a5dc2c031753",
+          "size_bytes": 7761,
+          "href": "ign_lineas_de_geomorfologia_050208/ign_lineas_de_geomorfologia_050208.thumb.jpg",
+          "mtime": 1787672597.1830142
+        }
+      },
+      "changes": [
+        "ign_lineas_de_geomorfologia_050208.pmtiles",
+        "ign_lineas_de_geomorfologia_050208.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_lineas_de_geomorfologia_050208.pmtiles, ign_lineas_de_geomorfologia_050208.thumb.jpg"
+    }
+  ]
+}

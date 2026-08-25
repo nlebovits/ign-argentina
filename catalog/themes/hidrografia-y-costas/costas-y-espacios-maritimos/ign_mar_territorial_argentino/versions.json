@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.328534Z",
+      "breaking": false,
+      "assets": {
+        "ign_mar_territorial_argentino.parquet": {
+          "sha256": "259188b4983ef252747aeb668b5556568c0dae427f608cf92538ec2a0ed48977",
+          "size_bytes": 4670729,
+          "href": "ign_mar_territorial_argentino/ign_mar_territorial_argentino.parquet",
+          "source_mtime": 1787665522.3716683,
+          "mtime": 1787665522.3716683,
+          "feature_count": 1,
+          "schema_fingerprint": "50367b508ed483f6"
+        }
+      },
+      "changes": [
+        "ign_mar_territorial_argentino.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:51:48.375412Z",
+      "breaking": false,
+      "assets": {
+        "ign_mar_territorial_argentino.parquet": {
+          "sha256": "259188b4983ef252747aeb668b5556568c0dae427f608cf92538ec2a0ed48977",
+          "size_bytes": 4670729,
+          "href": "ign_mar_territorial_argentino/ign_mar_territorial_argentino.parquet",
+          "source_mtime": 1787665522.3716683,
+          "mtime": 1787665522.3716683,
+          "feature_count": 1,
+          "schema_fingerprint": "50367b508ed483f6"
+        },
+        "ign_mar_territorial_argentino.pmtiles": {
+          "sha256": "291fecff96c399ba3440714a1274af548b212b90f1e3762f67f6efd09fe50233",
+          "size_bytes": 2427614,
+          "href": "ign_mar_territorial_argentino/ign_mar_territorial_argentino.pmtiles",
+          "mtime": 1787673107.682031
+        },
+        "ign_mar_territorial_argentino.thumb.jpg": {
+          "sha256": "d9600c778eb95087f46ea9bb3f2687428d2782c46f8d8a56359ea2a546c6b243",
+          "size_bytes": 7243,
+          "href": "ign_mar_territorial_argentino/ign_mar_territorial_argentino.thumb.jpg",
+          "mtime": 1787673108.2460244
+        }
+      },
+      "changes": [
+        "ign_mar_territorial_argentino.pmtiles",
+        "ign_mar_territorial_argentino.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_mar_territorial_argentino.pmtiles, ign_mar_territorial_argentino.thumb.jpg"
+    }
+  ]
+}

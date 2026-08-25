@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.447985Z",
+      "breaking": false,
+      "assets": {
+        "ign_area_vuelos_vant_sig.parquet": {
+          "sha256": "422d5a4977de1c65969d3de2731186b511bed28b2cca42301a13a6f737a632c6",
+          "size_bytes": 124668,
+          "href": "ign_area_vuelos_vant_sig/ign_area_vuelos_vant_sig.parquet",
+          "source_mtime": 1787665884.6861396,
+          "mtime": 1787665884.6861396,
+          "feature_count": 120,
+          "schema_fingerprint": "c31b3e5b690381fe"
+        }
+      },
+      "changes": [
+        "ign_area_vuelos_vant_sig.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:14.044175Z",
+      "breaking": false,
+      "assets": {
+        "ign_area_vuelos_vant_sig.parquet": {
+          "sha256": "422d5a4977de1c65969d3de2731186b511bed28b2cca42301a13a6f737a632c6",
+          "size_bytes": 124668,
+          "href": "ign_area_vuelos_vant_sig/ign_area_vuelos_vant_sig.parquet",
+          "source_mtime": 1787665884.6861396,
+          "mtime": 1787665884.6861396,
+          "feature_count": 120,
+          "schema_fingerprint": "c31b3e5b690381fe"
+        },
+        "ign_area_vuelos_vant_sig.pmtiles": {
+          "sha256": "8a69fa85c983aa8d529dad1bf892243d9e3e534456f7b6add2ccf04c0f762822",
+          "size_bytes": 283359,
+          "href": "ign_area_vuelos_vant_sig/ign_area_vuelos_vant_sig.pmtiles",
+          "mtime": 1787672593.8500545
+        },
+        "ign_area_vuelos_vant_sig.thumb.jpg": {
+          "sha256": "b0dfa158055b471bd0c511294f8c4b1bb93039761b02782e3d906fc9c9fd31f8",
+          "size_bytes": 6819,
+          "href": "ign_area_vuelos_vant_sig/ign_area_vuelos_vant_sig.thumb.jpg",
+          "mtime": 1787672594.0220525
+        }
+      },
+      "changes": [
+        "ign_area_vuelos_vant_sig.pmtiles",
+        "ign_area_vuelos_vant_sig.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_area_vuelos_vant_sig.pmtiles, ign_area_vuelos_vant_sig.thumb.jpg"
+    }
+  ]
+}

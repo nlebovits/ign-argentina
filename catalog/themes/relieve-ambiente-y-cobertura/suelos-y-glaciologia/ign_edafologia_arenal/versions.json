@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.846411Z",
+      "breaking": false,
+      "assets": {
+        "ign_edafologia_arenal.parquet": {
+          "sha256": "d405d13019976b445ad5490ef194696f9504e16fd91dca65e42a95729fa4f0cd",
+          "size_bytes": 8746694,
+          "href": "ign_edafologia_arenal/ign_edafologia_arenal.parquet",
+          "source_mtime": 1787665079.5379074,
+          "mtime": 1787665079.5379074,
+          "feature_count": 3323,
+          "schema_fingerprint": "3bea8beec39459da"
+        }
+      },
+      "changes": [
+        "ign_edafologia_arenal.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:46:29.293141Z",
+      "breaking": false,
+      "assets": {
+        "ign_edafologia_arenal.parquet": {
+          "sha256": "d405d13019976b445ad5490ef194696f9504e16fd91dca65e42a95729fa4f0cd",
+          "size_bytes": 8746694,
+          "href": "ign_edafologia_arenal/ign_edafologia_arenal.parquet",
+          "source_mtime": 1787665079.5379074,
+          "mtime": 1787665079.5379074,
+          "feature_count": 3323,
+          "schema_fingerprint": "3bea8beec39459da"
+        },
+        "ign_edafologia_arenal.pmtiles": {
+          "sha256": "7bd335e880b9a363956211a435121b063bc316510578d49aa7f3b7f8c14bd608",
+          "size_bytes": 3510132,
+          "href": "ign_edafologia_arenal/ign_edafologia_arenal.pmtiles",
+          "mtime": 1787672787.6177375
+        },
+        "ign_edafologia_arenal.thumb.jpg": {
+          "sha256": "fc4964d31f2a37507c225317f2258707bced91d2c06c1b65c9fe2899b20db516",
+          "size_bytes": 12450,
+          "href": "ign_edafologia_arenal/ign_edafologia_arenal.thumb.jpg",
+          "mtime": 1787672789.0407207
+        }
+      },
+      "changes": [
+        "ign_edafologia_arenal.pmtiles",
+        "ign_edafologia_arenal.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_edafologia_arenal.pmtiles, ign_edafologia_arenal.thumb.jpg"
+    }
+  ]
+}

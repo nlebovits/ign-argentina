@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.793690Z",
+      "breaking": false,
+      "assets": {
+        "ign_cultura_y_religion_al021.parquet": {
+          "sha256": "4551d5afb7ad215004f532468e17f4bf67d9cf2b4712db5e936c0e1c01cfbf74",
+          "size_bytes": 264476,
+          "href": "ign_cultura_y_religion_al021/ign_cultura_y_religion_al021.parquet",
+          "source_mtime": 1787665299.709814,
+          "mtime": 1787665299.709814,
+          "feature_count": 3723,
+          "schema_fingerprint": "82e6ac09bcb06b23"
+        }
+      },
+      "changes": [
+        "ign_cultura_y_religion_al021.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:47:24.520369Z",
+      "breaking": false,
+      "assets": {
+        "ign_cultura_y_religion_al021.parquet": {
+          "sha256": "4551d5afb7ad215004f532468e17f4bf67d9cf2b4712db5e936c0e1c01cfbf74",
+          "size_bytes": 264476,
+          "href": "ign_cultura_y_religion_al021/ign_cultura_y_religion_al021.parquet",
+          "source_mtime": 1787665299.709814,
+          "mtime": 1787665299.709814,
+          "feature_count": 3723,
+          "schema_fingerprint": "82e6ac09bcb06b23"
+        },
+        "ign_cultura_y_religion_al021.pmtiles": {
+          "sha256": "d7be2072ef10a0210b89902d09e5c6a765d58b4182bac6c9bd0d848bc2785d19",
+          "size_bytes": 334872,
+          "href": "ign_cultura_y_religion_al021/ign_cultura_y_religion_al021.pmtiles",
+          "mtime": 1787672844.286072
+        },
+        "ign_cultura_y_religion_al021.thumb.jpg": {
+          "sha256": "56d4d46ee4890882b236ef21078d03b182f39b583e9e991d898e0e2c8792fe52",
+          "size_bytes": 14306,
+          "href": "ign_cultura_y_religion_al021/ign_cultura_y_religion_al021.thumb.jpg",
+          "mtime": 1787672844.5010695
+        }
+      },
+      "changes": [
+        "ign_cultura_y_religion_al021.pmtiles",
+        "ign_cultura_y_religion_al021.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_cultura_y_religion_al021.pmtiles, ign_cultura_y_religion_al021.thumb.jpg"
+    }
+  ]
+}

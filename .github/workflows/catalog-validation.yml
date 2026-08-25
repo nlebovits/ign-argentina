@@ -1,0 +1,24 @@
+name: Validate catalog
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install validators
+        run: pip install "rashid>=0.1.7,<0.2" "stac-check>=1.14,<2"
+      - name: Validate metadata and publish boundaries
+        env:
+          CI_LIGHT: "1"
+        run: python tests/run_all.py

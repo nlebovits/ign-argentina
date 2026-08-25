@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.355915Z",
+      "breaking": false,
+      "assets": {
+        "ign_nivelacion_precision.parquet": {
+          "sha256": "06be111a60398f2d409848d40432088ce2bdb1511a385be42b48d0b3c90f73f6",
+          "size_bytes": 634693,
+          "href": "ign_nivelacion_precision/ign_nivelacion_precision.parquet",
+          "source_mtime": 1787665741.208541,
+          "mtime": 1787665741.208541,
+          "feature_count": 8669,
+          "schema_fingerprint": "73f71dbf90d74eac"
+        }
+      },
+      "changes": [
+        "ign_nivelacion_precision.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:02.555083Z",
+      "breaking": false,
+      "assets": {
+        "ign_nivelacion_precision.parquet": {
+          "sha256": "06be111a60398f2d409848d40432088ce2bdb1511a385be42b48d0b3c90f73f6",
+          "size_bytes": 634693,
+          "href": "ign_nivelacion_precision/ign_nivelacion_precision.parquet",
+          "source_mtime": 1787665741.208541,
+          "mtime": 1787665741.208541,
+          "feature_count": 8669,
+          "schema_fingerprint": "73f71dbf90d74eac"
+        },
+        "ign_nivelacion_precision.pmtiles": {
+          "sha256": "5bf7db35a21b3de0accf093f1691b4b4489efca045247f602fbbac125cb50932",
+          "size_bytes": 504440,
+          "href": "ign_nivelacion_precision/ign_nivelacion_precision.pmtiles",
+          "mtime": 1787672582.209196
+        },
+        "ign_nivelacion_precision.thumb.jpg": {
+          "sha256": "da7c040cf1e7b3d6303fdb9ef3863de81d14cf5b9d87f172276ac35c2ca907b7",
+          "size_bytes": 22157,
+          "href": "ign_nivelacion_precision/ign_nivelacion_precision.thumb.jpg",
+          "mtime": 1787672582.5281923
+        }
+      },
+      "changes": [
+        "ign_nivelacion_precision.pmtiles",
+        "ign_nivelacion_precision.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_nivelacion_precision.pmtiles, ign_nivelacion_precision.thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.439162Z",
+      "breaking": false,
+      "assets": {
+        "ign_area_vuelos_dsr_sig.parquet": {
+          "sha256": "8ba982f89de58e7ab75d6e2f23ee6dcdfc609fe5915f521a70ef5e8c186174b3",
+          "size_bytes": 27773,
+          "href": "ign_area_vuelos_dsr_sig/ign_area_vuelos_dsr_sig.parquet",
+          "source_mtime": 1787665879.52519,
+          "mtime": 1787665879.52519,
+          "feature_count": 99,
+          "schema_fingerprint": "392faddf014d34ab"
+        }
+      },
+      "changes": [
+        "ign_area_vuelos_dsr_sig.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:44:25.773590Z",
+      "breaking": false,
+      "assets": {
+        "ign_area_vuelos_dsr_sig.parquet": {
+          "sha256": "8ba982f89de58e7ab75d6e2f23ee6dcdfc609fe5915f521a70ef5e8c186174b3",
+          "size_bytes": 27773,
+          "href": "ign_area_vuelos_dsr_sig/ign_area_vuelos_dsr_sig.parquet",
+          "source_mtime": 1787665879.52519,
+          "mtime": 1787665879.52519,
+          "feature_count": 99,
+          "schema_fingerprint": "392faddf014d34ab"
+        },
+        "ign_area_vuelos_dsr_sig.pmtiles": {
+          "sha256": "a43958583c67479ce75935dd0a3d642e22a1a59ae4dfb76b3323b51c013ba2d2",
+          "size_bytes": 25569,
+          "href": "ign_area_vuelos_dsr_sig/ign_area_vuelos_dsr_sig.pmtiles",
+          "mtime": 1787672665.4911895
+        },
+        "ign_area_vuelos_dsr_sig.thumb.jpg": {
+          "sha256": "2eb916cab3802304154c979e50475b554db13d8c36aed3dff4aa5cc4f7366a72",
+          "size_bytes": 10338,
+          "href": "ign_area_vuelos_dsr_sig/ign_area_vuelos_dsr_sig.thumb.jpg",
+          "mtime": 1787672665.7451866
+        }
+      },
+      "changes": [
+        "ign_area_vuelos_dsr_sig.pmtiles",
+        "ign_area_vuelos_dsr_sig.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_area_vuelos_dsr_sig.pmtiles, ign_area_vuelos_dsr_sig.thumb.jpg"
+    }
+  ]
+}

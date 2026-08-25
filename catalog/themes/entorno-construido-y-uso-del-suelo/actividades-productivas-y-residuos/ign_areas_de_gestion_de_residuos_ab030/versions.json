@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.622367Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_gestion_de_residuos_ab030.parquet": {
+          "sha256": "59edb7814fac01896d751b5af158ca0f3390c6e100c41addff59ba43dff69dfb",
+          "size_bytes": 22229,
+          "href": "ign_areas_de_gestion_de_residuos_ab030/ign_areas_de_gestion_de_residuos_ab030.parquet",
+          "source_mtime": 1787665637.6235497,
+          "mtime": 1787665637.6235497,
+          "feature_count": 124,
+          "schema_fingerprint": "61fe9d98e66e642c"
+        }
+      },
+      "changes": [
+        "ign_areas_de_gestion_de_residuos_ab030.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:56:43.906908Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_gestion_de_residuos_ab030.parquet": {
+          "sha256": "59edb7814fac01896d751b5af158ca0f3390c6e100c41addff59ba43dff69dfb",
+          "size_bytes": 22229,
+          "href": "ign_areas_de_gestion_de_residuos_ab030/ign_areas_de_gestion_de_residuos_ab030.parquet",
+          "source_mtime": 1787665637.6235497,
+          "mtime": 1787665637.6235497,
+          "feature_count": 124,
+          "schema_fingerprint": "61fe9d98e66e642c"
+        },
+        "ign_areas_de_gestion_de_residuos_ab030.pmtiles": {
+          "sha256": "a809639ecf020d89230ebb2892c4c43f6617d157ea49457dcc48c9e12dd4e7fd",
+          "size_bytes": 70412,
+          "href": "ign_areas_de_gestion_de_residuos_ab030/ign_areas_de_gestion_de_residuos_ab030.pmtiles",
+          "mtime": 1787673403.6386826
+        },
+        "ign_areas_de_gestion_de_residuos_ab030.thumb.jpg": {
+          "sha256": "68c8ac0d74a75fc1a154dc210233996e33614390c131eedc9a0b0c5ca164dc55",
+          "size_bytes": 8144,
+          "href": "ign_areas_de_gestion_de_residuos_ab030/ign_areas_de_gestion_de_residuos_ab030.thumb.jpg",
+          "mtime": 1787673403.87768
+        }
+      },
+      "changes": [
+        "ign_areas_de_gestion_de_residuos_ab030.pmtiles",
+        "ign_areas_de_gestion_de_residuos_ab030.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_gestion_de_residuos_ab030.pmtiles, ign_areas_de_gestion_de_residuos_ab030.thumb.jpg"
+    }
+  ]
+}

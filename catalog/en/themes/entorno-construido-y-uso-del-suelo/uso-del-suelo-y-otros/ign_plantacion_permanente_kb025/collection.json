@@ -1,0 +1,209 @@
+{
+  "type": "Collection",
+  "id": "ign_plantacion_permanente_kb025",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Plantation Permanent KB025” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Land use and other features"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/entorno-construido-y-uso-del-suelo/uso-del-suelo-y-otros/ign_plantacion_permanente_kb025/ign_plantacion_permanente_kb025.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_plantacion_permanente_kb025"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../../themes/entorno-construido-y-uso-del-suelo/uso-del-suelo-y-otros/ign_plantacion_permanente_kb025/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Polygon",
+  "geoparquet:feature_count": 2031,
+  "table:row_count": 2031,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Plantation Permanent KB025",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -71.62467194,
+          -54.31655502,
+          -53.85551071,
+          -22.09091377
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_plantacion_permanente_kb025": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/entorno-construido-y-uso-del-suelo/uso-del-suelo-y-otros/ign_plantacion_permanente_kb025/ign_plantacion_permanente_kb025.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 1296352,
+      "file:checksum": "122065215db1be19ae93cb6081f9f556b1b3e69531688d765924a272976a663f816b",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_plantacion_permanente_kb025-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/entorno-construido-y-uso-del-suelo/uso-del-suelo-y-otros/ign_plantacion_permanente_kb025/ign_plantacion_permanente_kb025.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_plantacion_permanente_kb025 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 735885,
+      "file:checksum": "1220949a863a89f0ccc1df5d397d947bf97ab8c8b0cdac1c27c1d224a4a521c279f0"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/entorno-construido-y-uso-del-suelo/uso-del-suelo-y-otros/ign_plantacion_permanente_kb025/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "polygon_ign",
+      "file:size": 499,
+      "file:checksum": "1220eab58f22935ed9075902c245f699937b46a524dbb4bb158dcd420ade6af7605a"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/entorno-construido-y-uso-del-suelo/uso-del-suelo-y-otros/ign_plantacion_permanente_kb025/ign_plantacion_permanente_kb025.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 46847,
+      "file:checksum": "12205d147bde3bab58fc335c1f139ac6103dc1eea2030f98fa78bd90c6afffd317fa"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.180093Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_geomorfologia_barranca.parquet": {
+          "sha256": "29d9fa7e9dc27ceb5380a54f0ae7d85b5a3cabf99801f9d4d1c8afd0913340f2",
+          "size_bytes": 600918,
+          "href": "ign_lineas_de_geomorfologia_barranca/ign_lineas_de_geomorfologia_barranca.parquet",
+          "source_mtime": 1787665063.2940605,
+          "mtime": 1787665063.2940605,
+          "feature_count": 793,
+          "schema_fingerprint": "c45a94f1e326840a"
+        }
+      },
+      "changes": [
+        "ign_lineas_de_geomorfologia_barranca.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:43:13.262679Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_geomorfologia_barranca.parquet": {
+          "sha256": "29d9fa7e9dc27ceb5380a54f0ae7d85b5a3cabf99801f9d4d1c8afd0913340f2",
+          "size_bytes": 600918,
+          "href": "ign_lineas_de_geomorfologia_barranca/ign_lineas_de_geomorfologia_barranca.parquet",
+          "source_mtime": 1787665063.2940605,
+          "mtime": 1787665063.2940605,
+          "feature_count": 793,
+          "schema_fingerprint": "c45a94f1e326840a"
+        },
+        "ign_lineas_de_geomorfologia_barranca.pmtiles": {
+          "sha256": "48bff5e3b0a47af48ed3485a864646260db0316488e5f73f182676b20e404b52",
+          "size_bytes": 339099,
+          "href": "ign_lineas_de_geomorfologia_barranca/ign_lineas_de_geomorfologia_barranca.pmtiles",
+          "mtime": 1787672592.8880663
+        },
+        "ign_lineas_de_geomorfologia_barranca.thumb.jpg": {
+          "sha256": "4a9e777de29806d45902f4ea611a19de13d208e76b456ae7880e19758379d7a7",
+          "size_bytes": 8146,
+          "href": "ign_lineas_de_geomorfologia_barranca/ign_lineas_de_geomorfologia_barranca.thumb.jpg",
+          "mtime": 1787672593.233062
+        }
+      },
+      "changes": [
+        "ign_lineas_de_geomorfologia_barranca.pmtiles",
+        "ign_lineas_de_geomorfologia_barranca.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_lineas_de_geomorfologia_barranca.pmtiles, ign_lineas_de_geomorfologia_barranca.thumb.jpg"
+    }
+  ]
+}

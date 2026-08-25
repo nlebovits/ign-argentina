@@ -1,0 +1,192 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "id": "geomorfologia-y-relieve",
+  "title": "Geomorphology and terrain",
+  "description": "Subcatalog of geomorphology and terrain within “Terrain, environment, and land cover”.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Terrain, environment, and land cover"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/relieve-ambiente-y-cobertura/geomorfologia-y-relieve/catalog.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_area_de_montana/collection.json",
+      "type": "application/json",
+      "title": "Area of Mountain"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_geomorfologia_050202/collection.json",
+      "type": "application/json",
+      "title": "Areas of Geomorphology 050202"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_areas_de_geomorfologia_db560/collection.json",
+      "type": "application/json",
+      "title": "Areas of Geomorphology DB560"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_geomorfologia_050204/collection.json",
+      "type": "application/json",
+      "title": "Lines of Geomorphology 050204"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_geomorfologia_050205/collection.json",
+      "type": "application/json",
+      "title": "Lines of Geomorphology 050205"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_geomorfologia_050206/collection.json",
+      "type": "application/json",
+      "title": "Lines of Geomorphology 050206"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_geomorfologia_050207/collection.json",
+      "type": "application/json",
+      "title": "Lines of Geomorphology 050207"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_geomorfologia_050208/collection.json",
+      "type": "application/json",
+      "title": "Lines of Geomorphology 050208"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_geomorfologia_barranca/collection.json",
+      "type": "application/json",
+      "title": "Lines of Geomorphology Ravine"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_geomorfologia_ca010/collection.json",
+      "type": "application/json",
+      "title": "Lines of Geomorphology CA010"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_geomorfologia_ca020/collection.json",
+      "type": "application/json",
+      "title": "Lines of Geomorphology CA020"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_geomorfologia_ca025/collection.json",
+      "type": "application/json",
+      "title": "Lines of Geomorphology CA025"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_geomorfologia_db001/collection.json",
+      "type": "application/json",
+      "title": "Lines of Geomorphology DB001"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_lineas_de_geomorfologia_db200/collection.json",
+      "type": "application/json",
+      "title": "Lines of Geomorphology DB200"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_geomorfologia_050203/collection.json",
+      "type": "application/json",
+      "title": "Points of Geomorphology 050203"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_geomorfologia_ca030/collection.json",
+      "type": "application/json",
+      "title": "Points of Geomorphology CA030"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_geomorfologia_db120/collection.json",
+      "type": "application/json",
+      "title": "Points of Geomorphology DB120"
+    },
+    {
+      "rel": "child",
+      "href": "./ign_puntos_de_geomorfologia_na100/collection.json",
+      "type": "application/json",
+      "title": "Points of Geomorphology NA100"
+    }
+  ],
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

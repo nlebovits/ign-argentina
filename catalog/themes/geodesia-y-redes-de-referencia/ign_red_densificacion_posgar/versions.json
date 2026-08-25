@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.700563Z",
+      "breaking": false,
+      "assets": {
+        "ign_red_densificacion_posgar.parquet": {
+          "sha256": "d4539538b6215a30a5371bc7c521f72221c1c2e8f28a4d95755c578542fa819d",
+          "size_bytes": 202349,
+          "href": "ign_red_densificacion_posgar/ign_red_densificacion_posgar.parquet",
+          "source_mtime": 1787665745.105503,
+          "mtime": 1787665745.105503,
+          "feature_count": 2637,
+          "schema_fingerprint": "a450bbc726d1a7f5"
+        }
+      },
+      "changes": [
+        "ign_red_densificacion_posgar.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:46:30.961418Z",
+      "breaking": false,
+      "assets": {
+        "ign_red_densificacion_posgar.parquet": {
+          "sha256": "d4539538b6215a30a5371bc7c521f72221c1c2e8f28a4d95755c578542fa819d",
+          "size_bytes": 202349,
+          "href": "ign_red_densificacion_posgar/ign_red_densificacion_posgar.parquet",
+          "source_mtime": 1787665745.105503,
+          "mtime": 1787665745.105503,
+          "feature_count": 2637,
+          "schema_fingerprint": "a450bbc726d1a7f5"
+        },
+        "ign_red_densificacion_posgar.pmtiles": {
+          "sha256": "67bfccd2be134324afb0e686f78bf96bfe44d135ab7eb57a609528fba46ecc0d",
+          "size_bytes": 197008,
+          "href": "ign_red_densificacion_posgar/ign_red_densificacion_posgar.pmtiles",
+          "mtime": 1787672790.6887014
+        },
+        "ign_red_densificacion_posgar.thumb.jpg": {
+          "sha256": "bf291c146ccfc46239fda6d1e80548021033eb861e666ec8c53caacf62b497e3",
+          "size_bytes": 16746,
+          "href": "ign_red_densificacion_posgar/ign_red_densificacion_posgar.thumb.jpg",
+          "mtime": 1787672790.9356985
+        }
+      },
+      "changes": [
+        "ign_red_densificacion_posgar.pmtiles",
+        "ign_red_densificacion_posgar.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_red_densificacion_posgar.pmtiles, ign_red_densificacion_posgar.thumb.jpg"
+    }
+  ]
+}

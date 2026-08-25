@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.837668Z",
+      "breaking": false,
+      "assets": {
+        "ign_edafologia_salina.parquet": {
+          "sha256": "5e99be06b1c231521a386d73dd9a04e21d2656edf44168632540a790c5016ddd",
+          "size_bytes": 1044189,
+          "href": "ign_edafologia_salina/ign_edafologia_salina.parquet",
+          "source_mtime": 1787665810.98186,
+          "mtime": 1787665810.98186,
+          "feature_count": 429,
+          "schema_fingerprint": "fd56e7602f24ead7"
+        }
+      },
+      "changes": [
+        "ign_edafologia_salina.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:53:36.462616Z",
+      "breaking": false,
+      "assets": {
+        "ign_edafologia_salina.parquet": {
+          "sha256": "5e99be06b1c231521a386d73dd9a04e21d2656edf44168632540a790c5016ddd",
+          "size_bytes": 1044189,
+          "href": "ign_edafologia_salina/ign_edafologia_salina.parquet",
+          "source_mtime": 1787665810.98186,
+          "mtime": 1787665810.98186,
+          "feature_count": 429,
+          "schema_fingerprint": "fd56e7602f24ead7"
+        },
+        "ign_edafologia_salina.pmtiles": {
+          "sha256": "c1153d50d7d2bd02e40019f68aee5079aab531c2919bfb68ce7f44db0a28125d",
+          "size_bytes": 544809,
+          "href": "ign_edafologia_salina/ign_edafologia_salina.pmtiles",
+          "mtime": 1787673216.1807969
+        },
+        "ign_edafologia_salina.thumb.jpg": {
+          "sha256": "4ee2c5bc77759809e4bdb7b5a7b1501bf382ccc17531d670825928b0097b0e82",
+          "size_bytes": 7912,
+          "href": "ign_edafologia_salina/ign_edafologia_salina.thumb.jpg",
+          "mtime": 1787673216.4217942
+        }
+      },
+      "changes": [
+        "ign_edafologia_salina.pmtiles",
+        "ign_edafologia_salina.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_edafologia_salina.pmtiles, ign_edafologia_salina.thumb.jpg"
+    }
+  ]
+}

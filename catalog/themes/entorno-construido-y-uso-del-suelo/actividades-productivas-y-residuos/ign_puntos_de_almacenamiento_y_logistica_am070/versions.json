@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:50.512450Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_almacenamiento_y_logistica_am070.parquet": {
+          "sha256": "de1b977bb7eae6f9dd97651659ad7d8dc74e8d0ecba3edf8d196c301ccca40d0",
+          "size_bytes": 62412,
+          "href": "ign_puntos_de_almacenamiento_y_logistica_am070/ign_puntos_de_almacenamiento_y_logistica_am070.parquet",
+          "source_mtime": 1787665833.1756432,
+          "mtime": 1787665833.1756432,
+          "feature_count": 1242,
+          "schema_fingerprint": "29e25c3328b6ec90"
+        }
+      },
+      "changes": [
+        "ign_puntos_de_almacenamiento_y_logistica_am070.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:51:41.375262Z",
+      "breaking": false,
+      "assets": {
+        "ign_puntos_de_almacenamiento_y_logistica_am070.parquet": {
+          "sha256": "de1b977bb7eae6f9dd97651659ad7d8dc74e8d0ecba3edf8d196c301ccca40d0",
+          "size_bytes": 62412,
+          "href": "ign_puntos_de_almacenamiento_y_logistica_am070/ign_puntos_de_almacenamiento_y_logistica_am070.parquet",
+          "source_mtime": 1787665833.1756432,
+          "mtime": 1787665833.1756432,
+          "feature_count": 1242,
+          "schema_fingerprint": "29e25c3328b6ec90"
+        },
+        "ign_puntos_de_almacenamiento_y_logistica_am070.pmtiles": {
+          "sha256": "0b8475ee53a32b11d94daa4772e5a8343cdaa4b85991a0478608259597d92a88",
+          "size_bytes": 63278,
+          "href": "ign_puntos_de_almacenamiento_y_logistica_am070/ign_puntos_de_almacenamiento_y_logistica_am070.pmtiles",
+          "mtime": 1787673101.194105
+        },
+        "ign_puntos_de_almacenamiento_y_logistica_am070.thumb.jpg": {
+          "sha256": "fa3545146a7d2e8ce6a73dc812cf8314a0488466c2c02de339d9a7f4f158278d",
+          "size_bytes": 8585,
+          "href": "ign_puntos_de_almacenamiento_y_logistica_am070/ign_puntos_de_almacenamiento_y_logistica_am070.thumb.jpg",
+          "mtime": 1787673101.352103
+        }
+      },
+      "changes": [
+        "ign_puntos_de_almacenamiento_y_logistica_am070.pmtiles",
+        "ign_puntos_de_almacenamiento_y_logistica_am070.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_puntos_de_almacenamiento_y_logistica_am070.pmtiles, ign_puntos_de_almacenamiento_y_logistica_am070.thumb.jpg"
+    }
+  ]
+}

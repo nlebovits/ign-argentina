@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.931109Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_aguas_continentales_intermitentes.parquet": {
+          "sha256": "595a408d0d315e8a4cddba4b4ea860de9c1c1c1ed9260148541e782dde57808b",
+          "size_bytes": 142537362,
+          "href": "ign_lineas_de_aguas_continentales_intermitentes/ign_lineas_de_aguas_continentales_intermitentes.parquet",
+          "source_mtime": 1787671996.3234975,
+          "mtime": 1787671996.3234975,
+          "feature_count": 271755,
+          "schema_fingerprint": "7eb6c6aca672bee3"
+        }
+      },
+      "changes": [
+        "ign_lineas_de_aguas_continentales_intermitentes.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:48:46.065650Z",
+      "breaking": false,
+      "assets": {
+        "ign_lineas_de_aguas_continentales_intermitentes.parquet": {
+          "sha256": "595a408d0d315e8a4cddba4b4ea860de9c1c1c1ed9260148541e782dde57808b",
+          "size_bytes": 142537362,
+          "href": "ign_lineas_de_aguas_continentales_intermitentes/ign_lineas_de_aguas_continentales_intermitentes.parquet",
+          "source_mtime": 1787671996.3234975,
+          "mtime": 1787671996.3234975,
+          "feature_count": 271755,
+          "schema_fingerprint": "7eb6c6aca672bee3"
+        },
+        "ign_lineas_de_aguas_continentales_intermitentes.pmtiles": {
+          "sha256": "9a2069ab1cf9a7986c27d248fef050ec934f18aa43fa715cd74d4ee6b5534d60",
+          "size_bytes": 67333842,
+          "href": "ign_lineas_de_aguas_continentales_intermitentes/ign_lineas_de_aguas_continentales_intermitentes.pmtiles",
+          "mtime": 1787672910.690298
+        },
+        "ign_lineas_de_aguas_continentales_intermitentes.thumb.jpg": {
+          "sha256": "f37447631a1b83ca0eaeee4c3602bcc790c99d5865bb4c63292154036a4909fc",
+          "size_bytes": 19845,
+          "href": "ign_lineas_de_aguas_continentales_intermitentes/ign_lineas_de_aguas_continentales_intermitentes.thumb.jpg",
+          "mtime": 1787672923.6721473
+        }
+      },
+      "changes": [
+        "ign_lineas_de_aguas_continentales_intermitentes.pmtiles",
+        "ign_lineas_de_aguas_continentales_intermitentes.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_lineas_de_aguas_continentales_intermitentes.pmtiles, ign_lineas_de_aguas_continentales_intermitentes.thumb.jpg"
+    }
+  ]
+}

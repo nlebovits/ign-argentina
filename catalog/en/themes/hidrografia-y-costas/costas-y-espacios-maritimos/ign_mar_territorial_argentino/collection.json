@@ -1,0 +1,204 @@
+{
+  "type": "Collection",
+  "id": "ign_mar_territorial_argentino",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Sea Territorial Argentino” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Coasts and maritime areas"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/costas-y-espacios-maritimos/ign_mar_territorial_argentino/ign_mar_territorial_argentino.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_mar_territorial_argentino"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../../themes/hidrografia-y-costas/costas-y-espacios-maritimos/ign_mar_territorial_argentino/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "MultiPolygon",
+  "geoparquet:feature_count": 1,
+  "table:row_count": 1,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Sea Territorial Argentino",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -69.1480992,
+          -59.6550801,
+          -25.9043038,
+          -35.63306234
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_mar_territorial_argentino": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/costas-y-espacios-maritimos/ign_mar_territorial_argentino/ign_mar_territorial_argentino.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 4670729,
+      "file:checksum": "1220259188b4983ef252747aeb668b5556568c0dae427f608cf92538ec2a0ed48977",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_mar_territorial_argentino-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/costas-y-espacios-maritimos/ign_mar_territorial_argentino/ign_mar_territorial_argentino.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_mar_territorial_argentino (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 2427614,
+      "file:checksum": "1220291fecff96c399ba3440714a1274af548b212b90f1e3762f67f6efd09fe50233"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/costas-y-espacios-maritimos/ign_mar_territorial_argentino/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "polygon_ign",
+      "file:size": 496,
+      "file:checksum": "1220f5223c970b61b9c2a2017fc239cd1dc06e68876063c1442fb614c54d233ca1a0"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/hidrografia-y-costas/costas-y-espacios-maritimos/ign_mar_territorial_argentino/ign_mar_territorial_argentino.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 20606,
+      "file:checksum": "12205dcb762987461e79b74589b95cf31e874f61e0a11e203794394a6468c95ef533"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}

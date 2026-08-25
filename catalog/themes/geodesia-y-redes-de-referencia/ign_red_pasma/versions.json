@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.711749Z",
+      "breaking": false,
+      "assets": {
+        "ign_red_pasma.parquet": {
+          "sha256": "47e62b881b7948ca11ec1efd1b862ae3960837588f299fc33c608c248acf3c96",
+          "size_bytes": 131053,
+          "href": "ign_red_pasma/ign_red_pasma.parquet",
+          "source_mtime": 1787665748.903466,
+          "mtime": 1787665748.903466,
+          "feature_count": 1676,
+          "schema_fingerprint": "a450bbc726d1a7f5"
+        }
+      },
+      "changes": [
+        "ign_red_pasma.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:48:49.155583Z",
+      "breaking": false,
+      "assets": {
+        "ign_red_pasma.parquet": {
+          "sha256": "47e62b881b7948ca11ec1efd1b862ae3960837588f299fc33c608c248acf3c96",
+          "size_bytes": 131053,
+          "href": "ign_red_pasma/ign_red_pasma.parquet",
+          "source_mtime": 1787665748.903466,
+          "mtime": 1787665748.903466,
+          "feature_count": 1676,
+          "schema_fingerprint": "a450bbc726d1a7f5"
+        },
+        "ign_red_pasma.pmtiles": {
+          "sha256": "c34675aa0922118bee09ad0fbadb3b08fe913b3935cca202d3d37ba51e406d5a",
+          "size_bytes": 118313,
+          "href": "ign_red_pasma/ign_red_pasma.pmtiles",
+          "mtime": 1787672928.8400874
+        },
+        "ign_red_pasma.thumb.jpg": {
+          "sha256": "f5b3b47b322a93c29b8739d137b00d0a70ce069d94d67db304138e8406a282d9",
+          "size_bytes": 19472,
+          "href": "ign_red_pasma/ign_red_pasma.thumb.jpg",
+          "mtime": 1787672929.1250842
+        }
+      },
+      "changes": [
+        "ign_red_pasma.pmtiles",
+        "ign_red_pasma.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_red_pasma.pmtiles, ign_red_pasma.thumb.jpg"
+    }
+  ]
+}

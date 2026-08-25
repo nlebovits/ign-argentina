@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.509757Z",
+      "breaking": false,
+      "assets": {
+        "ign_area_protegida.parquet": {
+          "sha256": "caf1fab1c0d93cf0799742068e6b08d2983fa2cf65a821f80f4f96888f820a84",
+          "size_bytes": 5793556,
+          "href": "ign_area_protegida/ign_area_protegida.parquet",
+          "source_mtime": 1787665900.6479833,
+          "mtime": 1787665900.6479833,
+          "feature_count": 506,
+          "schema_fingerprint": "24876069625217df"
+        }
+      },
+      "changes": [
+        "ign_area_protegida.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:48:56.611403Z",
+      "breaking": false,
+      "assets": {
+        "ign_area_protegida.parquet": {
+          "sha256": "caf1fab1c0d93cf0799742068e6b08d2983fa2cf65a821f80f4f96888f820a84",
+          "size_bytes": 5793556,
+          "href": "ign_area_protegida/ign_area_protegida.parquet",
+          "source_mtime": 1787665900.6479833,
+          "mtime": 1787665900.6479833,
+          "feature_count": 506,
+          "schema_fingerprint": "24876069625217df"
+        },
+        "ign_area_protegida.pmtiles": {
+          "sha256": "f18810c5e2b191d118aecf7f499cc0a5d6460ffc5c4b0cfa74d5e368848f9f3e",
+          "size_bytes": 3502446,
+          "href": "ign_area_protegida/ign_area_protegida.pmtiles",
+          "mtime": 1787672935.4840105
+        },
+        "ign_area_protegida.thumb.jpg": {
+          "sha256": "f62fbe9d6f65ea2800dc487e22d0f04d6c501a70e33c2bcf249f75c076ac218c",
+          "size_bytes": 10038,
+          "href": "ign_area_protegida/ign_area_protegida.thumb.jpg",
+          "mtime": 1787672936.4129996
+        }
+      },
+      "changes": [
+        "ign_area_protegida.pmtiles",
+        "ign_area_protegida.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_area_protegida.pmtiles, ign_area_protegida.thumb.jpg"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.946047Z",
+      "breaking": false,
+      "assets": {
+        "ign_gravimetria_rto.parquet": {
+          "sha256": "c16777ae38716b390e6e0869e0cee919034b6fd6d587a1198039aa612f14fef6",
+          "size_bytes": 88677,
+          "href": "ign_gravimetria_rto/ign_gravimetria_rto.parquet",
+          "source_mtime": 1787665768.1932778,
+          "mtime": 1787665768.1932778,
+          "feature_count": 1246,
+          "schema_fingerprint": "5e31b50a81e94989"
+        }
+      },
+      "changes": [
+        "ign_gravimetria_rto.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:55:35.270851Z",
+      "breaking": false,
+      "assets": {
+        "ign_gravimetria_rto.parquet": {
+          "sha256": "c16777ae38716b390e6e0869e0cee919034b6fd6d587a1198039aa612f14fef6",
+          "size_bytes": 88677,
+          "href": "ign_gravimetria_rto/ign_gravimetria_rto.parquet",
+          "source_mtime": 1787665768.1932778,
+          "mtime": 1787665768.1932778,
+          "feature_count": 1246,
+          "schema_fingerprint": "5e31b50a81e94989"
+        },
+        "ign_gravimetria_rto.pmtiles": {
+          "sha256": "8bae55310fc0f2c38053f7a51d67624a79b84109db0e729d3e3aa957c4c0ff8c",
+          "size_bytes": 68691,
+          "href": "ign_gravimetria_rto/ign_gravimetria_rto.pmtiles",
+          "mtime": 1787673335.1194532
+        },
+        "ign_gravimetria_rto.thumb.jpg": {
+          "sha256": "fbd351bc819fbe4659eae96e54b8b449817b3c67ae0b845c65cc659e0cc93b0a",
+          "size_bytes": 12599,
+          "href": "ign_gravimetria_rto/ign_gravimetria_rto.thumb.jpg",
+          "mtime": 1787673335.2524517
+        }
+      },
+      "changes": [
+        "ign_gravimetria_rto.pmtiles",
+        "ign_gravimetria_rto.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_gravimetria_rto.pmtiles, ign_gravimetria_rto.thumb.jpg"
+    }
+  ]
+}

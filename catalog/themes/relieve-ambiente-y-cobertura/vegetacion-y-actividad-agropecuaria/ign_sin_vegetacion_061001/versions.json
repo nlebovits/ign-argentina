@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.757013Z",
+      "breaking": false,
+      "assets": {
+        "ign_sin_vegetacion_061001.parquet": {
+          "sha256": "4b61af86c0b04edc4fbb4b819c6a506d662e313c21ad09c3a9d2c7f245f9d21a",
+          "size_bytes": 1074999,
+          "href": "ign_sin_vegetacion_061001/ign_sin_vegetacion_061001.parquet",
+          "source_mtime": 1787665213.694636,
+          "mtime": 1787665213.694636,
+          "feature_count": 640,
+          "schema_fingerprint": "5b20ad120201a4b5"
+        }
+      },
+      "changes": [
+        "ign_sin_vegetacion_061001.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:54:20.866412Z",
+      "breaking": false,
+      "assets": {
+        "ign_sin_vegetacion_061001.parquet": {
+          "sha256": "4b61af86c0b04edc4fbb4b819c6a506d662e313c21ad09c3a9d2c7f245f9d21a",
+          "size_bytes": 1074999,
+          "href": "ign_sin_vegetacion_061001/ign_sin_vegetacion_061001.parquet",
+          "source_mtime": 1787665213.694636,
+          "mtime": 1787665213.694636,
+          "feature_count": 640,
+          "schema_fingerprint": "5b20ad120201a4b5"
+        },
+        "ign_sin_vegetacion_061001.pmtiles": {
+          "sha256": "3390073844fdf8a9faa516f8dca94b1b088894028ddf247de618d5a1166d5ccc",
+          "size_bytes": 448085,
+          "href": "ign_sin_vegetacion_061001/ign_sin_vegetacion_061001.pmtiles",
+          "mtime": 1787673260.4822953
+        },
+        "ign_sin_vegetacion_061001.thumb.jpg": {
+          "sha256": "894895f8f664070456ea8f47b1a1418a950f79bda6f135cadc50863a72d062e5",
+          "size_bytes": 13254,
+          "href": "ign_sin_vegetacion_061001/ign_sin_vegetacion_061001.thumb.jpg",
+          "mtime": 1787673260.8172915
+        }
+      },
+      "changes": [
+        "ign_sin_vegetacion_061001.pmtiles",
+        "ign_sin_vegetacion_061001.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_sin_vegetacion_061001.pmtiles, ign_sin_vegetacion_061001.thumb.jpg"
+    }
+  ]
+}

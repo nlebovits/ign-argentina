@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.676242Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_zona_costera_playa_grava.parquet": {
+          "sha256": "8a5712e6a2f1a15551e557be495d3f3f84cea044fc739090aa621b6822598692",
+          "size_bytes": 76644,
+          "href": "ign_areas_de_zona_costera_playa_grava/ign_areas_de_zona_costera_playa_grava.parquet",
+          "source_mtime": 1787665694.9619918,
+          "mtime": 1787665694.9619918,
+          "feature_count": 61,
+          "schema_fingerprint": "b8eb859548831fbb"
+        }
+      },
+      "changes": [
+        "ign_areas_de_zona_costera_playa_grava.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:52:11.290409Z",
+      "breaking": false,
+      "assets": {
+        "ign_areas_de_zona_costera_playa_grava.parquet": {
+          "sha256": "8a5712e6a2f1a15551e557be495d3f3f84cea044fc739090aa621b6822598692",
+          "size_bytes": 76644,
+          "href": "ign_areas_de_zona_costera_playa_grava/ign_areas_de_zona_costera_playa_grava.parquet",
+          "source_mtime": 1787665694.9619918,
+          "mtime": 1787665694.9619918,
+          "feature_count": 61,
+          "schema_fingerprint": "b8eb859548831fbb"
+        },
+        "ign_areas_de_zona_costera_playa_grava.pmtiles": {
+          "sha256": "8d68604b21d4caf3518fab5d73340190d0b0ee03f7408783d3b5b7401b6cc161",
+          "size_bytes": 56157,
+          "href": "ign_areas_de_zona_costera_playa_grava/ign_areas_de_zona_costera_playa_grava.pmtiles",
+          "mtime": 1787673130.984765
+        },
+        "ign_areas_de_zona_costera_playa_grava.thumb.jpg": {
+          "sha256": "755605f70d2f6c3d826c8e42dd2ecb837109abf29ba80b8faadcce46f8a0acc0",
+          "size_bytes": 9048,
+          "href": "ign_areas_de_zona_costera_playa_grava/ign_areas_de_zona_costera_playa_grava.thumb.jpg",
+          "mtime": 1787673131.257762
+        }
+      },
+      "changes": [
+        "ign_areas_de_zona_costera_playa_grava.pmtiles",
+        "ign_areas_de_zona_costera_playa_grava.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_areas_de_zona_costera_playa_grava.pmtiles, ign_areas_de_zona_costera_playa_grava.thumb.jpg"
+    }
+  ]
+}

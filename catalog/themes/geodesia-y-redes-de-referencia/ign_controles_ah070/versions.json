@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:41:49.775982Z",
+      "breaking": false,
+      "assets": {
+        "ign_controles_ah070.parquet": {
+          "sha256": "e0cc863efc02244b8098992e9ad1293ceb939e5aa0bd244ed4de36299a85d1ae",
+          "size_bytes": 24229,
+          "href": "ign_controles_ah070/ign_controles_ah070.parquet",
+          "source_mtime": 1787665714.6657999,
+          "mtime": 1787665714.6657999,
+          "feature_count": 228,
+          "schema_fingerprint": "e940ea6f2c477a22"
+        }
+      },
+      "changes": [
+        "ign_controles_ah070.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:52:10.463762Z",
+      "breaking": false,
+      "assets": {
+        "ign_controles_ah070.parquet": {
+          "sha256": "e0cc863efc02244b8098992e9ad1293ceb939e5aa0bd244ed4de36299a85d1ae",
+          "size_bytes": 24229,
+          "href": "ign_controles_ah070/ign_controles_ah070.parquet",
+          "source_mtime": 1787665714.6657999,
+          "mtime": 1787665714.6657999,
+          "feature_count": 228,
+          "schema_fingerprint": "e940ea6f2c477a22"
+        },
+        "ign_controles_ah070.pmtiles": {
+          "sha256": "cfc8247d2c4f1d44e624b37bf0a27cd60249c799d8417427482763e87cc6a8b0",
+          "size_bytes": 17044,
+          "href": "ign_controles_ah070/ign_controles_ah070.pmtiles",
+          "mtime": 1787673130.199774
+        },
+        "ign_controles_ah070.thumb.jpg": {
+          "sha256": "3b68c846659e9bbbf16958afeb453a8a3203b5feeb75b6568c2e03ddcca44d85",
+          "size_bytes": 11426,
+          "href": "ign_controles_ah070/ign_controles_ah070.thumb.jpg",
+          "mtime": 1787673130.4377713
+        }
+      },
+      "changes": [
+        "ign_controles_ah070.pmtiles",
+        "ign_controles_ah070.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_controles_ah070.pmtiles, ign_controles_ah070.thumb.jpg"
+    }
+  ]
+}

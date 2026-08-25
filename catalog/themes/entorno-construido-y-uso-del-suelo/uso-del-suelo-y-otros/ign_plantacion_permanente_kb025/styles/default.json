@@ -1,0 +1,25 @@
+{
+  "version": 8,
+  "name": "polygon_ign",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../ign_plantacion_permanente_kb025.pmtiles",
+      "minzoom": 0,
+      "maxzoom": 8
+    }
+  },
+  "layers": [
+    {
+      "id": "fill-0",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "ign_plantacion_permanente_kb025",
+      "paint": {
+        "fill-color": "#dadada",
+        "fill-opacity": 0.2,
+        "fill-outline-color": "#3636ba"
+      }
+    }
+  ]
+}

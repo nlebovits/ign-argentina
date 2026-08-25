@@ -1,0 +1,58 @@
+{
+  "spec_version": "1.0.0",
+  "current_version": "1.0.1",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "created": "2026-08-25T15:42:49.920036Z",
+      "breaking": false,
+      "assets": {
+        "ign_vial_terciaria.parquet": {
+          "sha256": "a3b3fdd68e7bb5df90073874d47f0565e027eea66c7243f265e425e1286dd587",
+          "size_bytes": 15517465,
+          "href": "ign_vial_terciaria/ign_vial_terciaria.parquet",
+          "source_mtime": 1787665829.6356778,
+          "mtime": 1787665829.6356778,
+          "feature_count": 136168,
+          "schema_fingerprint": "e9cee8a7675a0f24"
+        }
+      },
+      "changes": [
+        "ign_vial_terciaria.parquet"
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "created": "2026-08-25T15:44:48.682551Z",
+      "breaking": false,
+      "assets": {
+        "ign_vial_terciaria.parquet": {
+          "sha256": "a3b3fdd68e7bb5df90073874d47f0565e027eea66c7243f265e425e1286dd587",
+          "size_bytes": 15517465,
+          "href": "ign_vial_terciaria/ign_vial_terciaria.parquet",
+          "source_mtime": 1787665829.6356778,
+          "mtime": 1787665829.6356778,
+          "feature_count": 136168,
+          "schema_fingerprint": "e9cee8a7675a0f24"
+        },
+        "ign_vial_terciaria.pmtiles": {
+          "sha256": "63f0f838a1fad0669be9a90ba1b3bda28acfa5843aec310bdb7adbea4fbd5868",
+          "size_bytes": 17451919,
+          "href": "ign_vial_terciaria/ign_vial_terciaria.pmtiles",
+          "mtime": 1787672682.1999893
+        },
+        "ign_vial_terciaria.thumb.jpg": {
+          "sha256": "e20ccf32939fac5f0dd47d6bbbd98f96a5c021d702678cf95578f95fd3622d72",
+          "size_bytes": 20469,
+          "href": "ign_vial_terciaria/ign_vial_terciaria.thumb.jpg",
+          "mtime": 1787672688.1249185
+        }
+      },
+      "changes": [
+        "ign_vial_terciaria.pmtiles",
+        "ign_vial_terciaria.thumb.jpg"
+      ],
+      "message": "Generated PMTiles and thumbnail: ign_vial_terciaria.pmtiles, ign_vial_terciaria.thumb.jpg"
+    }
+  ]
+}

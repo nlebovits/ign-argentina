@@ -1,0 +1,229 @@
+{
+  "type": "Collection",
+  "id": "ign_estructuras_operativas_y_defensivas_fa517",
+  "stac_version": "1.1.0",
+  "description": "Vector layer “Structures Operational and Defensive FA517” from Argentina’s Instituto Geográfico Nacional, extracted from the official WFS service and published as GeoParquet and PMTiles.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../catalog.json",
+      "type": "application/json",
+      "title": "Instituto Geográfico Nacional of Argentina WFS mirror"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Aviation and defence"
+    },
+    {
+      "rel": "license",
+      "href": "http://servicios.infoleg.gob.ar/infolegInternet/anexos/265000-269999/265949/texact.htm",
+      "title": "License text"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "AI agent guidance",
+      "hreflang": "en"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Human-readable documentation",
+      "hreflang": "en"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_estructuras_operativas_y_defensivas_fa517/ign_estructuras_operativas_y_defensivas_fa517.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "pmtiles:layers": [
+        "ign_estructuras_operativas_y_defensivas_fa517"
+      ]
+    },
+    {
+      "rel": "via",
+      "href": "https://wms.ign.gob.ar/geoserver/ows",
+      "type": "text/html",
+      "title": "IGN Argentina WFS service"
+    },
+    {
+      "rel": "alternate",
+      "href": "../../../../themes/aviacion-y-defensa/ign_estructuras_operativas_y_defensivas_fa517/collection.json",
+      "type": "application/json",
+      "title": "Español",
+      "hreflang": "es"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/language/v1.0.0/schema.json"
+  ],
+  "geoparquet:geometry_type": "Point",
+  "geoparquet:feature_count": 4117,
+  "table:row_count": 4117,
+  "table:primary_geometry": "geometry",
+  "table:columns": [
+    {
+      "name": "gid",
+      "type": "int64",
+      "description": "Internal feature identifier published by the WFS."
+    },
+    {
+      "name": "entidad",
+      "type": "int64",
+      "description": "Feature code published by the WFS; the source does not publish a code dictionary."
+    },
+    {
+      "name": "objeto",
+      "type": "string",
+      "description": "Feature class or type published by the WFS."
+    },
+    {
+      "name": "fna",
+      "type": "string",
+      "description": "Full feature name as published by the WFS."
+    },
+    {
+      "name": "gna",
+      "type": "string",
+      "description": "Generic feature name as published by the WFS."
+    },
+    {
+      "name": "nam",
+      "type": "string",
+      "description": "Specific or qualifying component of the feature name as published by the WFS."
+    },
+    {
+      "name": "tes",
+      "type": "decimal128(38, 0)",
+      "description": "Field published by the WFS; the source provides no semantic definition."
+    },
+    {
+      "name": "fdc",
+      "type": "string",
+      "description": "Source or lineage reference published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "sag",
+      "type": "string",
+      "description": "Agency-attribution field published by the WFS; its coding is undocumented."
+    },
+    {
+      "name": "geometry",
+      "type": "binary",
+      "description": "Vector geometry in WGS 84 (EPSG:4326)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct<xmin: double, ymin: double, xmax: double, ymax: double>",
+      "description": "Geometry bounding box where present."
+    }
+  ],
+  "title": "Structures Operational and Defensive FA517",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -73.14563982,
+          -54.8443521,
+          -53.6457167,
+          -21.87729764
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "license": "other",
+  "providers": [
+    {
+      "name": "Instituto Geográfico Nacional (Argentina)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.ign.gob.ar/"
+    },
+    {
+      "name": "Nissim Lebovits",
+      "roles": [
+        "processor"
+      ],
+      "email": "nissim.lebovits@radiant.earth",
+      "url": "https://radiant.earth/"
+    },
+    {
+      "name": "Source Cooperative",
+      "roles": [
+        "host"
+      ],
+      "url": "https://source.coop/",
+      "email": "nissim.lebovits@radiant.earth"
+    }
+  ],
+  "assets": {
+    "ign_estructuras_operativas_y_defensivas_fa517": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_estructuras_operativas_y_defensivas_fa517/ign_estructuras_operativas_y_defensivas_fa517.parquet",
+      "type": "application/vnd.apache.parquet",
+      "file:size": 282759,
+      "file:checksum": "122019a670f5490076cafb213ed86d2c50b6a8990c49a181149049bf836590b9ac91",
+      "roles": [
+        "data"
+      ]
+    },
+    "ign_estructuras_operativas_y_defensivas_fa517-tiles": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_estructuras_operativas_y_defensivas_fa517/ign_estructuras_operativas_y_defensivas_fa517.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "ign_estructuras_operativas_y_defensivas_fa517 (vector tiles)",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 237914,
+      "file:checksum": "1220f3d7f4fe13596aa7c915c44f5d7596a5239b8c18812f7689a0861b609e75f6c6"
+    },
+    "styles/default": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_estructuras_operativas_y_defensivas_fa517/styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "title": "point_ign",
+      "file:size": 522,
+      "file:checksum": "1220b559e509af3d2e1a4e597d6766d34d1e459da9427602238a831b181b61067c28"
+    },
+    "thumbnail": {
+      "href": "https://data.source.coop/nlebovits/ign-argentina/themes/aviacion-y-defensa/ign_estructuras_operativas_y_defensivas_fa517/ign_estructuras_operativas_y_defensivas_fa517.thumb.jpg",
+      "type": "image/jpeg",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 81453,
+      "file:checksum": "12206c01c25816fdf3980142a732178de3de1c83cced1d0ae251d68cc224fe214d32"
+    }
+  },
+  "updated": "2026-08-25T16:10:53Z",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "alternate": "English"
+  },
+  "languages": [
+    {
+      "code": "es",
+      "name": "Español",
+      "alternate": "Spanish"
+    }
+  ]
+}
